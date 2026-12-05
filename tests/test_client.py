@@ -13,6 +13,64 @@ from tests.support import ServerCase
 
 
 class ClientTests(ServerCase):
+    def test_retry_requires_original_login(self):
+        """Expected: retry before login/as Bob keeps Alice draft, sends nothing."""
+        c = self.account('alice')
+        self.account('bob')
+        draft = c.new_mail('bob@a.test', 'private draft')
+        with patch.object(self.server.storage, 'deliver',
+                          side_effect=sqlite3.OperationalError):
+            self.assertEqual(c.send(draft)['code'], 451)
+        c.connect()
+        with self.assertRaises(ValueError):
+            c.retry(draft['msg_id'])
+        c.login('bob', 'test-secret')
+        with self.assertRaises(ValueError):
+            c.retry(draft['msg_id'])
+        self.assertIn(draft['msg_id'], c.pending)
+        self.assertEqual(c.list_messages()['messages'], [])
+        c.connect()
+        c.login('alice', 'test-secret')
+        self.assertEqual(c.retry(draft['msg_id'])['code'], 200)
+
+    def test_pending_snapshot_cannot_be_overwritten(self):
+        """Expected: editing pending snapshots/reusing an in-flight ID is safe."""
+        c = self.account('alice')
+        draft = c.new_mail('alice@a.test', 'original')
+        with patch.object(self.server.storage, 'deliver',
+                          side_effect=sqlite3.OperationalError):
+            c.send(draft)
+        c.pending[draft['msg_id']]['subject'] = 'mutated'
+        with self.assertRaises(ValueError):
+            c.send(dict(draft, subject='different'))
+        self.assertEqual(c.retry(draft['msg_id'])['code'], 200)
+        self.assertEqual(c.fetch(draft['msg_id'])['mail']['subject'], 'original')
+
+    def test_retry_rejects_different_server(self):
+        """Expected: changed endpoint cannot send or erase an original draft."""
+        c = self.account('alice')
+        draft = c.new_mail('alice@a.test')
+        with patch.object(self.server.storage, 'deliver',
+                          side_effect=sqlite3.OperationalError):
+            c.send(draft)
+        original = c.port
+        c.port = original + 1
+        try:
+            with self.assertRaises(ValueError):
+                c.retry(draft['msg_id'])
+        finally:
+            c.port = original
+        self.assertEqual(c.retry(draft['msg_id'])['code'], 200)
+
+    def test_invalid_client_timeout(self):
+        """Expected: invalid numeric settings fail before any socket opens."""
+        for timeout in (float('nan'), float('inf'), 0, -1):
+            with self.subTest(timeout=timeout), self.assertRaises(ValueError):
+                Client(timeout=timeout)
+        for port in (0, -1, 65536, True, 2.5):
+            with self.subTest(port=port), self.assertRaises(ValueError):
+                Client(port=port)
+
     def test_uuid_generation(self):
         """Expected: new drafts get distinct valid UUID4 values."""
         c = self.client()
