@@ -1,0 +1,25 @@
+"""Wire-level constants from MiniMail section 5."""
+from enum import IntEnum
+
+MAX_PAYLOAD = 1_048_576
+DEFAULT_PORT = 2525
+DEFAULT_TIMEOUT = 10.0
+
+
+class Code(IntEnum):
+    SUCCESS = 200
+    ATTACHMENT_ACCEPTED = 202
+    RELAY_ACCEPTED = 250
+    INVALID_REQUEST = 400
+    INVALID_CREDENTIALS = 401
+    FORBIDDEN = 403
+    NOT_FOUND = 404
+    CONFLICT = 409
+    TEMPORARY_FAILURE = 451
+    RECIPIENT_NOT_FOUND = 550
+
+
+COMMANDS = frozenset({
+    'REGISTER', 'LOGIN', 'QUIT', 'SEND', 'LIST', 'FETCH', 'DELETE',
+    'HELLO', 'RELAY',
+})
