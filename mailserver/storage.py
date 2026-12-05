@@ -18,7 +18,8 @@ class Storage:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with self.connection() as db:
             db.execute('PRAGMA journal_mode=WAL')
-            db.executescript(Path(__file__).with_name('schema.sql').read_text())
+            db.executescript(
+                Path(__file__).with_name('schema.sql').read_text())
             db.execute('BEGIN IMMEDIATE')
             db.execute('INSERT OR IGNORE INTO settings VALUES (?, ?)',
                        ('domain', domain))
@@ -85,7 +86,8 @@ class Storage:
                 return False
             if db.execute('SELECT 1 FROM users WHERE user=?',
                           (recipient,)).fetchone() is None:
-                raise MailError(Code.RECIPIENT_NOT_FOUND, 'Recipient not found')
+                raise MailError(Code.RECIPIENT_NOT_FOUND,
+                                'Recipient not found')
             db.execute('INSERT INTO delivery_history VALUES (?, ?)',
                        (mail['msg_id'], content))
             db.execute(
@@ -93,7 +95,8 @@ class Storage:
                 '(msg_id, recipient, sender, destination, subject, body, '
                 'attachments) VALUES (?, ?, ?, ?, ?, ?, ?)',
                 (mail['msg_id'], recipient, mail['from'], mail['to'],
-                 mail['subject'], mail['body'], json.dumps(mail['attachments'])))
+                 mail['subject'], mail['body'],
+                 json.dumps(mail['attachments'])))
         return True
 
     @staticmethod

@@ -42,7 +42,8 @@ class Client:
         Any timeout, EOF, I/O failure, or invalid reply closes the socket.
         Part 3 should extend _exchange, keeping this lock through raw bytes.
         """
-        encode_message(message)  # Reject local encoding errors before any bytes.
+        # Reject local encoding errors before sending any bytes.
+        encode_message(message)
         with self._lock:
             if self.sock is None:
                 raise ConnectionError('Connect first, then log in again')
@@ -70,7 +71,8 @@ class Client:
                              'password': password})
 
     def login(self, user: str, password: str) -> dict[str, Any]:
-        return self.request({'type': 'LOGIN', 'user': user, 'password': password})
+        return self.request(
+            {'type': 'LOGIN', 'user': user, 'password': password})
 
     @staticmethod
     def new_mail(to: str, subject: str = '', body: str = '') -> dict[str, Any]:

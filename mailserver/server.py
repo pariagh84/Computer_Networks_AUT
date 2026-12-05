@@ -48,7 +48,8 @@ class RequestHandler(socketserver.BaseRequestHandler):
                 if (response['type'] == 'FETCH' and response['code'] == 200
                         and response['mail']['attachments']):
                     if server.dispatcher.attachments is None:
-                        raise RuntimeError('Attachment transport not installed')
+                        raise RuntimeError(
+                            'Attachment transport not installed')
                     server.dispatcher.attachments.send_after_fetch(
                         response['mail'], sock)
                 if response['type'] == 'QUIT' and response['code'] == 200:
@@ -63,7 +64,8 @@ class RequestHandler(socketserver.BaseRequestHandler):
                       type(exc).__name__)
             try:
                 command = request.get('type') if request else None
-                command = command if isinstance(command, str) and command in COMMANDS else 'ERROR'
+                command = (command if isinstance(command, str)
+                           and command in COMMANDS else 'ERROR')
                 send_message(sock, {'type': command, 'code': 451,
                                     'message': 'Internal server failure'})
             except OSError:

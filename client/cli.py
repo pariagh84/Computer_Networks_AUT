@@ -47,7 +47,8 @@ def main() -> None:
                     print('Message ID:', draft['msg_id'])
                     response = client.send(draft)
                 elif command == 'retry':
-                    print('Pending IDs:', ', '.join(client.pending) or '(none)')
+                    print('Pending IDs:',
+                          ', '.join(client.pending) or '(none)')
                     response = client.retry(input('Message ID: ').strip())
                 elif command == 'list':
                     response = client.list_messages()

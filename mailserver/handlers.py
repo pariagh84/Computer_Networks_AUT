@@ -11,7 +11,9 @@ from common.constants import COMMANDS, Code
 from common.exceptions import MailError, ProtocolError
 from common.protocol import encode_message
 from mailserver.config import Config
-from mailserver.interfaces import AttachmentTransfer, PeerCommands, RelayGateway
+from mailserver.interfaces import (
+    AttachmentTransfer, PeerCommands, RelayGateway,
+)
 from mailserver.storage import Storage
 
 LOG = logging.getLogger('minimail')
@@ -67,14 +69,16 @@ def validate_mail(request: dict[str, Any], sender: str) -> dict[str, Any]:
     mail['attachments'] = require(request, 'attachments', list)
     for item in mail['attachments']:
         if type(item) is not dict:
-            raise MailError(Code.INVALID_REQUEST, 'Invalid attachment metadata')
+            raise MailError(Code.INVALID_REQUEST,
+                            'Invalid attachment metadata')
         name = require(item, 'name', str)
         size = require(item, 'size', int)
         digest = require(item, 'sha256', str)
         if (not name or name in {'.', '..'} or '/' in name or '\\' in name
                 or '\x00' in name or size < 0 or len(digest) != 64
                 or any(c not in '0123456789abcdef' for c in digest)):
-            raise MailError(Code.INVALID_REQUEST, 'Invalid attachment metadata')
+            raise MailError(Code.INVALID_REQUEST,
+                            'Invalid attachment metadata')
     mail['attachments'] = [{k: item[k] for k in ('name', 'size', 'sha256')}
                            for item in mail['attachments']]
     try:
@@ -110,9 +114,11 @@ class Dispatcher:
                 pass
         try:
             if command == 'ERROR':
-                raise MailError(Code.INVALID_REQUEST, 'Unknown or invalid type')
+                raise MailError(Code.INVALID_REQUEST,
+                                'Unknown or invalid type')
             if command not in ALLOWED[session.state]:
-                raise MailError(Code.FORBIDDEN, 'Command forbidden in this state')
+                raise MailError(Code.FORBIDDEN,
+                                'Command forbidden in this state')
             response.update(self._execute(command, request, session, sock))
             encode_message(response)
         except MailError as exc:
@@ -181,6 +187,7 @@ class Dispatcher:
                     'messages': self.storage.list_messages(session.user)}
         msg_id = message_id(request)
         if command == 'FETCH':
-            return {'code': 200, 'mail': self.storage.fetch(session.user, msg_id)}
+            return {'code': 200,
+                    'mail': self.storage.fetch(session.user, msg_id)}
         self.storage.delete(session.user, msg_id)
         return {'code': 200}
