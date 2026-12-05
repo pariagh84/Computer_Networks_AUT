@@ -1,905 +1,1032 @@
-2026-12-05 20:29:47,709 INFO server_started domain=a.test address=('127.0.0.1', 45261)
-2026-12-05 20:29:47,717 INFO connected address=('127.0.0.1', 41724)
-2026-12-05 20:29:47,718 INFO command=REGISTER code=400 msg_id=- reason=Invalid account fields
-2026-12-05 20:29:47,719 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:47,719 INFO disconnected address=('127.0.0.1', 41724)
-2026-12-05 20:29:47,819 INFO server_stopped domain=a.test
-2026-12-05 20:29:47,829 INFO server_started domain=a.test address=('127.0.0.1', 37387)
-2026-12-05 20:29:47,830 INFO connected address=('127.0.0.1', 51848)
-2026-12-05 20:29:47,978 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:48,117 INFO command=REGISTER code=409 msg_id=- reason=User already exists
-2026-12-05 20:29:48,242 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:48,243 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:48,243 INFO disconnected address=('127.0.0.1', 51848)
-2026-12-05 20:29:48,341 INFO server_stopped domain=a.test
-2026-12-05 20:29:48,351 INFO server_started domain=a.test address=('127.0.0.1', 40023)
-2026-12-05 20:29:48,352 INFO connected address=('127.0.0.1', 58274)
-2026-12-05 20:29:48,352 INFO command=REGISTER code=400 msg_id=- reason=Invalid account fields
-2026-12-05 20:29:48,352 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:48,352 INFO disconnected address=('127.0.0.1', 58274)
-2026-12-05 20:29:48,454 INFO server_stopped domain=a.test
-2026-12-05 20:29:48,467 INFO server_started domain=a.test address=('127.0.0.1', 34333)
-2026-12-05 20:29:48,467 INFO connected address=('127.0.0.1', 46166)
-2026-12-05 20:29:48,467 INFO command=REGISTER code=400 msg_id=- reason=Invalid account fields
-2026-12-05 20:29:48,468 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:48,468 INFO disconnected address=('127.0.0.1', 46166)
-2026-12-05 20:29:48,570 INFO server_stopped domain=a.test
-2026-12-05 20:29:48,590 INFO server_started domain=a.test address=('127.0.0.1', 42777)
-2026-12-05 20:29:48,591 INFO connected address=('127.0.0.1', 50340)
-2026-12-05 20:29:48,591 INFO command=LOGIN code=401 msg_id=- reason=Invalid credentials
-2026-12-05 20:29:48,716 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:48,840 INFO command=LOGIN code=401 msg_id=- reason=Invalid credentials
-2026-12-05 20:29:48,965 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:48,966 INFO command=LOGIN code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:48,966 INFO command=REGISTER code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:48,966 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:48,966 INFO disconnected address=('127.0.0.1', 50340)
-2026-12-05 20:29:49,001 INFO server_stopped domain=a.test
-2026-12-05 20:29:49,012 INFO server_started domain=a.test address=('127.0.0.1', 40969)
-2026-12-05 20:29:49,013 INFO connected address=('127.0.0.1', 53446)
-2026-12-05 20:29:49,013 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:49,013 INFO disconnected address=('127.0.0.1', 53446)
-2026-12-05 20:29:49,013 INFO connected address=('127.0.0.1', 53462)
-2026-12-05 20:29:49,146 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:49,274 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:49,275 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:49,275 INFO disconnected address=('127.0.0.1', 53462)
-2026-12-05 20:29:49,275 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:49,318 INFO server_stopped domain=a.test
-2026-12-05 20:29:49,329 INFO server_started domain=a.test address=('127.0.0.1', 33107)
-2026-12-05 20:29:49,329 INFO connected address=('127.0.0.1', 38822)
-2026-12-05 20:29:49,457 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:49,457 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:49,458 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:49,458 INFO disconnected address=('127.0.0.1', 38822)
-2026-12-05 20:29:49,532 INFO server_stopped domain=a.test
-2026-12-05 20:29:49,542 INFO server_started domain=a.test address=('127.0.0.1', 42951)
-2026-12-05 20:29:49,543 INFO connected address=('127.0.0.1', 36976)
-2026-12-05 20:29:49,672 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:49,842 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:49,842 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:49,842 INFO disconnected address=('127.0.0.1', 36976)
-2026-12-05 20:29:49,848 INFO server_stopped domain=a.test
-2026-12-05 20:29:49,857 INFO server_started domain=a.test address=('127.0.0.1', 41863)
-2026-12-05 20:29:49,857 INFO connected address=('127.0.0.1', 44412)
-2026-12-05 20:29:49,988 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:50,115 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:50,116 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:50,117 INFO connected address=('127.0.0.1', 44416)
-2026-12-05 20:29:50,243 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:50,243 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:50,243 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:50,243 INFO disconnected address=('127.0.0.1', 44412)
-2026-12-05 20:29:50,243 INFO disconnected address=('127.0.0.1', 44416)
-2026-12-05 20:29:50,319 INFO server_stopped domain=a.test
-2026-12-05 20:29:50,328 INFO server_started domain=a.test address=('127.0.0.1', 34883)
-2026-12-05 20:29:50,329 INFO connected address=('127.0.0.1', 48954)
-2026-12-05 20:29:50,329 INFO command=REGISTER code=400 msg_id=- reason=Invalid or missing password
-2026-12-05 20:29:50,329 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:50,329 INFO disconnected address=('127.0.0.1', 48954)
-2026-12-05 20:29:50,429 INFO server_stopped domain=a.test
-2026-12-05 20:29:50,439 INFO server_started domain=a.test address=('127.0.0.1', 44559)
-2026-12-05 20:29:50,439 INFO connected address=('127.0.0.1', 38040)
-2026-12-05 20:29:50,439 INFO command=REGISTER code=400 msg_id=- reason=Invalid or missing user
-2026-12-05 20:29:50,439 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:50,440 INFO disconnected address=('127.0.0.1', 38040)
-2026-12-05 20:29:50,543 INFO server_stopped domain=a.test
-2026-12-05 20:29:50,559 INFO server_started domain=a.test address=('127.0.0.1', 46149)
-2026-12-05 20:29:50,561 INFO connected address=('127.0.0.1', 41722)
-2026-12-05 20:29:50,561 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:50,561 INFO disconnected address=('127.0.0.1', 41722)
-2026-12-05 20:29:50,661 INFO server_stopped domain=a.test
-2026-12-05 20:29:50,675 INFO server_started domain=a.test address=('127.0.0.1', 46103)
-2026-12-05 20:29:50,675 INFO server_stopped domain=a.test
-2026-12-05 20:29:50,687 INFO server_started domain=a.test address=('127.0.0.1', 35385)
-2026-12-05 20:29:50,688 INFO connected address=('127.0.0.1', 43124)
-2026-12-05 20:29:50,688 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:50,688 INFO disconnected address=('127.0.0.1', 43124)
-2026-12-05 20:29:50,793 INFO server_stopped domain=a.test
-2026-12-05 20:29:50,813 INFO server_started domain=a.test address=('127.0.0.1', 36749)
-2026-12-05 20:29:50,814 INFO connected address=('127.0.0.1', 51064)
-2026-12-05 20:29:50,940 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:51,064 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:51,067 INFO command=SEND code=200 msg_id=4a6730b6-00d2-49f6-aa0c-e92bed8d07b7 reason=success
-2026-12-05 20:29:51,069 INFO command=FETCH code=200 msg_id=4a6730b6-00d2-49f6-aa0c-e92bed8d07b7 reason=success
-2026-12-05 20:29:51,070 INFO connected address=('127.0.0.1', 51076)
-2026-12-05 20:29:51,070 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,071 INFO disconnected address=('127.0.0.1', 51076)
-2026-12-05 20:29:51,071 INFO connected address=('127.0.0.1', 51084)
-2026-12-05 20:29:51,071 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,072 INFO connected address=('127.0.0.1', 51098)
-2026-12-05 20:29:51,072 INFO disconnected address=('127.0.0.1', 51084)
-2026-12-05 20:29:51,072 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,073 INFO connected address=('127.0.0.1', 51104)
-2026-12-05 20:29:51,073 INFO disconnected address=('127.0.0.1', 51098)
-2026-12-05 20:29:51,073 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,073 INFO disconnected address=('127.0.0.1', 51104)
-2026-12-05 20:29:51,073 INFO connected address=('127.0.0.1', 51118)
-2026-12-05 20:29:51,074 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,074 INFO disconnected address=('127.0.0.1', 51118)
-2026-12-05 20:29:51,074 INFO connected address=('127.0.0.1', 51132)
-2026-12-05 20:29:51,075 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,075 INFO connected address=('127.0.0.1', 51142)
-2026-12-05 20:29:51,075 INFO disconnected address=('127.0.0.1', 51132)
-2026-12-05 20:29:51,075 ERROR connection_closed reason=internal_error class=KeyError
-2026-12-05 20:29:51,076 INFO connected address=('127.0.0.1', 51152)
-2026-12-05 20:29:51,076 INFO disconnected address=('127.0.0.1', 51142)
-2026-12-05 20:29:51,076 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,076 INFO disconnected address=('127.0.0.1', 51152)
-2026-12-05 20:29:51,076 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,076 INFO disconnected address=('127.0.0.1', 51064)
-2026-12-05 20:29:51,178 INFO server_stopped domain=a.test
-2026-12-05 20:29:51,189 INFO server_started domain=a.test address=('127.0.0.1', 42675)
-2026-12-05 20:29:51,189 INFO connected address=('127.0.0.1', 52894)
-2026-12-05 20:29:51,190 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,190 INFO disconnected address=('127.0.0.1', 52894)
-2026-12-05 20:29:51,190 INFO connected address=('127.0.0.1', 52910)
-2026-12-05 20:29:51,190 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,191 INFO disconnected address=('127.0.0.1', 52910)
-2026-12-05 20:29:51,191 INFO connected address=('127.0.0.1', 52914)
-2026-12-05 20:29:51,191 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,192 INFO connected address=('127.0.0.1', 52922)
-2026-12-05 20:29:51,192 INFO disconnected address=('127.0.0.1', 52914)
-2026-12-05 20:29:51,192 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,192 INFO connected address=('127.0.0.1', 52926)
-2026-12-05 20:29:51,192 INFO disconnected address=('127.0.0.1', 52922)
-2026-12-05 20:29:51,193 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,193 INFO connected address=('127.0.0.1', 52942)
-2026-12-05 20:29:51,193 INFO disconnected address=('127.0.0.1', 52926)
-2026-12-05 20:29:51,193 ERROR connection_closed reason=internal_error class=TypeError
-2026-12-05 20:29:51,194 INFO disconnected address=('127.0.0.1', 52942)
-2026-12-05 20:29:51,194 INFO connected address=('127.0.0.1', 52948)
-2026-12-05 20:29:51,194 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,194 INFO disconnected address=('127.0.0.1', 52948)
-2026-12-05 20:29:51,299 INFO server_stopped domain=a.test
-2026-12-05 20:29:51,312 INFO server_started domain=a.test address=('127.0.0.1', 44223)
-2026-12-05 20:29:51,313 INFO connected address=('127.0.0.1', 38732)
-2026-12-05 20:29:51,439 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:51,600 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:51,601 ERROR database_failure command=SEND reason=OperationalError
-2026-12-05 20:29:51,601 INFO command=SEND code=451 msg_id=c048f50a-68f2-4f9d-bd03-ef2ebcddfe80 reason=Temporary storage failure
-2026-12-05 20:29:51,604 INFO command=SEND code=200 msg_id=c048f50a-68f2-4f9d-bd03-ef2ebcddfe80 reason=success
-2026-12-05 20:29:51,606 INFO command=FETCH code=200 msg_id=c048f50a-68f2-4f9d-bd03-ef2ebcddfe80 reason=success
-2026-12-05 20:29:51,606 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,606 INFO disconnected address=('127.0.0.1', 38732)
-2026-12-05 20:29:51,616 INFO server_stopped domain=a.test
-2026-12-05 20:29:51,624 INFO server_started domain=a.test address=('127.0.0.1', 41701)
-2026-12-05 20:29:51,625 INFO connected address=('127.0.0.1', 41464)
-2026-12-05 20:29:51,749 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:51,869 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:51,869 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,869 INFO disconnected address=('127.0.0.1', 41464)
-2026-12-05 20:29:51,870 INFO connected address=('127.0.0.1', 41474)
-2026-12-05 20:29:51,870 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:51,995 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:51,995 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:51,996 INFO disconnected address=('127.0.0.1', 41474)
-2026-12-05 20:29:52,077 INFO server_stopped domain=a.test
-2026-12-05 20:29:52,087 INFO server_started domain=a.test address=('127.0.0.1', 35443)
-2026-12-05 20:29:52,088 INFO connected address=('127.0.0.1', 47178)
-2026-12-05 20:29:52,219 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:52,387 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:52,389 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:52,390 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:52,390 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:52,391 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:52,391 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:52,391 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:52,392 INFO disconnected address=('127.0.0.1', 47178)
-2026-12-05 20:29:52,394 INFO server_stopped domain=a.test
-2026-12-05 20:29:52,403 INFO server_started domain=a.test address=('127.0.0.1', 34541)
-2026-12-05 20:29:52,403 INFO connected address=('127.0.0.1', 52748)
-2026-12-05 20:29:52,529 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:52,652 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:52,807 INFO command=SEND code=200 msg_id=be5fa661-bdf3-4b4a-8f96-f05e9149ec99 reason=success
-2026-12-05 20:29:52,808 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:52,808 INFO disconnected address=('127.0.0.1', 52748)
-2026-12-05 20:29:52,910 INFO connected address=('127.0.0.1', 52750)
-2026-12-05 20:29:52,910 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:53,039 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:53,040 INFO command=SEND code=200 msg_id=be5fa661-bdf3-4b4a-8f96-f05e9149ec99 reason=success
-2026-12-05 20:29:53,040 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:53,040 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:53,040 INFO disconnected address=('127.0.0.1', 52750)
-2026-12-05 20:29:53,113 INFO server_stopped domain=a.test
-2026-12-05 20:29:53,123 INFO server_started domain=a.test address=('127.0.0.1', 46249)
-2026-12-05 20:29:53,123 INFO server_stopped domain=a.test
-2026-12-05 20:29:53,130 INFO server_started domain=a.test address=('127.0.0.1', 43105)
-2026-12-05 20:29:53,131 INFO connected address=('127.0.0.1', 51734)
-2026-12-05 20:29:53,261 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:53,429 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:53,429 INFO connected address=('127.0.0.1', 51736)
-2026-12-05 20:29:53,555 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:53,677 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:53,683 INFO connected address=('127.0.0.1', 51744)
-2026-12-05 20:29:53,684 INFO connected address=('127.0.0.1', 51754)
-2026-12-05 20:29:53,685 INFO connected address=('127.0.0.1', 51756)
-2026-12-05 20:29:53,685 INFO connected address=('127.0.0.1', 51760)
-2026-12-05 20:29:53,685 INFO connected address=('127.0.0.1', 51768)
-2026-12-05 20:29:53,805 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:53,807 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:53,813 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:53,818 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:53,828 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:53,832 INFO command=SEND code=200 msg_id=a7ff853e-2451-44ba-99eb-5c60e867bc9b reason=success
-2026-12-05 20:29:53,834 INFO command=SEND code=200 msg_id=a7ff853e-2451-44ba-99eb-5c60e867bc9b reason=success
-2026-12-05 20:29:53,835 INFO command=SEND code=200 msg_id=a7ff853e-2451-44ba-99eb-5c60e867bc9b reason=success
-2026-12-05 20:29:53,841 INFO command=SEND code=200 msg_id=a7ff853e-2451-44ba-99eb-5c60e867bc9b reason=success
-2026-12-05 20:29:53,842 INFO command=SEND code=200 msg_id=a7ff853e-2451-44ba-99eb-5c60e867bc9b reason=success
-2026-12-05 20:29:53,843 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:53,843 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:53,843 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:53,843 INFO disconnected address=('127.0.0.1', 51736)
-2026-12-05 20:29:53,843 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:53,843 INFO disconnected address=('127.0.0.1', 51734)
-2026-12-05 20:29:53,843 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:53,844 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:53,844 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:53,844 INFO disconnected address=('127.0.0.1', 51744)
-2026-12-05 20:29:53,844 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:53,844 INFO disconnected address=('127.0.0.1', 51754)
-2026-12-05 20:29:53,844 INFO disconnected address=('127.0.0.1', 51760)
-2026-12-05 20:29:53,844 INFO disconnected address=('127.0.0.1', 51768)
-2026-12-05 20:29:53,844 INFO disconnected address=('127.0.0.1', 51756)
-2026-12-05 20:29:53,890 INFO server_stopped domain=a.test
-2026-12-05 20:29:53,898 INFO server_started domain=a.test address=('127.0.0.1', 42795)
-2026-12-05 20:29:53,899 INFO connected address=('127.0.0.1', 53984)
-2026-12-05 20:29:53,901 INFO connected address=('127.0.0.1', 54000)
-2026-12-05 20:29:53,901 INFO connected address=('127.0.0.1', 54016)
-2026-12-05 20:29:53,903 INFO connected address=('127.0.0.1', 54028)
-2026-12-05 20:29:53,903 INFO connected address=('127.0.0.1', 54040)
-2026-12-05 20:29:54,027 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:54,029 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:54,031 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:54,037 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:54,057 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:54,152 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:54,154 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:54,156 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:54,164 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:54,182 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:54,185 INFO command=SEND code=200 msg_id=6ed02fd8-697b-44ba-a9fa-d4409e981e98 reason=success
-2026-12-05 20:29:54,185 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:54,186 INFO command=FETCH code=200 msg_id=6ed02fd8-697b-44ba-a9fa-d4409e981e98 reason=success
-2026-12-05 20:29:54,188 INFO command=SEND code=200 msg_id=525c3c64-1257-4926-b1bf-f8462363141d reason=success
-2026-12-05 20:29:54,188 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:54,189 INFO command=FETCH code=200 msg_id=525c3c64-1257-4926-b1bf-f8462363141d reason=success
-2026-12-05 20:29:54,195 INFO command=SEND code=200 msg_id=90b3a12e-e5eb-493e-8182-afbed1bffc6c reason=success
-2026-12-05 20:29:54,195 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:54,196 INFO command=FETCH code=200 msg_id=90b3a12e-e5eb-493e-8182-afbed1bffc6c reason=success
-2026-12-05 20:29:54,207 INFO command=SEND code=200 msg_id=6bc85499-083b-4987-9267-a68f5afb97f9 reason=success
-2026-12-05 20:29:54,207 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:54,208 INFO command=FETCH code=200 msg_id=6bc85499-083b-4987-9267-a68f5afb97f9 reason=success
-2026-12-05 20:29:54,227 INFO command=SEND code=200 msg_id=e623354d-5df2-4288-972c-a218139c9fea reason=success
-2026-12-05 20:29:54,228 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:54,229 INFO command=FETCH code=200 msg_id=e623354d-5df2-4288-972c-a218139c9fea reason=success
-2026-12-05 20:29:54,230 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,230 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,230 INFO disconnected address=('127.0.0.1', 54000)
-2026-12-05 20:29:54,230 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,230 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,230 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,230 INFO disconnected address=('127.0.0.1', 53984)
-2026-12-05 20:29:54,230 INFO disconnected address=('127.0.0.1', 54016)
-2026-12-05 20:29:54,230 INFO disconnected address=('127.0.0.1', 54040)
-2026-12-05 20:29:54,231 INFO disconnected address=('127.0.0.1', 54028)
-2026-12-05 20:29:54,312 INFO server_stopped domain=a.test
-2026-12-05 20:29:54,324 INFO server_started domain=a.test address=('127.0.0.1', 38679)
-2026-12-05 20:29:54,325 INFO connected address=('127.0.0.1', 56712)
-2026-12-05 20:29:54,326 INFO connected address=('127.0.0.1', 56714)
-2026-12-05 20:29:54,326 INFO connected address=('127.0.0.1', 56724)
-2026-12-05 20:29:54,327 INFO connected address=('127.0.0.1', 56738)
-2026-12-05 20:29:54,327 INFO connected address=('127.0.0.1', 56748)
-2026-12-05 20:29:54,463 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:54,464 INFO command=REGISTER code=409 msg_id=- reason=User already exists
-2026-12-05 20:29:54,468 INFO command=REGISTER code=409 msg_id=- reason=User already exists
-2026-12-05 20:29:54,476 INFO command=REGISTER code=409 msg_id=- reason=User already exists
-2026-12-05 20:29:54,484 INFO command=REGISTER code=409 msg_id=- reason=User already exists
-2026-12-05 20:29:54,484 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,485 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,485 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,485 INFO disconnected address=('127.0.0.1', 56724)
-2026-12-05 20:29:54,485 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,485 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,485 INFO disconnected address=('127.0.0.1', 56738)
-2026-12-05 20:29:54,485 INFO disconnected address=('127.0.0.1', 56748)
-2026-12-05 20:29:54,485 INFO disconnected address=('127.0.0.1', 56714)
-2026-12-05 20:29:54,485 INFO disconnected address=('127.0.0.1', 56712)
-2026-12-05 20:29:54,536 INFO server_stopped domain=a.test
-2026-12-05 20:29:54,545 INFO server_started domain=a.test address=('127.0.0.1', 38025)
-2026-12-05 20:29:54,545 INFO connected address=('127.0.0.1', 57316)
-2026-12-05 20:29:54,546 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:54,646 INFO server_stopped domain=a.test
-2026-12-05 20:29:54,646 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,647 INFO disconnected address=('127.0.0.1', 57316)
-2026-12-05 20:29:54,657 INFO server_started domain=a.test address=('127.0.0.1', 44649)
-2026-12-05 20:29:54,657 INFO connected address=('127.0.0.1', 33702)
-2026-12-05 20:29:54,658 INFO connected address=('127.0.0.1', 33708)
-2026-12-05 20:29:54,658 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,659 INFO connected address=('127.0.0.1', 33724)
-2026-12-05 20:29:54,659 INFO disconnected address=('127.0.0.1', 33708)
-2026-12-05 20:29:54,659 INFO connected address=('127.0.0.1', 33734)
-2026-12-05 20:29:54,659 INFO connected address=('127.0.0.1', 33744)
-2026-12-05 20:29:54,659 INFO connected address=('127.0.0.1', 33758)
-2026-12-05 20:29:54,660 INFO connected address=('127.0.0.1', 33760)
-2026-12-05 20:29:54,660 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:54,660 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:54,660 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:54,660 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:54,660 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:54,660 INFO disconnected address=('127.0.0.1', 33724)
-2026-12-05 20:29:54,660 INFO disconnected address=('127.0.0.1', 33734)
-2026-12-05 20:29:54,661 INFO disconnected address=('127.0.0.1', 33744)
-2026-12-05 20:29:54,661 INFO disconnected address=('127.0.0.1', 33758)
-2026-12-05 20:29:54,661 INFO disconnected address=('127.0.0.1', 33760)
-2026-12-05 20:29:54,661 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,662 INFO disconnected address=('127.0.0.1', 33702)
-2026-12-05 20:29:54,761 INFO server_stopped domain=a.test
-2026-12-05 20:29:54,780 INFO server_started domain=a.test address=('127.0.0.1', 34515)
-2026-12-05 20:29:54,780 INFO connected address=('127.0.0.1', 34132)
-2026-12-05 20:29:54,781 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
-2026-12-05 20:29:54,781 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
-2026-12-05 20:29:54,781 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
-2026-12-05 20:29:54,781 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
-2026-12-05 20:29:54,781 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
-2026-12-05 20:29:54,781 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
-2026-12-05 20:29:54,782 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
-2026-12-05 20:29:54,782 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
-2026-12-05 20:29:54,782 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,782 INFO disconnected address=('127.0.0.1', 34132)
-2026-12-05 20:29:54,881 INFO server_stopped domain=a.test
-2026-12-05 20:29:54,901 INFO server_started domain=a.test address=('127.0.0.1', 46771)
-2026-12-05 20:29:54,901 INFO connected address=('127.0.0.1', 37064)
-2026-12-05 20:29:54,901 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,901 INFO connected address=('127.0.0.1', 37078)
-2026-12-05 20:29:54,901 INFO disconnected address=('127.0.0.1', 37064)
-2026-12-05 20:29:54,902 INFO connected address=('127.0.0.1', 37080)
-2026-12-05 20:29:54,902 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:54,902 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:54,902 INFO disconnected address=('127.0.0.1', 37078)
-2026-12-05 20:29:54,902 INFO disconnected address=('127.0.0.1', 37080)
-2026-12-05 20:29:55,007 INFO server_stopped domain=a.test
-2026-12-05 20:29:55,024 INFO server_started domain=a.test address=('127.0.0.1', 38415)
-2026-12-05 20:29:55,025 INFO connected address=('127.0.0.1', 53016)
-2026-12-05 20:29:55,151 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:55,152 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:55,152 INFO disconnected address=('127.0.0.1', 53016)
-2026-12-05 20:29:55,231 INFO server_stopped domain=a.test
-2026-12-05 20:29:55,240 INFO server_started domain=a.test address=('127.0.0.1', 33567)
-2026-12-05 20:29:55,241 INFO connected address=('127.0.0.1', 60896)
-2026-12-05 20:29:55,365 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:55,488 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:55,491 INFO command=SEND code=200 msg_id=0002f05d-b341-471d-9712-02648ab00775 reason=success
-2026-12-05 20:29:55,493 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:55,494 INFO command=FETCH code=404 msg_id=0002f05d-b341-471d-9712-02648ab00775 reason=Message not found
-2026-12-05 20:29:55,494 INFO command=DELETE code=404 msg_id=0002f05d-b341-471d-9712-02648ab00775 reason=Message not found
-2026-12-05 20:29:55,494 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:55,495 INFO disconnected address=('127.0.0.1', 60896)
-2026-12-05 20:29:55,549 INFO server_stopped domain=a.test
-2026-12-05 20:29:55,557 INFO server_started domain=a.test address=('127.0.0.1', 39121)
-2026-12-05 20:29:55,558 INFO connected address=('127.0.0.1', 57436)
-2026-12-05 20:29:55,558 ERROR connection_closed reason=internal_error class=RuntimeError
-2026-12-05 20:29:55,558 INFO disconnected address=('127.0.0.1', 57436)
-2026-12-05 20:29:55,558 INFO connected address=('127.0.0.1', 57444)
-2026-12-05 20:29:55,558 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:55,558 INFO disconnected address=('127.0.0.1', 57444)
-2026-12-05 20:29:55,664 INFO server_stopped domain=a.test
-2026-12-05 20:29:55,674 INFO server_started domain=a.test address=('127.0.0.1', 45169)
-2026-12-05 20:29:55,674 INFO connected address=('127.0.0.1', 50698)
-2026-12-05 20:29:55,799 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:55,921 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:55,922 INFO command=FETCH code=400 msg_id=- reason=Invalid msg_id UUID
-2026-12-05 20:29:55,922 INFO command=FETCH code=400 msg_id=- reason=Invalid or missing msg_id
-2026-12-05 20:29:55,922 INFO command=FETCH code=400 msg_id=- reason=Invalid or missing msg_id
-2026-12-05 20:29:55,923 INFO command=FETCH code=400 msg_id=- reason=Invalid or missing msg_id
-2026-12-05 20:29:55,923 INFO command=DELETE code=400 msg_id=- reason=Invalid msg_id UUID
-2026-12-05 20:29:55,923 INFO command=DELETE code=400 msg_id=- reason=Invalid or missing msg_id
-2026-12-05 20:29:55,923 INFO command=DELETE code=400 msg_id=- reason=Invalid or missing msg_id
-2026-12-05 20:29:55,923 INFO command=DELETE code=400 msg_id=- reason=Invalid or missing msg_id
-2026-12-05 20:29:55,923 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:55,923 INFO disconnected address=('127.0.0.1', 50698)
-2026-12-05 20:29:55,981 INFO server_stopped domain=a.test
-2026-12-05 20:29:55,991 INFO server_started domain=a.test address=('127.0.0.1', 34683)
-2026-12-05 20:29:55,991 INFO connected address=('127.0.0.1', 53952)
-2026-12-05 20:29:55,991 WARNING command=ERROR code=400 reason=frame_length
-2026-12-05 20:29:55,991 INFO disconnected address=('127.0.0.1', 53952)
-2026-12-05 20:29:55,991 INFO connected address=('127.0.0.1', 53960)
-2026-12-05 20:29:55,992 WARNING command=ERROR code=400 reason=frame_length
-2026-12-05 20:29:55,992 INFO disconnected address=('127.0.0.1', 53960)
-2026-12-05 20:29:55,992 INFO connected address=('127.0.0.1', 53970)
-2026-12-05 20:29:55,992 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:55,992 INFO disconnected address=('127.0.0.1', 53970)
-2026-12-05 20:29:56,094 INFO server_stopped domain=a.test
-2026-12-05 20:29:56,104 INFO server_started domain=a.test address=('127.0.0.1', 40901)
-2026-12-05 20:29:56,104 INFO connected address=('127.0.0.1', 59700)
-2026-12-05 20:29:56,104 WARNING command=ERROR code=400 reason=invalid_json
-2026-12-05 20:29:56,104 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:56,104 INFO disconnected address=('127.0.0.1', 59700)
-2026-12-05 20:29:56,105 INFO connected address=('127.0.0.1', 59714)
-2026-12-05 20:29:56,105 WARNING command=ERROR code=400 reason=invalid_json
-2026-12-05 20:29:56,105 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:56,105 INFO disconnected address=('127.0.0.1', 59714)
-2026-12-05 20:29:56,105 INFO connected address=('127.0.0.1', 59718)
-2026-12-05 20:29:56,105 WARNING command=ERROR code=400 reason=invalid_json
-2026-12-05 20:29:56,105 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:56,105 INFO disconnected address=('127.0.0.1', 59718)
-2026-12-05 20:29:56,106 INFO connected address=('127.0.0.1', 59726)
-2026-12-05 20:29:56,106 WARNING command=ERROR code=400 reason=invalid_json
-2026-12-05 20:29:56,106 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:56,106 INFO disconnected address=('127.0.0.1', 59726)
-2026-12-05 20:29:56,211 INFO server_stopped domain=a.test
-2026-12-05 20:29:56,229 INFO server_started domain=a.test address=('127.0.0.1', 44163)
-2026-12-05 20:29:56,486 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:56,486 INFO disconnected address=('127.0.0.1', 45806)
-2026-12-05 20:29:56,546 INFO server_stopped domain=a.test
-2026-12-05 20:29:56,554 INFO server_started domain=a.test address=('127.0.0.1', 46577)
-2026-12-05 20:29:56,555 INFO connected address=('127.0.0.1', 37196)
-2026-12-05 20:29:56,555 INFO command=REGISTER code=400 msg_id=- reason=Invalid or missing user
-2026-12-05 20:29:56,555 INFO command=LOGIN code=400 msg_id=- reason=Invalid or missing password
-2026-12-05 20:29:56,687 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:56,687 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:56,687 INFO disconnected address=('127.0.0.1', 37196)
-2026-12-05 20:29:56,761 INFO server_stopped domain=a.test
-2026-12-05 20:29:56,770 INFO server_started domain=a.test address=('127.0.0.1', 33755)
-2026-12-05 20:29:56,770 INFO connected address=('127.0.0.1', 46656)
-2026-12-05 20:29:56,871 WARNING connection_closed reason=timeout
-2026-12-05 20:29:56,872 INFO disconnected address=('127.0.0.1', 46656)
-2026-12-05 20:29:56,873 INFO connected address=('127.0.0.1', 46670)
-2026-12-05 20:29:56,873 INFO command=QUIT code=200 msg_id=- reason=success
-2026-12-05 20:29:56,873 INFO disconnected address=('127.0.0.1', 46670)
-2026-12-05 20:29:56,978 INFO server_stopped domain=a.test
-2026-12-05 20:29:56,992 INFO server_started domain=a.test address=('127.0.0.1', 40107)
-2026-12-05 20:29:56,993 INFO connected address=('127.0.0.1', 44958)
-2026-12-05 20:29:56,993 INFO command=SEND code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:56,993 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:56,993 INFO command=FETCH code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:56,994 INFO command=DELETE code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:56,994 INFO command=RELAY code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:56,994 INFO command=HELLO code=451 msg_id=- reason=Peer commands not implemented in Part 1
-2026-12-05 20:29:57,119 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:57,242 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:57,243 INFO command=HELLO code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,243 INFO command=RELAY code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,243 INFO command=REGISTER code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,243 INFO command=LOGIN code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,243 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,243 INFO command=SEND code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,243 INFO command=FETCH code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,243 INFO command=DELETE code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,243 INFO command=LOGIN code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,243 INFO command=HELLO code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:29:57,244 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:57,244 INFO disconnected address=('127.0.0.1', 44958)
-2026-12-05 20:29:57,300 INFO server_stopped domain=a.test
-2026-12-05 20:29:57,309 INFO server_started domain=a.test address=('127.0.0.1', 35805)
-2026-12-05 20:29:57,309 INFO connected address=('127.0.0.1', 48040)
-2026-12-05 20:29:57,434 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:57,557 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:57,557 INFO command=SEND code=400 msg_id=- reason=Invalid or missing msg_id
-2026-12-05 20:29:57,558 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:57,558 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:57,558 INFO disconnected address=('127.0.0.1', 48040)
-2026-12-05 20:29:57,619 INFO server_stopped domain=a.test
-2026-12-05 20:29:57,628 INFO server_started domain=a.test address=('127.0.0.1', 39297)
-2026-12-05 20:29:57,629 INFO connected address=('127.0.0.1', 51436)
-2026-12-05 20:29:57,754 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:57,877 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:57,878 INFO command=SEND code=451 msg_id=bc63957f-bfe2-47c6-bae7-b20d768c501c reason=Destination timeout
-2026-12-05 20:29:57,878 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:57,878 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:57,879 INFO disconnected address=('127.0.0.1', 51436)
-2026-12-05 20:29:57,932 INFO server_stopped domain=a.test
-2026-12-05 20:29:57,950 INFO server_started domain=a.test address=('127.0.0.1', 45957)
-2026-12-05 20:29:57,950 INFO connected address=('127.0.0.1', 37104)
-2026-12-05 20:29:58,086 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:58,217 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:58,217 INFO connected address=('127.0.0.1', 37110)
-2026-12-05 20:29:58,343 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:58,467 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:58,468 INFO command=SEND code=451 msg_id=d7ddd39f-0fa1-4f1d-a0bd-920e1858da23 reason=Attachments not implemented in Part 1
-2026-12-05 20:29:58,469 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:58,469 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:58,469 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:58,470 INFO disconnected address=('127.0.0.1', 37110)
-2026-12-05 20:29:58,470 INFO disconnected address=('127.0.0.1', 37104)
-2026-12-05 20:29:58,524 INFO server_stopped domain=a.test
-2026-12-05 20:29:58,534 INFO server_started domain=a.test address=('127.0.0.1', 35219)
-2026-12-05 20:29:58,535 INFO connected address=('127.0.0.1', 38526)
-2026-12-05 20:29:58,661 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:58,787 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:58,787 INFO connected address=('127.0.0.1', 38542)
-2026-12-05 20:29:58,909 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:59,030 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:59,033 INFO command=SEND code=200 msg_id=1da8722a-88b7-4b2f-897b-293a6ad71029 reason=success
-2026-12-05 20:29:59,034 INFO command=SEND code=409 msg_id=1da8722a-88b7-4b2f-897b-293a6ad71029 reason=Message ID has different content
-2026-12-05 20:29:59,034 INFO command=SEND code=409 msg_id=1da8722a-88b7-4b2f-897b-293a6ad71029 reason=Message ID has different content
-2026-12-05 20:29:59,035 INFO command=SEND code=409 msg_id=1da8722a-88b7-4b2f-897b-293a6ad71029 reason=Message ID has different content
-2026-12-05 20:29:59,036 INFO command=SEND code=409 msg_id=1da8722a-88b7-4b2f-897b-293a6ad71029 reason=Message ID has different content
-2026-12-05 20:29:59,037 INFO command=FETCH code=200 msg_id=1da8722a-88b7-4b2f-897b-293a6ad71029 reason=success
-2026-12-05 20:29:59,037 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:59,037 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:59,037 INFO disconnected address=('127.0.0.1', 38526)
-2026-12-05 20:29:59,038 INFO disconnected address=('127.0.0.1', 38542)
-2026-12-05 20:29:59,095 INFO server_stopped domain=a.test
-2026-12-05 20:29:59,103 INFO server_started domain=a.test address=('127.0.0.1', 35871)
-2026-12-05 20:29:59,103 INFO connected address=('127.0.0.1', 56180)
-2026-12-05 20:29:59,228 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:59,351 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:59,352 INFO connected address=('127.0.0.1', 56188)
-2026-12-05 20:29:59,477 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:59,601 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:59,605 INFO command=SEND code=200 msg_id=18b6e3e7-a337-49ae-9760-f2fdd4c7651c reason=success
-2026-12-05 20:29:59,606 INFO command=SEND code=200 msg_id=18b6e3e7-a337-49ae-9760-f2fdd4c7651c reason=success
-2026-12-05 20:29:59,606 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:59,608 INFO command=DELETE code=200 msg_id=18b6e3e7-a337-49ae-9760-f2fdd4c7651c reason=success
-2026-12-05 20:29:59,609 INFO command=SEND code=200 msg_id=18b6e3e7-a337-49ae-9760-f2fdd4c7651c reason=success
-2026-12-05 20:29:59,609 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:29:59,609 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:59,609 INFO disconnected address=('127.0.0.1', 56180)
-2026-12-05 20:29:59,609 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:29:59,609 INFO disconnected address=('127.0.0.1', 56188)
-2026-12-05 20:29:59,665 INFO server_stopped domain=a.test
-2026-12-05 20:29:59,674 INFO server_started domain=a.test address=('127.0.0.1', 36353)
-2026-12-05 20:29:59,674 INFO connected address=('127.0.0.1', 59522)
-2026-12-05 20:29:59,796 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:29:59,916 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:29:59,917 INFO connected address=('127.0.0.1', 59534)
-2026-12-05 20:30:00,060 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:00,192 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:00,196 INFO command=SEND code=200 msg_id=8451376c-59ca-4e37-b1b4-bcb420cf2036 reason=success
-2026-12-05 20:30:00,196 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:00,196 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:00,196 INFO disconnected address=('127.0.0.1', 59534)
-2026-12-05 20:30:00,196 INFO disconnected address=('127.0.0.1', 59522)
-2026-12-05 20:30:00,225 INFO server_stopped domain=a.test
-2026-12-05 20:30:00,234 INFO server_started domain=a.test address=('127.0.0.1', 33975)
-2026-12-05 20:30:00,234 INFO connected address=('127.0.0.1', 60180)
-2026-12-05 20:30:00,371 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:00,495 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:00,495 INFO connected address=('127.0.0.1', 60186)
-2026-12-05 20:30:00,621 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:00,745 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:00,746 INFO command=SEND code=451 msg_id=7de64744-cdee-4bb3-a720-5e87974979ad reason=External relay not implemented in Part 1
-2026-12-05 20:30:00,746 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:00,746 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:00,746 INFO disconnected address=('127.0.0.1', 60186)
-2026-12-05 20:30:00,746 INFO disconnected address=('127.0.0.1', 60180)
-2026-12-05 20:30:00,802 INFO server_stopped domain=a.test
-2026-12-05 20:30:00,812 INFO server_started domain=a.test address=('127.0.0.1', 33455)
-2026-12-05 20:30:00,812 INFO connected address=('127.0.0.1', 60524)
-2026-12-05 20:30:00,942 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:01,111 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:01,111 INFO connected address=('127.0.0.1', 60540)
-2026-12-05 20:30:01,236 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:01,359 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:01,360 INFO command=SEND code=400 msg_id=191758ae-9f4f-4b90-8d04-8ca52daa581e reason=Invalid attachment metadata
-2026-12-05 20:30:01,361 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:01,361 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:01,361 INFO disconnected address=('127.0.0.1', 60524)
-2026-12-05 20:30:01,361 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:01,361 INFO disconnected address=('127.0.0.1', 60540)
-2026-12-05 20:30:01,416 INFO server_stopped domain=a.test
-2026-12-05 20:30:01,426 INFO server_started domain=a.test address=('127.0.0.1', 40239)
-2026-12-05 20:30:01,426 INFO connected address=('127.0.0.1', 49350)
-2026-12-05 20:30:01,552 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:01,675 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:01,675 INFO connected address=('127.0.0.1', 49352)
-2026-12-05 20:30:01,800 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:01,927 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:01,927 INFO command=SEND code=400 msg_id=62e35378-70fe-4fc1-a50e-51ccddf2a8d2 reason=Invalid or missing size
-2026-12-05 20:30:01,928 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:01,928 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:01,928 INFO disconnected address=('127.0.0.1', 49350)
-2026-12-05 20:30:01,928 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:01,928 INFO disconnected address=('127.0.0.1', 49352)
-2026-12-05 20:30:01,982 INFO server_stopped domain=a.test
-2026-12-05 20:30:01,992 INFO server_started domain=a.test address=('127.0.0.1', 36203)
-2026-12-05 20:30:01,992 INFO connected address=('127.0.0.1', 53164)
-2026-12-05 20:30:02,119 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:02,245 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:02,245 INFO connected address=('127.0.0.1', 53178)
-2026-12-05 20:30:02,373 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:02,498 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:02,499 INFO command=SEND code=400 msg_id=b333897d-8a57-4285-8b1e-3fde8a9e782d reason=Invalid or missing attachments
-2026-12-05 20:30:02,499 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:02,500 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:02,500 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:02,500 INFO disconnected address=('127.0.0.1', 53164)
-2026-12-05 20:30:02,500 INFO disconnected address=('127.0.0.1', 53178)
-2026-12-05 20:30:02,557 INFO server_stopped domain=a.test
-2026-12-05 20:30:02,567 INFO server_started domain=a.test address=('127.0.0.1', 35951)
-2026-12-05 20:30:02,567 INFO connected address=('127.0.0.1', 32866)
-2026-12-05 20:30:02,692 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:02,816 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:02,816 INFO connected address=('127.0.0.1', 32874)
-2026-12-05 20:30:02,941 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:03,065 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:03,065 INFO command=SEND code=400 msg_id=05f69f74-ff83-4e06-9c79-221d74775bb5 reason=Invalid or missing body
-2026-12-05 20:30:03,066 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:03,066 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:03,066 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:03,066 INFO disconnected address=('127.0.0.1', 32866)
-2026-12-05 20:30:03,066 INFO disconnected address=('127.0.0.1', 32874)
-2026-12-05 20:30:03,124 INFO server_stopped domain=a.test
-2026-12-05 20:30:03,135 INFO server_started domain=a.test address=('127.0.0.1', 37459)
-2026-12-05 20:30:03,135 INFO connected address=('127.0.0.1', 49694)
-2026-12-05 20:30:03,261 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:03,385 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:03,386 INFO connected address=('127.0.0.1', 49708)
-2026-12-05 20:30:03,513 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:03,637 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:03,637 INFO command=SEND code=400 msg_id=42fce25a-5eb7-4ddf-8b37-d3fbd00f3f19 reason=Invalid recipient address
-2026-12-05 20:30:03,638 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:03,638 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:03,638 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:03,638 INFO disconnected address=('127.0.0.1', 49694)
-2026-12-05 20:30:03,639 INFO disconnected address=('127.0.0.1', 49708)
-2026-12-05 20:30:03,694 INFO server_stopped domain=a.test
-2026-12-05 20:30:03,703 INFO server_started domain=a.test address=('127.0.0.1', 46061)
-2026-12-05 20:30:03,704 INFO connected address=('127.0.0.1', 51334)
-2026-12-05 20:30:03,830 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:03,953 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:03,954 INFO connected address=('127.0.0.1', 51348)
-2026-12-05 20:30:04,078 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:04,202 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:04,203 INFO command=SEND code=400 msg_id=c4492172-0fba-4970-82c3-d9bdc4507cfd reason=Invalid or missing subject
-2026-12-05 20:30:04,203 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:04,203 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:04,203 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:04,204 INFO disconnected address=('127.0.0.1', 51334)
-2026-12-05 20:30:04,204 INFO disconnected address=('127.0.0.1', 51348)
-2026-12-05 20:30:04,266 INFO server_stopped domain=a.test
-2026-12-05 20:30:04,276 INFO server_started domain=a.test address=('127.0.0.1', 41339)
-2026-12-05 20:30:04,276 INFO connected address=('127.0.0.1', 52096)
-2026-12-05 20:30:04,402 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:04,526 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:04,526 INFO connected address=('127.0.0.1', 52110)
-2026-12-05 20:30:04,652 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:04,774 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:04,775 INFO command=SEND code=400 msg_id=a660b129-a3bf-46d1-9c30-e45cb009b585 reason=Invalid recipient address
-2026-12-05 20:30:04,775 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:04,776 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:04,776 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:04,776 INFO disconnected address=('127.0.0.1', 52096)
-2026-12-05 20:30:04,776 INFO disconnected address=('127.0.0.1', 52110)
-2026-12-05 20:30:04,837 INFO server_stopped domain=a.test
-2026-12-05 20:30:04,846 INFO server_started domain=a.test address=('127.0.0.1', 37569)
-2026-12-05 20:30:04,846 INFO connected address=('127.0.0.1', 39390)
-2026-12-05 20:30:04,972 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:05,097 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:05,098 INFO connected address=('127.0.0.1', 39406)
-2026-12-05 20:30:05,223 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:05,347 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:05,347 INFO command=SEND code=400 msg_id=- reason=Invalid msg_id UUID
-2026-12-05 20:30:05,348 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:05,348 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:05,348 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:05,348 INFO disconnected address=('127.0.0.1', 39406)
-2026-12-05 20:30:05,348 INFO disconnected address=('127.0.0.1', 39390)
-2026-12-05 20:30:05,408 INFO server_stopped domain=a.test
-2026-12-05 20:30:05,418 INFO server_started domain=a.test address=('127.0.0.1', 40145)
-2026-12-05 20:30:05,418 INFO connected address=('127.0.0.1', 50328)
-2026-12-05 20:30:05,543 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:05,666 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:05,666 INFO connected address=('127.0.0.1', 50336)
-2026-12-05 20:30:05,792 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:05,915 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:05,916 INFO command=SEND code=400 msg_id=- reason=Invalid or missing msg_id
-2026-12-05 20:30:05,916 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:05,917 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:05,917 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:05,917 INFO disconnected address=('127.0.0.1', 50328)
-2026-12-05 20:30:05,917 INFO disconnected address=('127.0.0.1', 50336)
-2026-12-05 20:30:05,970 INFO server_stopped domain=a.test
-2026-12-05 20:30:05,979 INFO server_started domain=a.test address=('127.0.0.1', 41795)
-2026-12-05 20:30:05,979 INFO connected address=('127.0.0.1', 36382)
-2026-12-05 20:30:06,104 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:06,227 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:06,227 INFO connected address=('127.0.0.1', 36392)
-2026-12-05 20:30:06,353 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:06,477 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:06,478 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:06,481 INFO command=SEND code=200 msg_id=e90bc452-f735-4e46-95fd-09ba74825159 reason=success
-2026-12-05 20:30:06,482 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:06,482 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:06,484 INFO command=FETCH code=200 msg_id=e90bc452-f735-4e46-95fd-09ba74825159 reason=success
-2026-12-05 20:30:06,485 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:06,487 INFO command=DELETE code=200 msg_id=e90bc452-f735-4e46-95fd-09ba74825159 reason=success
-2026-12-05 20:30:06,487 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:06,488 INFO command=FETCH code=404 msg_id=e90bc452-f735-4e46-95fd-09ba74825159 reason=Message not found
-2026-12-05 20:30:06,488 INFO command=DELETE code=404 msg_id=e90bc452-f735-4e46-95fd-09ba74825159 reason=Message not found
-2026-12-05 20:30:06,488 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:06,488 INFO disconnected address=('127.0.0.1', 36382)
-2026-12-05 20:30:06,488 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:06,488 INFO disconnected address=('127.0.0.1', 36392)
-2026-12-05 20:30:06,533 INFO server_stopped domain=a.test
-2026-12-05 20:30:06,543 INFO server_started domain=a.test address=('127.0.0.1', 42071)
-2026-12-05 20:30:06,543 INFO connected address=('127.0.0.1', 37478)
-2026-12-05 20:30:06,669 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:06,796 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:06,797 INFO connected address=('127.0.0.1', 37484)
-2026-12-05 20:30:06,935 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:07,078 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:07,100 INFO command=SEND code=400 msg_id=301b3223-6a83-4123-8203-1e9790fe7244 reason=Mail too large for FETCH response
-2026-12-05 20:30:07,101 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:07,101 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:07,101 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:07,101 INFO disconnected address=('127.0.0.1', 37484)
-2026-12-05 20:30:07,101 INFO disconnected address=('127.0.0.1', 37478)
-2026-12-05 20:30:07,205 INFO server_stopped domain=a.test
-2026-12-05 20:30:07,214 INFO server_started domain=a.test address=('127.0.0.1', 45153)
-2026-12-05 20:30:07,214 INFO connected address=('127.0.0.1', 50430)
-2026-12-05 20:30:07,340 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:07,464 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:07,464 INFO connected address=('127.0.0.1', 50444)
-2026-12-05 20:30:07,589 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:07,712 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:07,712 INFO command=SEND code=400 msg_id=ef1320e9-9b1d-47b9-9091-3096703081b4 reason=Invalid or missing attachments
-2026-12-05 20:30:07,713 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:07,713 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:07,713 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:07,713 INFO disconnected address=('127.0.0.1', 50430)
-2026-12-05 20:30:07,713 INFO disconnected address=('127.0.0.1', 50444)
-2026-12-05 20:30:07,774 INFO server_stopped domain=a.test
-2026-12-05 20:30:07,782 INFO server_started domain=a.test address=('127.0.0.1', 37639)
-2026-12-05 20:30:07,783 INFO connected address=('127.0.0.1', 35824)
-2026-12-05 20:30:07,908 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:08,039 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:08,039 INFO connected address=('127.0.0.1', 35834)
-2026-12-05 20:30:08,165 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:08,288 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:08,288 INFO command=SEND code=400 msg_id=bd6250b9-bd49-4940-98d7-e279644d3983 reason=Invalid or missing body
-2026-12-05 20:30:08,289 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:08,290 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:08,290 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:08,290 INFO disconnected address=('127.0.0.1', 35824)
-2026-12-05 20:30:08,290 INFO disconnected address=('127.0.0.1', 35834)
-2026-12-05 20:30:08,357 INFO server_stopped domain=a.test
-2026-12-05 20:30:08,366 INFO server_started domain=a.test address=('127.0.0.1', 33183)
-2026-12-05 20:30:08,367 INFO connected address=('127.0.0.1', 33794)
-2026-12-05 20:30:08,492 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:08,615 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:08,615 INFO connected address=('127.0.0.1', 33806)
-2026-12-05 20:30:08,740 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:08,864 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:08,865 INFO command=SEND code=550 msg_id=dd3d9f96-a637-4a93-a41c-ca77d16782dc reason=Recipient not found
-2026-12-05 20:30:08,865 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:08,865 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:08,865 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:08,866 INFO disconnected address=('127.0.0.1', 33794)
-2026-12-05 20:30:08,866 INFO disconnected address=('127.0.0.1', 33806)
-2026-12-05 20:30:08,927 INFO server_stopped domain=a.test
-2026-12-05 20:30:08,936 INFO server_started domain=a.test address=('127.0.0.1', 38175)
-2026-12-05 20:30:08,936 INFO connected address=('127.0.0.1', 59286)
-2026-12-05 20:30:09,063 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:09,187 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:09,187 INFO connected address=('127.0.0.1', 59300)
-2026-12-05 20:30:09,309 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:09,429 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:09,429 INFO command=SEND code=400 msg_id=b8165ff9-f186-4597-9e4e-f090f16572cd reason=Invalid or missing subject
-2026-12-05 20:30:09,430 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:09,430 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:09,430 INFO disconnected address=('127.0.0.1', 59286)
-2026-12-05 20:30:09,430 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:09,430 INFO disconnected address=('127.0.0.1', 59300)
-2026-12-05 20:30:09,491 INFO server_stopped domain=a.test
-2026-12-05 20:30:09,499 INFO server_started domain=a.test address=('127.0.0.1', 45631)
-2026-12-05 20:30:09,500 INFO connected address=('127.0.0.1', 39958)
-2026-12-05 20:30:09,625 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:09,749 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:09,750 INFO connected address=('127.0.0.1', 39972)
-2026-12-05 20:30:09,875 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:10,002 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:10,003 INFO command=SEND code=400 msg_id=ecfc289a-f277-43b1-b9d3-b84184f17df9 reason=Invalid or missing to
-2026-12-05 20:30:10,004 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:10,004 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:10,004 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:10,004 INFO disconnected address=('127.0.0.1', 39958)
-2026-12-05 20:30:10,005 INFO disconnected address=('127.0.0.1', 39972)
-2026-12-05 20:30:10,058 INFO server_stopped domain=a.test
-2026-12-05 20:30:10,068 INFO server_started domain=a.test address=('127.0.0.1', 37721)
-2026-12-05 20:30:10,068 INFO connected address=('127.0.0.1', 39932)
-2026-12-05 20:30:10,194 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:10,319 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:10,319 INFO connected address=('127.0.0.1', 39942)
-2026-12-05 20:30:10,446 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:10,569 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:10,572 INFO command=SEND code=200 msg_id=795063c9-1487-4f46-84bc-72486a44a0bb reason=success
-2026-12-05 20:30:10,573 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:10,573 INFO command=FETCH code=404 msg_id=795063c9-1487-4f46-84bc-72486a44a0bb reason=Message not found
-2026-12-05 20:30:10,574 INFO command=DELETE code=404 msg_id=795063c9-1487-4f46-84bc-72486a44a0bb reason=Message not found
-2026-12-05 20:30:10,574 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:10,575 INFO command=FETCH code=404 msg_id=4e089f7c-ffd2-4b46-b3d2-734f244dddba reason=Message not found
-2026-12-05 20:30:10,575 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:10,575 INFO disconnected address=('127.0.0.1', 39932)
-2026-12-05 20:30:10,575 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:10,575 INFO disconnected address=('127.0.0.1', 39942)
-2026-12-05 20:30:10,630 INFO server_stopped domain=a.test
-2026-12-05 20:30:10,639 INFO server_started domain=a.test address=('127.0.0.1', 42697)
-2026-12-05 20:30:10,639 INFO connected address=('127.0.0.1', 35826)
-2026-12-05 20:30:10,766 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:10,892 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:10,893 INFO connected address=('127.0.0.1', 35832)
-2026-12-05 20:30:11,019 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:11,142 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:11,145 ERROR database_failure command=SEND reason=IntegrityError
-2026-12-05 20:30:11,145 INFO command=SEND code=451 msg_id=bb165c24-59f1-46fd-81c8-ed666d2d2614 reason=Temporary storage failure
-2026-12-05 20:30:11,149 INFO command=SEND code=200 msg_id=bb165c24-59f1-46fd-81c8-ed666d2d2614 reason=success
-2026-12-05 20:30:11,149 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:11,150 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:11,150 INFO disconnected address=('127.0.0.1', 35826)
-2026-12-05 20:30:11,150 INFO disconnected address=('127.0.0.1', 35832)
-2026-12-05 20:30:11,197 INFO server_stopped domain=a.test
-2026-12-05 20:30:11,207 INFO server_started domain=a.test address=('127.0.0.1', 43705)
-2026-12-05 20:30:11,207 INFO connected address=('127.0.0.1', 40658)
-2026-12-05 20:30:11,338 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:11,506 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:11,506 INFO connected address=('127.0.0.1', 40674)
-2026-12-05 20:30:11,631 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:11,754 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:11,757 INFO command=SEND code=200 msg_id=ed5ca974-5582-4b29-8988-17304814d883 reason=success
-2026-12-05 20:30:11,759 INFO command=FETCH code=200 msg_id=ed5ca974-5582-4b29-8988-17304814d883 reason=success
-2026-12-05 20:30:11,759 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:11,759 INFO disconnected address=('127.0.0.1', 40658)
-2026-12-05 20:30:11,759 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:11,759 INFO disconnected address=('127.0.0.1', 40674)
-2026-12-05 20:30:11,809 INFO server_stopped domain=a.test
-2026-12-05 20:30:11,819 INFO server_started domain=a.test address=('127.0.0.1', 36055)
-2026-12-05 20:30:11,819 INFO connected address=('127.0.0.1', 51134)
-2026-12-05 20:30:11,945 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:12,069 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:12,069 INFO connected address=('127.0.0.1', 51146)
-2026-12-05 20:30:12,194 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:12,318 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:12,319 ERROR database_failure command=SEND reason=OperationalError
-2026-12-05 20:30:12,319 INFO command=SEND code=451 msg_id=fafffd7f-8cfd-4921-9cff-c022cfebd3d0 reason=Temporary storage failure
-2026-12-05 20:30:12,320 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:12,323 INFO command=SEND code=200 msg_id=fafffd7f-8cfd-4921-9cff-c022cfebd3d0 reason=success
-2026-12-05 20:30:12,323 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:12,323 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:12,324 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:12,324 INFO disconnected address=('127.0.0.1', 51134)
-2026-12-05 20:30:12,324 INFO disconnected address=('127.0.0.1', 51146)
-2026-12-05 20:30:12,382 INFO server_stopped domain=a.test
-2026-12-05 20:30:12,391 INFO server_started domain=a.test address=('127.0.0.1', 43551)
-2026-12-05 20:30:12,493 INFO server_stopped domain=a.test
-2026-12-05 20:30:12,502 INFO server_started domain=a.test address=('127.0.0.1', 36219)
-2026-12-05 20:30:12,509 INFO connected address=('127.0.0.1', 44110)
-2026-12-05 20:30:12,633 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:12,757 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:13,123 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:13,123 INFO disconnected address=('127.0.0.1', 44110)
-2026-12-05 20:30:13,227 INFO server_stopped domain=a.test
-2026-12-05 20:30:13,236 INFO server_started domain=a.test address=('127.0.0.1', 40093)
-2026-12-05 20:30:13,236 INFO connected address=('127.0.0.1', 37418)
-2026-12-05 20:30:13,365 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:13,533 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:13,534 INFO connected address=('127.0.0.1', 37428)
-2026-12-05 20:30:13,659 INFO command=REGISTER code=200 msg_id=- reason=success
-2026-12-05 20:30:13,782 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:13,785 INFO command=SEND code=200 msg_id=76b05654-478f-43ef-a789-2619db414dad reason=success
-2026-12-05 20:30:13,787 INFO command=SEND code=200 msg_id=58dc04cd-6ced-419a-94cb-cc0d3278e400 reason=success
-2026-12-05 20:30:13,789 INFO command=SEND code=200 msg_id=08c02da2-c798-4d34-932f-e7db68c18ed1 reason=success
-2026-12-05 20:30:13,791 INFO command=FETCH code=200 msg_id=76b05654-478f-43ef-a789-2619db414dad reason=success
-2026-12-05 20:30:13,793 INFO command=DELETE code=200 msg_id=58dc04cd-6ced-419a-94cb-cc0d3278e400 reason=success
-2026-12-05 20:30:13,793 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:13,793 INFO disconnected address=('127.0.0.1', 37418)
-2026-12-05 20:30:13,793 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:13,793 INFO disconnected address=('127.0.0.1', 37428)
-2026-12-05 20:30:13,836 INFO server_stopped domain=a.test
-2026-12-05 20:30:13,838 INFO server_started domain=a.test address=('127.0.0.1', 34505)
-2026-12-05 20:30:13,838 INFO connected address=('127.0.0.1', 54360)
-2026-12-05 20:30:13,838 INFO connected address=('127.0.0.1', 54376)
-2026-12-05 20:30:13,838 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
-2026-12-05 20:30:13,957 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:14,078 INFO command=LOGIN code=200 msg_id=- reason=success
-2026-12-05 20:30:14,079 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:14,079 INFO command=FETCH code=404 msg_id=58dc04cd-6ced-419a-94cb-cc0d3278e400 reason=Message not found
-2026-12-05 20:30:14,080 INFO command=SEND code=200 msg_id=58dc04cd-6ced-419a-94cb-cc0d3278e400 reason=success
-2026-12-05 20:30:14,080 INFO command=LIST code=200 msg_id=- reason=success
-2026-12-05 20:30:14,081 INFO command=SEND code=409 msg_id=58dc04cd-6ced-419a-94cb-cc0d3278e400 reason=Message ID has different content
-2026-12-05 20:30:14,081 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:14,081 INFO disconnected address=('127.0.0.1', 54360)
-2026-12-05 20:30:14,081 INFO connection_closed reason=peer_disconnect_or_io_failure
-2026-12-05 20:30:14,081 INFO disconnected address=('127.0.0.1', 54376)
-2026-12-05 20:30:14,146 INFO server_stopped domain=a.test
+2026-12-05 20:58:21,644 INFO server_started domain=a.test address=('127.0.0.1', 45355)
+2026-12-05 20:58:21,653 INFO connected address=('127.0.0.1', 34968)
+2026-12-05 20:58:21,654 INFO command=REGISTER code=400 msg_id=- reason=Invalid account fields
+2026-12-05 20:58:21,654 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:21,654 INFO disconnected address=('127.0.0.1', 34968)
+2026-12-05 20:58:21,754 INFO server_stopped domain=a.test
+2026-12-05 20:58:21,765 INFO server_started domain=a.test address=('127.0.0.1', 46755)
+2026-12-05 20:58:21,765 INFO connected address=('127.0.0.1', 58744)
+2026-12-05 20:58:21,907 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:22,047 INFO command=REGISTER code=409 msg_id=- reason=User already exists
+2026-12-05 20:58:22,172 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:22,173 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:22,173 INFO disconnected address=('127.0.0.1', 58744)
+2026-12-05 20:58:22,274 INFO server_stopped domain=a.test
+2026-12-05 20:58:22,284 INFO server_started domain=a.test address=('127.0.0.1', 34599)
+2026-12-05 20:58:22,284 INFO connected address=('127.0.0.1', 58322)
+2026-12-05 20:58:22,285 INFO command=REGISTER code=400 msg_id=- reason=Invalid account fields
+2026-12-05 20:58:22,285 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:22,285 INFO disconnected address=('127.0.0.1', 58322)
+2026-12-05 20:58:22,387 INFO server_stopped domain=a.test
+2026-12-05 20:58:22,396 INFO server_started domain=a.test address=('127.0.0.1', 37959)
+2026-12-05 20:58:22,397 INFO connected address=('127.0.0.1', 54280)
+2026-12-05 20:58:22,397 INFO command=REGISTER code=400 msg_id=- reason=Invalid account fields
+2026-12-05 20:58:22,397 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:22,397 INFO disconnected address=('127.0.0.1', 54280)
+2026-12-05 20:58:22,499 INFO server_stopped domain=a.test
+2026-12-05 20:58:22,509 INFO server_started domain=a.test address=('127.0.0.1', 37805)
+2026-12-05 20:58:22,509 INFO connected address=('127.0.0.1', 51664)
+2026-12-05 20:58:22,510 INFO command=LOGIN code=401 msg_id=- reason=Invalid credentials
+2026-12-05 20:58:22,640 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:22,767 INFO command=LOGIN code=401 msg_id=- reason=Invalid credentials
+2026-12-05 20:58:22,896 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:22,897 INFO command=LOGIN code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:22,897 INFO command=REGISTER code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:22,897 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:22,897 INFO disconnected address=('127.0.0.1', 51664)
+2026-12-05 20:58:22,916 INFO server_stopped domain=a.test
+2026-12-05 20:58:22,925 INFO server_started domain=a.test address=('127.0.0.1', 43385)
+2026-12-05 20:58:22,926 INFO connected address=('127.0.0.1', 51374)
+2026-12-05 20:58:22,926 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:22,926 INFO disconnected address=('127.0.0.1', 51374)
+2026-12-05 20:58:22,926 INFO connected address=('127.0.0.1', 51380)
+2026-12-05 20:58:23,057 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:23,186 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:23,187 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:23,187 INFO disconnected address=('127.0.0.1', 51380)
+2026-12-05 20:58:23,187 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:23,237 INFO server_stopped domain=a.test
+2026-12-05 20:58:23,247 INFO server_started domain=a.test address=('127.0.0.1', 46821)
+2026-12-05 20:58:23,247 INFO connected address=('127.0.0.1', 42300)
+2026-12-05 20:58:23,374 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:23,374 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:23,374 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:23,374 INFO disconnected address=('127.0.0.1', 42300)
+2026-12-05 20:58:23,450 INFO server_stopped domain=a.test
+2026-12-05 20:58:23,458 INFO server_started domain=a.test address=('127.0.0.1', 43549)
+2026-12-05 20:58:23,459 INFO connected address=('127.0.0.1', 55574)
+2026-12-05 20:58:23,589 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:23,756 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:23,757 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:23,757 INFO disconnected address=('127.0.0.1', 55574)
+2026-12-05 20:58:23,761 INFO server_stopped domain=a.test
+2026-12-05 20:58:23,771 INFO server_started domain=a.test address=('127.0.0.1', 43405)
+2026-12-05 20:58:23,771 INFO connected address=('127.0.0.1', 55536)
+2026-12-05 20:58:23,899 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:24,030 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:24,031 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:24,032 INFO connected address=('127.0.0.1', 55550)
+2026-12-05 20:58:24,159 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:24,160 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:24,160 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:24,160 INFO disconnected address=('127.0.0.1', 55536)
+2026-12-05 20:58:24,160 INFO disconnected address=('127.0.0.1', 55550)
+2026-12-05 20:58:24,236 INFO server_stopped domain=a.test
+2026-12-05 20:58:24,247 INFO server_started domain=a.test address=('127.0.0.1', 43617)
+2026-12-05 20:58:24,247 INFO connected address=('127.0.0.1', 39588)
+2026-12-05 20:58:24,247 INFO command=REGISTER code=400 msg_id=- reason=Invalid or missing password
+2026-12-05 20:58:24,247 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:24,248 INFO disconnected address=('127.0.0.1', 39588)
+2026-12-05 20:58:24,348 INFO server_stopped domain=a.test
+2026-12-05 20:58:24,358 INFO server_started domain=a.test address=('127.0.0.1', 44619)
+2026-12-05 20:58:24,358 INFO connected address=('127.0.0.1', 58476)
+2026-12-05 20:58:24,358 INFO command=REGISTER code=400 msg_id=- reason=Invalid or missing user
+2026-12-05 20:58:24,358 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:24,358 INFO disconnected address=('127.0.0.1', 58476)
+2026-12-05 20:58:24,463 INFO server_stopped domain=a.test
+2026-12-05 20:58:24,475 INFO server_started domain=a.test address=('127.0.0.1', 37369)
+2026-12-05 20:58:24,476 INFO connected address=('127.0.0.1', 37786)
+2026-12-05 20:58:24,476 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:24,477 INFO disconnected address=('127.0.0.1', 37786)
+2026-12-05 20:58:24,578 INFO server_stopped domain=a.test
+2026-12-05 20:58:24,591 INFO server_started domain=a.test address=('127.0.0.1', 38897)
+2026-12-05 20:58:24,592 INFO server_stopped domain=a.test
+2026-12-05 20:58:24,606 INFO server_started domain=a.test address=('127.0.0.1', 36889)
+2026-12-05 20:58:24,607 INFO connected address=('127.0.0.1', 45870)
+2026-12-05 20:58:24,608 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:24,608 INFO disconnected address=('127.0.0.1', 45870)
+2026-12-05 20:58:24,709 INFO server_stopped domain=a.test
+2026-12-05 20:58:24,719 INFO server_started domain=a.test address=('127.0.0.1', 34657)
+2026-12-05 20:58:24,719 INFO server_stopped domain=a.test
+2026-12-05 20:58:24,729 INFO server_started domain=a.test address=('127.0.0.1', 44099)
+2026-12-05 20:58:24,729 INFO connected address=('127.0.0.1', 46736)
+2026-12-05 20:58:24,863 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:24,996 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:25,000 INFO command=SEND code=200 msg_id=dd242129-7c9e-412f-9ce2-d4902f1642b0 reason=success
+2026-12-05 20:58:25,003 INFO command=FETCH code=200 msg_id=dd242129-7c9e-412f-9ce2-d4902f1642b0 reason=success
+2026-12-05 20:58:25,003 INFO connected address=('127.0.0.1', 46750)
+2026-12-05 20:58:25,004 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,005 INFO connected address=('127.0.0.1', 46752)
+2026-12-05 20:58:25,005 INFO disconnected address=('127.0.0.1', 46750)
+2026-12-05 20:58:25,005 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,006 INFO disconnected address=('127.0.0.1', 46752)
+2026-12-05 20:58:25,006 INFO connected address=('127.0.0.1', 46760)
+2026-12-05 20:58:25,007 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,007 INFO connected address=('127.0.0.1', 46766)
+2026-12-05 20:58:25,007 INFO disconnected address=('127.0.0.1', 46760)
+2026-12-05 20:58:25,008 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,008 INFO disconnected address=('127.0.0.1', 46766)
+2026-12-05 20:58:25,008 INFO connected address=('127.0.0.1', 46780)
+2026-12-05 20:58:25,009 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,009 INFO disconnected address=('127.0.0.1', 46780)
+2026-12-05 20:58:25,009 INFO connected address=('127.0.0.1', 46792)
+2026-12-05 20:58:25,010 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,011 INFO connected address=('127.0.0.1', 46800)
+2026-12-05 20:58:25,011 INFO disconnected address=('127.0.0.1', 46792)
+2026-12-05 20:58:25,011 ERROR connection_closed command=FETCH code=none msg_id=- reason=internal_error class=KeyError
+2026-12-05 20:58:25,012 INFO disconnected address=('127.0.0.1', 46800)
+2026-12-05 20:58:25,012 INFO connected address=('127.0.0.1', 46814)
+2026-12-05 20:58:25,013 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,013 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,013 INFO disconnected address=('127.0.0.1', 46814)
+2026-12-05 20:58:25,013 INFO disconnected address=('127.0.0.1', 46736)
+2026-12-05 20:58:25,113 INFO server_stopped domain=a.test
+2026-12-05 20:58:25,128 INFO server_started domain=a.test address=('127.0.0.1', 36605)
+2026-12-05 20:58:25,129 INFO connected address=('127.0.0.1', 39316)
+2026-12-05 20:58:25,130 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,130 INFO disconnected address=('127.0.0.1', 39316)
+2026-12-05 20:58:25,130 INFO connected address=('127.0.0.1', 39318)
+2026-12-05 20:58:25,131 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,131 INFO disconnected address=('127.0.0.1', 39318)
+2026-12-05 20:58:25,131 INFO connected address=('127.0.0.1', 39330)
+2026-12-05 20:58:25,132 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,132 INFO disconnected address=('127.0.0.1', 39330)
+2026-12-05 20:58:25,132 INFO connected address=('127.0.0.1', 39334)
+2026-12-05 20:58:25,133 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,133 INFO disconnected address=('127.0.0.1', 39334)
+2026-12-05 20:58:25,133 INFO connected address=('127.0.0.1', 39336)
+2026-12-05 20:58:25,134 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,134 INFO connected address=('127.0.0.1', 39344)
+2026-12-05 20:58:25,134 INFO disconnected address=('127.0.0.1', 39336)
+2026-12-05 20:58:25,134 ERROR connection_closed command=FETCH code=none msg_id=- reason=internal_error class=TypeError
+2026-12-05 20:58:25,135 INFO disconnected address=('127.0.0.1', 39344)
+2026-12-05 20:58:25,135 INFO connected address=('127.0.0.1', 39354)
+2026-12-05 20:58:25,135 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,136 INFO disconnected address=('127.0.0.1', 39354)
+2026-12-05 20:58:25,241 INFO server_stopped domain=a.test
+2026-12-05 20:58:25,252 INFO server_started domain=a.test address=('127.0.0.1', 37689)
+2026-12-05 20:58:25,252 INFO connected address=('127.0.0.1', 45456)
+2026-12-05 20:58:25,379 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:25,504 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:25,505 ERROR database_failure command=SEND reason=OperationalError
+2026-12-05 20:58:25,505 INFO command=SEND code=451 msg_id=e133f418-79b2-4e33-970c-17802d88bb48 reason=Temporary storage failure
+2026-12-05 20:58:25,508 INFO command=SEND code=200 msg_id=e133f418-79b2-4e33-970c-17802d88bb48 reason=success
+2026-12-05 20:58:25,511 INFO command=FETCH code=200 msg_id=e133f418-79b2-4e33-970c-17802d88bb48 reason=success
+2026-12-05 20:58:25,511 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,511 INFO disconnected address=('127.0.0.1', 45456)
+2026-12-05 20:58:25,559 INFO server_stopped domain=a.test
+2026-12-05 20:58:25,569 INFO server_started domain=a.test address=('127.0.0.1', 39229)
+2026-12-05 20:58:25,569 INFO connected address=('127.0.0.1', 54932)
+2026-12-05 20:58:25,697 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:25,823 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:25,824 ERROR database_failure command=SEND reason=OperationalError
+2026-12-05 20:58:25,824 INFO command=SEND code=451 msg_id=f74d3108-b13c-429a-b511-f3a9d70ac301 reason=Temporary storage failure
+2026-12-05 20:58:25,828 INFO command=SEND code=200 msg_id=f74d3108-b13c-429a-b511-f3a9d70ac301 reason=success
+2026-12-05 20:58:25,830 INFO command=FETCH code=200 msg_id=f74d3108-b13c-429a-b511-f3a9d70ac301 reason=success
+2026-12-05 20:58:25,831 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:25,831 INFO disconnected address=('127.0.0.1', 54932)
+2026-12-05 20:58:25,877 INFO server_stopped domain=a.test
+2026-12-05 20:58:25,887 INFO server_started domain=a.test address=('127.0.0.1', 43419)
+2026-12-05 20:58:25,887 INFO connected address=('127.0.0.1', 33946)
+2026-12-05 20:58:26,014 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:26,137 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:26,138 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:26,138 INFO disconnected address=('127.0.0.1', 33946)
+2026-12-05 20:58:26,138 INFO connected address=('127.0.0.1', 33962)
+2026-12-05 20:58:26,138 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:26,259 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:26,260 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:26,260 INFO disconnected address=('127.0.0.1', 33962)
+2026-12-05 20:58:26,346 INFO server_stopped domain=a.test
+2026-12-05 20:58:26,356 INFO server_started domain=a.test address=('127.0.0.1', 33297)
+2026-12-05 20:58:26,357 INFO connected address=('127.0.0.1', 33408)
+2026-12-05 20:58:26,480 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:26,599 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:26,600 ERROR database_failure command=SEND reason=OperationalError
+2026-12-05 20:58:26,600 INFO command=SEND code=451 msg_id=b7ce6ffe-addd-48a7-b971-a22134f56386 reason=Temporary storage failure
+2026-12-05 20:58:26,603 INFO command=SEND code=200 msg_id=b7ce6ffe-addd-48a7-b971-a22134f56386 reason=success
+2026-12-05 20:58:26,603 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:26,603 INFO disconnected address=('127.0.0.1', 33408)
+2026-12-05 20:58:26,669 INFO server_stopped domain=a.test
+2026-12-05 20:58:26,678 INFO server_started domain=a.test address=('127.0.0.1', 46251)
+2026-12-05 20:58:26,679 INFO connected address=('127.0.0.1', 60972)
+2026-12-05 20:58:26,806 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:26,932 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:26,932 INFO connected address=('127.0.0.1', 60984)
+2026-12-05 20:58:27,058 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:27,183 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:27,184 ERROR database_failure command=SEND reason=OperationalError
+2026-12-05 20:58:27,184 INFO command=SEND code=451 msg_id=1ee9908a-5a6e-4dc9-9377-04dab5ab6aa8 reason=Temporary storage failure
+2026-12-05 20:58:27,184 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:27,184 INFO disconnected address=('127.0.0.1', 60972)
+2026-12-05 20:58:27,184 INFO connected address=('127.0.0.1', 60996)
+2026-12-05 20:58:27,304 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:27,305 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:27,305 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:27,305 INFO disconnected address=('127.0.0.1', 60996)
+2026-12-05 20:58:27,306 INFO connected address=('127.0.0.1', 32776)
+2026-12-05 20:58:27,427 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:27,431 INFO command=SEND code=200 msg_id=1ee9908a-5a6e-4dc9-9377-04dab5ab6aa8 reason=success
+2026-12-05 20:58:27,431 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:27,431 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:27,431 INFO disconnected address=('127.0.0.1', 32776)
+2026-12-05 20:58:27,431 INFO disconnected address=('127.0.0.1', 60984)
+2026-12-05 20:58:27,515 INFO server_stopped domain=a.test
+2026-12-05 20:58:27,525 INFO server_started domain=a.test address=('127.0.0.1', 43645)
+2026-12-05 20:58:27,525 INFO connected address=('127.0.0.1', 51120)
+2026-12-05 20:58:27,651 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:27,779 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:27,782 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:27,783 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:27,784 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:27,784 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:27,785 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:27,785 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:27,785 INFO disconnected address=('127.0.0.1', 51120)
+2026-12-05 20:58:27,834 INFO server_stopped domain=a.test
+2026-12-05 20:58:27,843 INFO server_started domain=a.test address=('127.0.0.1', 44579)
+2026-12-05 20:58:27,843 INFO connected address=('127.0.0.1', 53096)
+2026-12-05 20:58:27,965 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:28,085 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:28,242 INFO command=SEND code=200 msg_id=511cbcf6-8c46-4b71-8830-49b43bdd5bc8 reason=success
+2026-12-05 20:58:28,242 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:28,242 INFO disconnected address=('127.0.0.1', 53096)
+2026-12-05 20:58:28,341 INFO connected address=('127.0.0.1', 53104)
+2026-12-05 20:58:28,341 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:28,470 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:28,471 INFO command=SEND code=200 msg_id=511cbcf6-8c46-4b71-8830-49b43bdd5bc8 reason=success
+2026-12-05 20:58:28,472 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:28,472 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:28,472 INFO disconnected address=('127.0.0.1', 53104)
+2026-12-05 20:58:28,545 INFO server_stopped domain=a.test
+2026-12-05 20:58:28,554 INFO server_started domain=a.test address=('127.0.0.1', 37883)
+2026-12-05 20:58:28,555 INFO server_stopped domain=a.test
+2026-12-05 20:58:28,564 INFO server_started domain=a.test address=('127.0.0.1', 36387)
+2026-12-05 20:58:28,564 INFO connected address=('127.0.0.1', 36270)
+2026-12-05 20:58:28,697 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:28,823 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:28,829 INFO connected address=('127.0.0.1', 36274)
+2026-12-05 20:58:28,830 INFO connected address=('127.0.0.1', 36276)
+2026-12-05 20:58:28,831 INFO connected address=('127.0.0.1', 36280)
+2026-12-05 20:58:28,832 INFO connected address=('127.0.0.1', 36288)
+2026-12-05 20:58:28,832 INFO connected address=('127.0.0.1', 36290)
+2026-12-05 20:58:28,961 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:28,981 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:28,981 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:28,986 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:28,990 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:28,994 INFO command=SEND code=200 msg_id=f8b7cf2d-5a1d-4e21-bd8c-65a3dcfd28e2 reason=success
+2026-12-05 20:58:28,996 INFO command=SEND code=409 msg_id=f8b7cf2d-5a1d-4e21-bd8c-65a3dcfd28e2 reason=Message ID has different content
+2026-12-05 20:58:28,997 INFO command=SEND code=409 msg_id=f8b7cf2d-5a1d-4e21-bd8c-65a3dcfd28e2 reason=Message ID has different content
+2026-12-05 20:58:29,003 INFO command=SEND code=409 msg_id=f8b7cf2d-5a1d-4e21-bd8c-65a3dcfd28e2 reason=Message ID has different content
+2026-12-05 20:58:29,005 INFO command=SEND code=409 msg_id=f8b7cf2d-5a1d-4e21-bd8c-65a3dcfd28e2 reason=Message ID has different content
+2026-12-05 20:58:29,006 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:29,008 INFO command=FETCH code=200 msg_id=f8b7cf2d-5a1d-4e21-bd8c-65a3dcfd28e2 reason=success
+2026-12-05 20:58:29,008 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,009 INFO disconnected address=('127.0.0.1', 36270)
+2026-12-05 20:58:29,009 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,009 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,009 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,009 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,009 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,009 INFO disconnected address=('127.0.0.1', 36274)
+2026-12-05 20:58:29,009 INFO disconnected address=('127.0.0.1', 36276)
+2026-12-05 20:58:29,009 INFO disconnected address=('127.0.0.1', 36280)
+2026-12-05 20:58:29,009 INFO disconnected address=('127.0.0.1', 36288)
+2026-12-05 20:58:29,009 INFO disconnected address=('127.0.0.1', 36290)
+2026-12-05 20:58:29,034 INFO server_stopped domain=a.test
+2026-12-05 20:58:29,043 INFO server_started domain=a.test address=('127.0.0.1', 45603)
+2026-12-05 20:58:29,044 INFO connected address=('127.0.0.1', 57326)
+2026-12-05 20:58:29,173 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:29,294 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:29,295 INFO connected address=('127.0.0.1', 57330)
+2026-12-05 20:58:29,418 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:29,537 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:29,539 INFO connected address=('127.0.0.1', 57346)
+2026-12-05 20:58:29,539 INFO connected address=('127.0.0.1', 57356)
+2026-12-05 20:58:29,540 INFO connected address=('127.0.0.1', 57362)
+2026-12-05 20:58:29,540 INFO connected address=('127.0.0.1', 57374)
+2026-12-05 20:58:29,541 INFO connected address=('127.0.0.1', 57380)
+2026-12-05 20:58:29,663 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:29,664 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:29,666 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:29,666 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:29,666 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:29,670 INFO command=SEND code=200 msg_id=79c86a0d-d66c-4899-bd5f-bc20e7ca7b2b reason=success
+2026-12-05 20:58:29,673 INFO command=SEND code=200 msg_id=79c86a0d-d66c-4899-bd5f-bc20e7ca7b2b reason=success
+2026-12-05 20:58:29,673 INFO command=SEND code=200 msg_id=79c86a0d-d66c-4899-bd5f-bc20e7ca7b2b reason=success
+2026-12-05 20:58:29,680 INFO command=SEND code=200 msg_id=79c86a0d-d66c-4899-bd5f-bc20e7ca7b2b reason=success
+2026-12-05 20:58:29,681 INFO command=SEND code=200 msg_id=79c86a0d-d66c-4899-bd5f-bc20e7ca7b2b reason=success
+2026-12-05 20:58:29,682 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:29,682 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,682 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,682 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,682 INFO disconnected address=('127.0.0.1', 57326)
+2026-12-05 20:58:29,682 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,682 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,682 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,682 INFO disconnected address=('127.0.0.1', 57330)
+2026-12-05 20:58:29,682 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:29,682 INFO disconnected address=('127.0.0.1', 57346)
+2026-12-05 20:58:29,683 INFO disconnected address=('127.0.0.1', 57356)
+2026-12-05 20:58:29,683 INFO disconnected address=('127.0.0.1', 57380)
+2026-12-05 20:58:29,683 INFO disconnected address=('127.0.0.1', 57362)
+2026-12-05 20:58:29,683 INFO disconnected address=('127.0.0.1', 57374)
+2026-12-05 20:58:29,743 INFO server_stopped domain=a.test
+2026-12-05 20:58:29,752 INFO server_started domain=a.test address=('127.0.0.1', 42845)
+2026-12-05 20:58:29,753 INFO connected address=('127.0.0.1', 47438)
+2026-12-05 20:58:29,753 INFO connected address=('127.0.0.1', 47426)
+2026-12-05 20:58:29,754 INFO connected address=('127.0.0.1', 47452)
+2026-12-05 20:58:29,754 INFO connected address=('127.0.0.1', 47456)
+2026-12-05 20:58:29,755 INFO connected address=('127.0.0.1', 47458)
+2026-12-05 20:58:29,879 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:29,881 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:29,883 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:29,885 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:29,889 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:30,002 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:30,010 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:30,010 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:30,010 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:30,012 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:30,016 INFO command=SEND code=200 msg_id=ca534b49-414a-4382-97d5-435690b67abb reason=success
+2026-12-05 20:58:30,016 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:30,017 INFO command=SEND code=200 msg_id=01677daa-6599-489f-b6f7-6518ba2457b6 reason=success
+2026-12-05 20:58:30,017 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:30,018 INFO command=FETCH code=200 msg_id=01677daa-6599-489f-b6f7-6518ba2457b6 reason=success
+2026-12-05 20:58:30,020 INFO command=SEND code=200 msg_id=3da3b66b-e0f3-4435-ad68-b570ea28bb10 reason=success
+2026-12-05 20:58:30,020 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:30,021 INFO command=FETCH code=200 msg_id=3da3b66b-e0f3-4435-ad68-b570ea28bb10 reason=success
+2026-12-05 20:58:30,022 INFO command=FETCH code=200 msg_id=ca534b49-414a-4382-97d5-435690b67abb reason=success
+2026-12-05 20:58:30,025 INFO command=SEND code=200 msg_id=b67bf893-c9c7-42c0-9aae-740bbdb877cf reason=success
+2026-12-05 20:58:30,025 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:30,026 INFO command=FETCH code=200 msg_id=b67bf893-c9c7-42c0-9aae-740bbdb877cf reason=success
+2026-12-05 20:58:30,039 INFO command=SEND code=200 msg_id=a5d25bdc-cde9-4278-8330-3c633a8bbc92 reason=success
+2026-12-05 20:58:30,039 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:30,041 INFO command=FETCH code=200 msg_id=a5d25bdc-cde9-4278-8330-3c633a8bbc92 reason=success
+2026-12-05 20:58:30,042 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,042 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,042 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,042 INFO disconnected address=('127.0.0.1', 47452)
+2026-12-05 20:58:30,042 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,042 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,042 INFO disconnected address=('127.0.0.1', 47438)
+2026-12-05 20:58:30,042 INFO disconnected address=('127.0.0.1', 47456)
+2026-12-05 20:58:30,042 INFO disconnected address=('127.0.0.1', 47426)
+2026-12-05 20:58:30,043 INFO disconnected address=('127.0.0.1', 47458)
+2026-12-05 20:58:30,066 INFO server_stopped domain=a.test
+2026-12-05 20:58:30,075 INFO server_started domain=a.test address=('127.0.0.1', 46349)
+2026-12-05 20:58:30,076 INFO connected address=('127.0.0.1', 60548)
+2026-12-05 20:58:30,076 INFO connected address=('127.0.0.1', 60560)
+2026-12-05 20:58:30,077 INFO connected address=('127.0.0.1', 60574)
+2026-12-05 20:58:30,078 INFO connected address=('127.0.0.1', 60580)
+2026-12-05 20:58:30,078 INFO connected address=('127.0.0.1', 60584)
+2026-12-05 20:58:30,205 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:30,205 INFO command=REGISTER code=409 msg_id=- reason=User already exists
+2026-12-05 20:58:30,206 INFO command=REGISTER code=409 msg_id=- reason=User already exists
+2026-12-05 20:58:30,206 INFO command=REGISTER code=409 msg_id=- reason=User already exists
+2026-12-05 20:58:30,209 INFO command=REGISTER code=409 msg_id=- reason=User already exists
+2026-12-05 20:58:30,209 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,209 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,209 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,210 INFO disconnected address=('127.0.0.1', 60560)
+2026-12-05 20:58:30,209 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,210 INFO disconnected address=('127.0.0.1', 60574)
+2026-12-05 20:58:30,209 INFO disconnected address=('127.0.0.1', 60584)
+2026-12-05 20:58:30,209 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,210 INFO disconnected address=('127.0.0.1', 60548)
+2026-12-05 20:58:30,209 INFO disconnected address=('127.0.0.1', 60580)
+2026-12-05 20:58:30,287 INFO server_stopped domain=a.test
+2026-12-05 20:58:30,296 INFO server_started domain=a.test address=('127.0.0.1', 42663)
+2026-12-05 20:58:30,297 INFO connected address=('127.0.0.1', 57686)
+2026-12-05 20:58:30,297 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:30,402 INFO server_stopped domain=a.test
+2026-12-05 20:58:30,403 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,403 INFO disconnected address=('127.0.0.1', 57686)
+2026-12-05 20:58:30,414 INFO server_started domain=a.test address=('127.0.0.1', 36187)
+2026-12-05 20:58:30,414 INFO connected address=('127.0.0.1', 47568)
+2026-12-05 20:58:30,415 INFO connected address=('127.0.0.1', 47578)
+2026-12-05 20:58:30,415 INFO connected address=('127.0.0.1', 47580)
+2026-12-05 20:58:30,416 INFO connected address=('127.0.0.1', 47590)
+2026-12-05 20:58:30,416 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,416 INFO connected address=('127.0.0.1', 47604)
+2026-12-05 20:58:30,416 INFO connected address=('127.0.0.1', 47620)
+2026-12-05 20:58:30,417 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:30,417 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:30,417 INFO disconnected address=('127.0.0.1', 47578)
+2026-12-05 20:58:30,417 INFO connected address=('127.0.0.1', 47622)
+2026-12-05 20:58:30,417 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:30,417 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:30,417 INFO disconnected address=('127.0.0.1', 47590)
+2026-12-05 20:58:30,417 INFO disconnected address=('127.0.0.1', 47580)
+2026-12-05 20:58:30,418 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:30,418 INFO disconnected address=('127.0.0.1', 47604)
+2026-12-05 20:58:30,418 INFO disconnected address=('127.0.0.1', 47620)
+2026-12-05 20:58:30,418 INFO disconnected address=('127.0.0.1', 47622)
+2026-12-05 20:58:30,419 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,419 INFO disconnected address=('127.0.0.1', 47568)
+2026-12-05 20:58:30,519 INFO server_stopped domain=a.test
+2026-12-05 20:58:30,538 INFO server_started domain=a.test address=('127.0.0.1', 42765)
+2026-12-05 20:58:30,538 INFO connected address=('127.0.0.1', 51024)
+2026-12-05 20:58:30,538 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
+2026-12-05 20:58:30,538 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
+2026-12-05 20:58:30,539 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
+2026-12-05 20:58:30,539 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
+2026-12-05 20:58:30,539 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
+2026-12-05 20:58:30,539 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
+2026-12-05 20:58:30,539 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
+2026-12-05 20:58:30,539 INFO command=ERROR code=400 msg_id=- reason=Unknown or invalid type
+2026-12-05 20:58:30,539 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,540 INFO disconnected address=('127.0.0.1', 51024)
+2026-12-05 20:58:30,640 INFO server_stopped domain=a.test
+2026-12-05 20:58:30,657 INFO server_started domain=a.test address=('127.0.0.1', 34239)
+2026-12-05 20:58:30,658 INFO connected address=('127.0.0.1', 56034)
+2026-12-05 20:58:30,658 INFO connected address=('127.0.0.1', 56046)
+2026-12-05 20:58:30,658 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,658 INFO connected address=('127.0.0.1', 56050)
+2026-12-05 20:58:30,658 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,658 INFO disconnected address=('127.0.0.1', 56034)
+2026-12-05 20:58:30,659 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:30,659 INFO disconnected address=('127.0.0.1', 56046)
+2026-12-05 20:58:30,659 INFO disconnected address=('127.0.0.1', 56050)
+2026-12-05 20:58:30,762 INFO server_stopped domain=a.test
+2026-12-05 20:58:30,777 INFO server_started domain=a.test address=('127.0.0.1', 43981)
+2026-12-05 20:58:30,778 INFO connected address=('127.0.0.1', 56246)
+2026-12-05 20:58:30,907 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:30,907 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:30,907 INFO disconnected address=('127.0.0.1', 56246)
+2026-12-05 20:58:30,985 INFO server_stopped domain=a.test
+2026-12-05 20:58:30,994 INFO server_started domain=a.test address=('127.0.0.1', 42967)
+2026-12-05 20:58:30,995 INFO connected address=('127.0.0.1', 39838)
+2026-12-05 20:58:31,124 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:31,255 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:31,258 INFO command=SEND code=200 msg_id=f3b97b5b-d624-489e-8967-c7ed772119bd reason=success
+2026-12-05 20:58:31,261 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:31,262 INFO command=FETCH code=404 msg_id=f3b97b5b-d624-489e-8967-c7ed772119bd reason=Message not found
+2026-12-05 20:58:31,262 INFO command=DELETE code=404 msg_id=f3b97b5b-d624-489e-8967-c7ed772119bd reason=Message not found
+2026-12-05 20:58:31,262 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:31,262 INFO disconnected address=('127.0.0.1', 39838)
+2026-12-05 20:58:31,303 INFO server_stopped domain=a.test
+2026-12-05 20:58:31,312 INFO server_started domain=a.test address=('127.0.0.1', 37327)
+2026-12-05 20:58:31,313 INFO connected address=('127.0.0.1', 41408)
+2026-12-05 20:58:31,313 ERROR connection_closed command=QUIT code=451 msg_id=- reason=internal_error class=RuntimeError
+2026-12-05 20:58:31,313 INFO disconnected address=('127.0.0.1', 41408)
+2026-12-05 20:58:31,313 INFO connected address=('127.0.0.1', 41416)
+2026-12-05 20:58:31,313 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:31,314 INFO disconnected address=('127.0.0.1', 41416)
+2026-12-05 20:58:31,414 INFO server_stopped domain=a.test
+2026-12-05 20:58:31,423 INFO server_started domain=a.test address=('127.0.0.1', 46129)
+2026-12-05 20:58:31,424 INFO connected address=('127.0.0.1', 54276)
+2026-12-05 20:58:31,551 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:31,678 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:31,679 ERROR connection_closed command=SEND code=451 msg_id=2d89edc7-aa0e-4adb-b7ff-24fec641dc1c reason=internal_error class=RuntimeError
+2026-12-05 20:58:31,679 INFO disconnected address=('127.0.0.1', 54276)
+2026-12-05 20:58:31,734 INFO server_stopped domain=a.test
+2026-12-05 20:58:31,743 INFO server_started domain=a.test address=('127.0.0.1', 42295)
+2026-12-05 20:58:31,744 INFO connected address=('127.0.0.1', 40008)
+2026-12-05 20:58:31,872 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:32,000 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:32,000 INFO command=FETCH code=400 msg_id=- reason=Invalid msg_id UUID
+2026-12-05 20:58:32,001 INFO command=FETCH code=400 msg_id=- reason=Invalid or missing msg_id
+2026-12-05 20:58:32,001 INFO command=FETCH code=400 msg_id=- reason=Invalid or missing msg_id
+2026-12-05 20:58:32,001 INFO command=FETCH code=400 msg_id=- reason=Invalid or missing msg_id
+2026-12-05 20:58:32,001 INFO command=DELETE code=400 msg_id=- reason=Invalid msg_id UUID
+2026-12-05 20:58:32,001 INFO command=DELETE code=400 msg_id=- reason=Invalid or missing msg_id
+2026-12-05 20:58:32,002 INFO command=DELETE code=400 msg_id=- reason=Invalid or missing msg_id
+2026-12-05 20:58:32,002 INFO command=DELETE code=400 msg_id=- reason=Invalid or missing msg_id
+2026-12-05 20:58:32,002 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:32,002 INFO disconnected address=('127.0.0.1', 40008)
+2026-12-05 20:58:32,048 INFO server_stopped domain=a.test
+2026-12-05 20:58:32,058 INFO server_started domain=a.test address=('127.0.0.1', 40719)
+2026-12-05 20:58:32,059 INFO connected address=('127.0.0.1', 34486)
+2026-12-05 20:58:32,059 WARNING command=ERROR code=400 reason=frame_length
+2026-12-05 20:58:32,059 INFO disconnected address=('127.0.0.1', 34486)
+2026-12-05 20:58:32,059 INFO connected address=('127.0.0.1', 34492)
+2026-12-05 20:58:32,059 WARNING command=ERROR code=400 reason=frame_length
+2026-12-05 20:58:32,059 INFO disconnected address=('127.0.0.1', 34492)
+2026-12-05 20:58:32,060 INFO connected address=('127.0.0.1', 34494)
+2026-12-05 20:58:32,060 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:32,060 INFO disconnected address=('127.0.0.1', 34494)
+2026-12-05 20:58:32,162 INFO server_stopped domain=a.test
+2026-12-05 20:58:32,173 INFO server_started domain=a.test address=('127.0.0.1', 35167)
+2026-12-05 20:58:32,174 INFO connected address=('127.0.0.1', 37730)
+2026-12-05 20:58:32,174 WARNING command=ERROR code=400 reason=invalid_json
+2026-12-05 20:58:32,174 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:32,174 INFO disconnected address=('127.0.0.1', 37730)
+2026-12-05 20:58:32,175 INFO connected address=('127.0.0.1', 37738)
+2026-12-05 20:58:32,175 WARNING command=ERROR code=400 reason=invalid_json
+2026-12-05 20:58:32,175 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:32,175 INFO disconnected address=('127.0.0.1', 37738)
+2026-12-05 20:58:32,176 INFO connected address=('127.0.0.1', 37750)
+2026-12-05 20:58:32,176 WARNING command=ERROR code=400 reason=invalid_json
+2026-12-05 20:58:32,176 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:32,176 INFO disconnected address=('127.0.0.1', 37750)
+2026-12-05 20:58:32,176 INFO connected address=('127.0.0.1', 37752)
+2026-12-05 20:58:32,177 WARNING command=ERROR code=400 reason=invalid_json
+2026-12-05 20:58:32,177 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:32,177 INFO disconnected address=('127.0.0.1', 37752)
+2026-12-05 20:58:32,280 INFO server_stopped domain=a.test
+2026-12-05 20:58:32,291 INFO server_started domain=a.test address=('127.0.0.1', 46779)
+2026-12-05 20:58:32,563 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:32,563 INFO disconnected address=('127.0.0.1', 55656)
+2026-12-05 20:58:32,604 INFO server_stopped domain=a.test
+2026-12-05 20:58:32,612 INFO server_started domain=a.test address=('127.0.0.1', 41829)
+2026-12-05 20:58:32,612 INFO connected address=('127.0.0.1', 49146)
+2026-12-05 20:58:32,612 INFO command=REGISTER code=400 msg_id=- reason=Invalid or missing user
+2026-12-05 20:58:32,613 INFO command=LOGIN code=400 msg_id=- reason=Invalid or missing password
+2026-12-05 20:58:32,750 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:32,750 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:32,750 INFO disconnected address=('127.0.0.1', 49146)
+2026-12-05 20:58:32,819 INFO server_stopped domain=a.test
+2026-12-05 20:58:32,828 INFO server_started domain=a.test address=('127.0.0.1', 39399)
+2026-12-05 20:58:32,828 INFO connected address=('127.0.0.1', 33534)
+2026-12-05 20:58:32,935 WARNING connection_closed reason=timeout
+2026-12-05 20:58:32,935 INFO disconnected address=('127.0.0.1', 33534)
+2026-12-05 20:58:32,936 INFO connected address=('127.0.0.1', 33540)
+2026-12-05 20:58:32,936 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:32,936 INFO disconnected address=('127.0.0.1', 33540)
+2026-12-05 20:58:33,040 INFO server_stopped domain=a.test
+2026-12-05 20:58:33,054 INFO server_started domain=a.test address=('127.0.0.1', 42615)
+2026-12-05 20:58:33,054 INFO connected address=('127.0.0.1', 57124)
+2026-12-05 20:58:33,055 INFO command=SEND code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,055 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,055 INFO command=FETCH code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,055 INFO command=DELETE code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,055 INFO command=RELAY code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,055 INFO command=HELLO code=451 msg_id=- reason=Peer commands not implemented in Part 1
+2026-12-05 20:58:33,184 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:33,314 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:33,314 INFO command=HELLO code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,314 INFO command=RELAY code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,315 INFO command=REGISTER code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,315 INFO command=LOGIN code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,315 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,315 INFO command=SEND code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,315 INFO command=FETCH code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,315 INFO command=DELETE code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,315 INFO command=LOGIN code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,315 INFO command=HELLO code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:33,315 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:33,315 INFO disconnected address=('127.0.0.1', 57124)
+2026-12-05 20:58:33,366 INFO server_stopped domain=a.test
+2026-12-05 20:58:33,375 INFO server_started domain=a.test address=('127.0.0.1', 34161)
+2026-12-05 20:58:33,376 INFO connected address=('127.0.0.1', 36542)
+2026-12-05 20:58:33,507 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:33,629 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:33,632 INFO command=SEND code=200 msg_id=62241b20-6074-4581-9129-da9ebaac6129 reason=success
+2026-12-05 20:58:33,636 INFO command=FETCH code=200 msg_id=62241b20-6074-4581-9129-da9ebaac6129 reason=success
+2026-12-05 20:58:33,636 ERROR connection_closed command=FETCH code=none msg_id=- reason=internal_error class=RuntimeError
+2026-12-05 20:58:33,637 INFO disconnected address=('127.0.0.1', 36542)
+2026-12-05 20:58:33,637 INFO connected address=('127.0.0.1', 36558)
+2026-12-05 20:58:33,637 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:58:33,637 INFO disconnected address=('127.0.0.1', 36558)
+2026-12-05 20:58:33,743 INFO server_stopped domain=a.test
+2026-12-05 20:58:33,752 INFO server_started domain=a.test address=('127.0.0.1', 40661)
+2026-12-05 20:58:33,752 INFO connected address=('127.0.0.1', 41518)
+2026-12-05 20:58:33,874 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:33,996 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:34,000 INFO command=SEND code=200 msg_id=5c8ee9ec-215d-4e6f-8e6a-f8ff60899791 reason=success
+2026-12-05 20:58:34,002 INFO command=FETCH code=451 msg_id=5c8ee9ec-215d-4e6f-8e6a-f8ff60899791 reason=Attachment transport is not installed
+2026-12-05 20:58:34,002 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:34,003 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:34,003 INFO disconnected address=('127.0.0.1', 41518)
+2026-12-05 20:58:34,063 INFO server_stopped domain=a.test
+2026-12-05 20:58:34,072 INFO server_started domain=a.test address=('127.0.0.1', 41771)
+2026-12-05 20:58:34,072 INFO connected address=('127.0.0.1', 40082)
+2026-12-05 20:58:34,216 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:34,356 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:34,357 INFO command=SEND code=400 msg_id=- reason=Invalid or missing msg_id
+2026-12-05 20:58:34,357 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:34,358 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:34,358 INFO disconnected address=('127.0.0.1', 40082)
+2026-12-05 20:58:34,377 INFO server_stopped domain=a.test
+2026-12-05 20:58:34,386 INFO server_started domain=a.test address=('127.0.0.1', 33137)
+2026-12-05 20:58:34,386 INFO connected address=('127.0.0.1', 37580)
+2026-12-05 20:58:34,517 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:34,645 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:34,645 INFO command=SEND code=451 msg_id=3f45b31d-8db9-4291-ae19-3a53073adb5e reason=Destination timeout
+2026-12-05 20:58:34,646 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:34,646 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:34,646 INFO disconnected address=('127.0.0.1', 37580)
+2026-12-05 20:58:34,695 INFO server_stopped domain=a.test
+2026-12-05 20:58:34,704 INFO server_started domain=a.test address=('127.0.0.1', 39321)
+2026-12-05 20:58:34,705 INFO connected address=('127.0.0.1', 36236)
+2026-12-05 20:58:34,834 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:34,960 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:34,960 INFO connected address=('127.0.0.1', 36240)
+2026-12-05 20:58:35,086 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:35,212 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:35,213 INFO command=SEND code=451 msg_id=1dcab3e2-449b-4a9c-818d-1e49350f337e reason=Attachments not implemented in Part 1
+2026-12-05 20:58:35,213 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:35,214 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:35,214 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:35,214 INFO disconnected address=('127.0.0.1', 36236)
+2026-12-05 20:58:35,214 INFO disconnected address=('127.0.0.1', 36240)
+2026-12-05 20:58:35,264 INFO server_stopped domain=a.test
+2026-12-05 20:58:35,274 INFO server_started domain=a.test address=('127.0.0.1', 37929)
+2026-12-05 20:58:35,274 INFO connected address=('127.0.0.1', 60874)
+2026-12-05 20:58:35,397 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:35,517 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:35,518 INFO connected address=('127.0.0.1', 60890)
+2026-12-05 20:58:35,640 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:35,761 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:35,765 INFO command=SEND code=200 msg_id=55eee649-7e0e-4e60-b313-d77691292650 reason=success
+2026-12-05 20:58:35,766 INFO command=SEND code=409 msg_id=55eee649-7e0e-4e60-b313-d77691292650 reason=Message ID has different content
+2026-12-05 20:58:35,766 INFO command=SEND code=409 msg_id=55eee649-7e0e-4e60-b313-d77691292650 reason=Message ID has different content
+2026-12-05 20:58:35,767 INFO command=SEND code=409 msg_id=55eee649-7e0e-4e60-b313-d77691292650 reason=Message ID has different content
+2026-12-05 20:58:35,767 INFO command=SEND code=409 msg_id=55eee649-7e0e-4e60-b313-d77691292650 reason=Message ID has different content
+2026-12-05 20:58:35,769 INFO command=FETCH code=200 msg_id=55eee649-7e0e-4e60-b313-d77691292650 reason=success
+2026-12-05 20:58:35,769 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:35,769 INFO disconnected address=('127.0.0.1', 60874)
+2026-12-05 20:58:35,769 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:35,770 INFO disconnected address=('127.0.0.1', 60890)
+2026-12-05 20:58:35,827 INFO server_stopped domain=a.test
+2026-12-05 20:58:35,839 INFO server_started domain=a.test address=('127.0.0.1', 35961)
+2026-12-05 20:58:35,840 INFO connected address=('127.0.0.1', 35164)
+2026-12-05 20:58:35,967 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:36,093 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:36,093 INFO connected address=('127.0.0.1', 35166)
+2026-12-05 20:58:36,223 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:36,350 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:36,353 INFO command=SEND code=200 msg_id=4f909c1d-c5c9-4228-9a4a-64edba52cd92 reason=success
+2026-12-05 20:58:36,353 INFO command=SEND code=200 msg_id=4f909c1d-c5c9-4228-9a4a-64edba52cd92 reason=success
+2026-12-05 20:58:36,354 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:36,358 INFO command=DELETE code=200 msg_id=4f909c1d-c5c9-4228-9a4a-64edba52cd92 reason=success
+2026-12-05 20:58:36,358 INFO command=SEND code=200 msg_id=4f909c1d-c5c9-4228-9a4a-64edba52cd92 reason=success
+2026-12-05 20:58:36,359 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:36,359 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:36,359 INFO disconnected address=('127.0.0.1', 35164)
+2026-12-05 20:58:36,359 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:36,360 INFO disconnected address=('127.0.0.1', 35166)
+2026-12-05 20:58:36,404 INFO server_stopped domain=a.test
+2026-12-05 20:58:36,415 INFO server_started domain=a.test address=('127.0.0.1', 38003)
+2026-12-05 20:58:36,415 INFO connected address=('127.0.0.1', 55204)
+2026-12-05 20:58:36,545 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:36,675 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:36,676 INFO connected address=('127.0.0.1', 55218)
+2026-12-05 20:58:36,807 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:36,943 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:36,947 INFO command=SEND code=200 msg_id=40c36905-d3a0-4574-afe8-2c39e9bcb838 reason=success
+2026-12-05 20:58:36,947 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:36,947 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:36,947 INFO disconnected address=('127.0.0.1', 55204)
+2026-12-05 20:58:36,947 INFO disconnected address=('127.0.0.1', 55218)
+2026-12-05 20:58:36,987 INFO server_stopped domain=a.test
+2026-12-05 20:58:36,999 INFO server_started domain=a.test address=('127.0.0.1', 43659)
+2026-12-05 20:58:36,999 INFO connected address=('127.0.0.1', 60450)
+2026-12-05 20:58:37,129 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:37,253 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:37,254 INFO connected address=('127.0.0.1', 60458)
+2026-12-05 20:58:37,381 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:37,510 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:37,511 INFO command=SEND code=451 msg_id=a66e4ce3-4f7a-4850-8417-955784feed99 reason=External relay not implemented in Part 1
+2026-12-05 20:58:37,511 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:37,511 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:37,511 INFO disconnected address=('127.0.0.1', 60450)
+2026-12-05 20:58:37,511 INFO disconnected address=('127.0.0.1', 60458)
+2026-12-05 20:58:37,558 INFO server_stopped domain=a.test
+2026-12-05 20:58:37,567 INFO server_started domain=a.test address=('127.0.0.1', 33891)
+2026-12-05 20:58:37,567 INFO connected address=('127.0.0.1', 33936)
+2026-12-05 20:58:37,691 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:37,812 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:37,812 INFO connected address=('127.0.0.1', 33946)
+2026-12-05 20:58:37,936 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:38,057 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:38,057 INFO command=SEND code=400 msg_id=18cb3760-3a9f-4782-a68b-c7a4babf61ec reason=Invalid attachment metadata
+2026-12-05 20:58:38,058 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:38,058 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:38,058 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:38,058 INFO disconnected address=('127.0.0.1', 33936)
+2026-12-05 20:58:38,058 INFO disconnected address=('127.0.0.1', 33946)
+2026-12-05 20:58:38,121 INFO server_stopped domain=a.test
+2026-12-05 20:58:38,131 INFO server_started domain=a.test address=('127.0.0.1', 36645)
+2026-12-05 20:58:38,131 INFO connected address=('127.0.0.1', 59884)
+2026-12-05 20:58:38,260 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:38,387 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:38,388 INFO connected address=('127.0.0.1', 59886)
+2026-12-05 20:58:38,516 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:38,641 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:38,642 INFO command=SEND code=400 msg_id=6246b6fb-29e5-45a7-8122-0c3f906f7eef reason=Invalid or missing size
+2026-12-05 20:58:38,643 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:38,643 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:38,643 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:38,643 INFO disconnected address=('127.0.0.1', 59886)
+2026-12-05 20:58:38,643 INFO disconnected address=('127.0.0.1', 59884)
+2026-12-05 20:58:38,696 INFO server_stopped domain=a.test
+2026-12-05 20:58:38,705 INFO server_started domain=a.test address=('127.0.0.1', 43919)
+2026-12-05 20:58:38,706 INFO connected address=('127.0.0.1', 40020)
+2026-12-05 20:58:38,829 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:38,950 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:38,951 INFO connected address=('127.0.0.1', 40030)
+2026-12-05 20:58:39,122 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:39,252 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:39,252 INFO command=SEND code=400 msg_id=6c0bd8be-f76b-4d43-81a3-eb17e61df230 reason=Invalid or missing attachments
+2026-12-05 20:58:39,253 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:39,253 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:39,253 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:39,253 INFO disconnected address=('127.0.0.1', 40030)
+2026-12-05 20:58:39,253 INFO disconnected address=('127.0.0.1', 40020)
+2026-12-05 20:58:39,255 INFO server_stopped domain=a.test
+2026-12-05 20:58:39,266 INFO server_started domain=a.test address=('127.0.0.1', 33337)
+2026-12-05 20:58:39,267 INFO connected address=('127.0.0.1', 48170)
+2026-12-05 20:58:39,396 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:39,520 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:39,520 INFO connected address=('127.0.0.1', 48184)
+2026-12-05 20:58:39,645 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:39,765 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:39,766 INFO command=SEND code=400 msg_id=e0a2f83c-4982-4d95-b01d-c8d2eb228256 reason=Invalid or missing body
+2026-12-05 20:58:39,767 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:39,767 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:39,767 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:39,767 INFO disconnected address=('127.0.0.1', 48184)
+2026-12-05 20:58:39,767 INFO disconnected address=('127.0.0.1', 48170)
+2026-12-05 20:58:39,826 INFO server_stopped domain=a.test
+2026-12-05 20:58:39,837 INFO server_started domain=a.test address=('127.0.0.1', 41089)
+2026-12-05 20:58:39,838 INFO connected address=('127.0.0.1', 52334)
+2026-12-05 20:58:39,960 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:40,081 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:40,082 INFO connected address=('127.0.0.1', 51042)
+2026-12-05 20:58:40,210 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:40,340 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:40,341 INFO command=SEND code=400 msg_id=3ace0bde-b376-4339-9c26-00f5902347da reason=Invalid recipient address
+2026-12-05 20:58:40,342 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:40,342 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:40,342 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:40,342 INFO disconnected address=('127.0.0.1', 52334)
+2026-12-05 20:58:40,342 INFO disconnected address=('127.0.0.1', 51042)
+2026-12-05 20:58:40,388 INFO server_stopped domain=a.test
+2026-12-05 20:58:40,397 INFO server_started domain=a.test address=('127.0.0.1', 33331)
+2026-12-05 20:58:40,397 INFO connected address=('127.0.0.1', 34646)
+2026-12-05 20:58:40,572 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:40,701 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:40,702 INFO connected address=('127.0.0.1', 34654)
+2026-12-05 20:58:40,834 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:40,960 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:40,961 INFO command=SEND code=400 msg_id=13dce5ad-fa0d-40d5-abde-0568dc83a43c reason=Invalid or missing subject
+2026-12-05 20:58:40,961 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:40,962 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:40,962 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:40,962 INFO disconnected address=('127.0.0.1', 34654)
+2026-12-05 20:58:40,962 INFO disconnected address=('127.0.0.1', 34646)
+2026-12-05 20:58:41,008 INFO server_stopped domain=a.test
+2026-12-05 20:58:41,020 INFO server_started domain=a.test address=('127.0.0.1', 35623)
+2026-12-05 20:58:41,020 INFO connected address=('127.0.0.1', 53236)
+2026-12-05 20:58:41,143 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:41,268 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:41,269 INFO connected address=('127.0.0.1', 53242)
+2026-12-05 20:58:41,397 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:41,523 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:41,523 INFO command=SEND code=400 msg_id=7cacc52a-1615-495b-8148-0fc1f9d6e98e reason=Invalid recipient address
+2026-12-05 20:58:41,524 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:41,524 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:41,524 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:41,525 INFO disconnected address=('127.0.0.1', 53236)
+2026-12-05 20:58:41,524 INFO disconnected address=('127.0.0.1', 53242)
+2026-12-05 20:58:41,577 INFO server_stopped domain=a.test
+2026-12-05 20:58:41,586 INFO server_started domain=a.test address=('127.0.0.1', 37885)
+2026-12-05 20:58:41,586 INFO connected address=('127.0.0.1', 42332)
+2026-12-05 20:58:41,714 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:41,839 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:41,840 INFO connected address=('127.0.0.1', 42346)
+2026-12-05 20:58:41,967 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:42,094 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:42,094 INFO command=SEND code=400 msg_id=- reason=Invalid msg_id UUID
+2026-12-05 20:58:42,095 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:42,095 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:42,095 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:42,096 INFO disconnected address=('127.0.0.1', 42346)
+2026-12-05 20:58:42,096 INFO disconnected address=('127.0.0.1', 42332)
+2026-12-05 20:58:42,148 INFO server_stopped domain=a.test
+2026-12-05 20:58:42,158 INFO server_started domain=a.test address=('127.0.0.1', 44849)
+2026-12-05 20:58:42,158 INFO connected address=('127.0.0.1', 39942)
+2026-12-05 20:58:42,283 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:42,404 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:42,404 INFO connected address=('127.0.0.1', 39948)
+2026-12-05 20:58:42,575 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:42,703 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:42,704 INFO command=SEND code=400 msg_id=- reason=Invalid or missing msg_id
+2026-12-05 20:58:42,705 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:42,705 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:42,705 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:42,705 INFO disconnected address=('127.0.0.1', 39948)
+2026-12-05 20:58:42,705 INFO disconnected address=('127.0.0.1', 39942)
+2026-12-05 20:58:42,709 INFO server_stopped domain=a.test
+2026-12-05 20:58:42,719 INFO server_started domain=a.test address=('127.0.0.1', 39953)
+2026-12-05 20:58:42,720 INFO connected address=('127.0.0.1', 38088)
+2026-12-05 20:58:42,848 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:42,973 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:42,974 INFO connected address=('127.0.0.1', 38098)
+2026-12-05 20:58:43,096 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:43,216 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:43,217 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:43,221 INFO command=SEND code=200 msg_id=50f10ce2-b16c-4603-83ef-fef0a700f21d reason=success
+2026-12-05 20:58:43,222 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:43,222 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:43,224 INFO command=FETCH code=200 msg_id=50f10ce2-b16c-4603-83ef-fef0a700f21d reason=success
+2026-12-05 20:58:43,225 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:43,227 INFO command=DELETE code=200 msg_id=50f10ce2-b16c-4603-83ef-fef0a700f21d reason=success
+2026-12-05 20:58:43,227 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:43,228 INFO command=FETCH code=404 msg_id=50f10ce2-b16c-4603-83ef-fef0a700f21d reason=Message not found
+2026-12-05 20:58:43,228 INFO command=DELETE code=404 msg_id=50f10ce2-b16c-4603-83ef-fef0a700f21d reason=Message not found
+2026-12-05 20:58:43,228 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:43,228 INFO disconnected address=('127.0.0.1', 38088)
+2026-12-05 20:58:43,228 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:43,228 INFO disconnected address=('127.0.0.1', 38098)
+2026-12-05 20:58:43,279 INFO server_stopped domain=a.test
+2026-12-05 20:58:43,290 INFO server_started domain=a.test address=('127.0.0.1', 40871)
+2026-12-05 20:58:43,290 INFO connected address=('127.0.0.1', 33448)
+2026-12-05 20:58:43,417 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:43,541 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:43,542 INFO connected address=('127.0.0.1', 33458)
+2026-12-05 20:58:43,670 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:43,795 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:43,821 INFO command=SEND code=400 msg_id=528677ab-f551-4af8-bc76-4c4e0c41c350 reason=Mail too large for FETCH response
+2026-12-05 20:58:43,823 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:43,823 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:43,823 INFO disconnected address=('127.0.0.1', 33448)
+2026-12-05 20:58:43,823 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:43,823 INFO disconnected address=('127.0.0.1', 33458)
+2026-12-05 20:58:43,846 INFO server_stopped domain=a.test
+2026-12-05 20:58:43,855 INFO server_started domain=a.test address=('127.0.0.1', 38201)
+2026-12-05 20:58:43,855 INFO connected address=('127.0.0.1', 58236)
+2026-12-05 20:58:43,986 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:44,113 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:44,114 INFO connected address=('127.0.0.1', 58238)
+2026-12-05 20:58:44,243 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:44,367 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:44,368 INFO command=SEND code=400 msg_id=c9517ac1-3c26-4619-ab47-ca336489fa61 reason=Invalid or missing attachments
+2026-12-05 20:58:44,368 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:44,369 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:44,369 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:44,369 INFO disconnected address=('127.0.0.1', 58236)
+2026-12-05 20:58:44,369 INFO disconnected address=('127.0.0.1', 58238)
+2026-12-05 20:58:44,419 INFO server_stopped domain=a.test
+2026-12-05 20:58:44,431 INFO server_started domain=a.test address=('127.0.0.1', 44873)
+2026-12-05 20:58:44,432 INFO connected address=('127.0.0.1', 50802)
+2026-12-05 20:58:44,568 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:44,699 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:44,700 INFO connected address=('127.0.0.1', 50812)
+2026-12-05 20:58:44,824 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:44,945 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:44,945 INFO command=SEND code=400 msg_id=afd17d3f-3ac0-42e2-a66f-cc83464fd75b reason=Invalid or missing body
+2026-12-05 20:58:44,946 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:44,946 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:44,946 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:44,946 INFO disconnected address=('127.0.0.1', 50802)
+2026-12-05 20:58:44,946 INFO disconnected address=('127.0.0.1', 50812)
+2026-12-05 20:58:45,010 INFO server_stopped domain=a.test
+2026-12-05 20:58:45,021 INFO server_started domain=a.test address=('127.0.0.1', 37935)
+2026-12-05 20:58:45,021 INFO connected address=('127.0.0.1', 37616)
+2026-12-05 20:58:45,149 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:45,274 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:45,275 INFO connected address=('127.0.0.1', 37624)
+2026-12-05 20:58:45,398 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:45,518 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:45,520 INFO command=SEND code=550 msg_id=d6d9bc3c-a7fa-435b-95d2-5e5ecadcb453 reason=Recipient not found
+2026-12-05 20:58:45,520 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:45,521 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:45,521 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:45,521 INFO disconnected address=('127.0.0.1', 37616)
+2026-12-05 20:58:45,521 INFO disconnected address=('127.0.0.1', 37624)
+2026-12-05 20:58:45,587 INFO server_stopped domain=a.test
+2026-12-05 20:58:45,599 INFO server_started domain=a.test address=('127.0.0.1', 33749)
+2026-12-05 20:58:45,599 INFO connected address=('127.0.0.1', 57436)
+2026-12-05 20:58:45,728 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:45,855 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:45,856 INFO connected address=('127.0.0.1', 57446)
+2026-12-05 20:58:45,984 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:46,110 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:46,110 INFO command=SEND code=400 msg_id=547818a2-ed36-4682-bfa6-a6fd1f9b9ebd reason=Invalid or missing subject
+2026-12-05 20:58:46,111 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:46,112 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:46,112 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:46,112 INFO disconnected address=('127.0.0.1', 57446)
+2026-12-05 20:58:46,112 INFO disconnected address=('127.0.0.1', 57436)
+2026-12-05 20:58:46,162 INFO server_stopped domain=a.test
+2026-12-05 20:58:46,172 INFO server_started domain=a.test address=('127.0.0.1', 41877)
+2026-12-05 20:58:46,172 INFO connected address=('127.0.0.1', 58022)
+2026-12-05 20:58:46,296 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:46,417 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:46,418 INFO connected address=('127.0.0.1', 58026)
+2026-12-05 20:58:46,544 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:46,668 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:46,668 INFO command=SEND code=400 msg_id=1efaf3e3-d800-4ac9-99a2-ac3f7d047aca reason=Invalid or missing to
+2026-12-05 20:58:46,669 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:46,669 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:46,669 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:46,669 INFO disconnected address=('127.0.0.1', 58022)
+2026-12-05 20:58:46,669 INFO disconnected address=('127.0.0.1', 58026)
+2026-12-05 20:58:46,728 INFO server_stopped domain=a.test
+2026-12-05 20:58:46,737 INFO server_started domain=a.test address=('127.0.0.1', 37877)
+2026-12-05 20:58:46,737 INFO connected address=('127.0.0.1', 48374)
+2026-12-05 20:58:46,864 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:46,990 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:46,991 INFO connected address=('127.0.0.1', 48378)
+2026-12-05 20:58:47,120 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:47,248 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:47,269 INFO command=SEND code=200 msg_id=19145db0-4ab5-411c-b56a-242fb75ab871 reason=success
+2026-12-05 20:58:47,287 INFO command=SEND code=200 msg_id=ae095024-11f8-490c-99a6-6f1b39ff44f9 reason=success
+2026-12-05 20:58:47,293 INFO command=LIST code=451 msg_id=- reason=Response exceeds protocol capacity
+2026-12-05 20:58:47,296 INFO command=DELETE code=200 msg_id=19145db0-4ab5-411c-b56a-242fb75ab871 reason=success
+2026-12-05 20:58:47,299 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:47,345 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:47,345 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:47,345 INFO disconnected address=('127.0.0.1', 48374)
+2026-12-05 20:58:47,345 INFO disconnected address=('127.0.0.1', 48378)
+2026-12-05 20:58:47,396 INFO server_stopped domain=a.test
+2026-12-05 20:58:47,409 INFO server_started domain=a.test address=('127.0.0.1', 39163)
+2026-12-05 20:58:47,410 INFO connected address=('127.0.0.1', 53928)
+2026-12-05 20:58:47,538 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:47,666 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:47,667 INFO connected address=('127.0.0.1', 53944)
+2026-12-05 20:58:47,795 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:47,921 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:47,923 INFO command=SEND code=200 msg_id=8c8ea5e4-e657-4be4-8954-3e34cc52fa52 reason=success
+2026-12-05 20:58:47,924 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:47,924 INFO command=FETCH code=404 msg_id=8c8ea5e4-e657-4be4-8954-3e34cc52fa52 reason=Message not found
+2026-12-05 20:58:47,925 INFO command=DELETE code=404 msg_id=8c8ea5e4-e657-4be4-8954-3e34cc52fa52 reason=Message not found
+2026-12-05 20:58:47,925 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:47,926 INFO command=FETCH code=404 msg_id=fad075ec-a2b5-4f33-81f2-2c16e955e3b0 reason=Message not found
+2026-12-05 20:58:47,926 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:47,926 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:47,926 INFO disconnected address=('127.0.0.1', 53928)
+2026-12-05 20:58:47,926 INFO disconnected address=('127.0.0.1', 53944)
+2026-12-05 20:58:47,975 INFO server_stopped domain=a.test
+2026-12-05 20:58:47,985 INFO server_started domain=a.test address=('127.0.0.1', 35771)
+2026-12-05 20:58:47,985 INFO connected address=('127.0.0.1', 57496)
+2026-12-05 20:58:48,112 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:48,240 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:48,241 INFO connected address=('127.0.0.1', 57500)
+2026-12-05 20:58:48,373 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:48,496 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:48,501 ERROR database_failure command=SEND reason=IntegrityError
+2026-12-05 20:58:48,501 INFO command=SEND code=451 msg_id=ff4e570e-6a61-49cb-b750-f2d87b8fb78d reason=Temporary storage failure
+2026-12-05 20:58:48,505 INFO command=SEND code=200 msg_id=ff4e570e-6a61-49cb-b750-f2d87b8fb78d reason=success
+2026-12-05 20:58:48,506 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:48,506 INFO disconnected address=('127.0.0.1', 57496)
+2026-12-05 20:58:48,506 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:48,506 INFO disconnected address=('127.0.0.1', 57500)
+2026-12-05 20:58:48,547 INFO server_stopped domain=a.test
+2026-12-05 20:58:48,560 INFO server_started domain=a.test address=('127.0.0.1', 34685)
+2026-12-05 20:58:48,561 INFO connected address=('127.0.0.1', 33194)
+2026-12-05 20:58:48,687 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:48,810 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:48,810 INFO connected address=('127.0.0.1', 33200)
+2026-12-05 20:58:48,937 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:49,061 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:49,066 INFO command=SEND code=200 msg_id=fde48b85-d5ba-4171-961c-481ba50f20e3 reason=success
+2026-12-05 20:58:49,068 INFO command=FETCH code=200 msg_id=fde48b85-d5ba-4171-961c-481ba50f20e3 reason=success
+2026-12-05 20:58:49,068 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:49,068 INFO disconnected address=('127.0.0.1', 33194)
+2026-12-05 20:58:49,068 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:49,068 INFO disconnected address=('127.0.0.1', 33200)
+2026-12-05 20:58:49,120 INFO server_stopped domain=a.test
+2026-12-05 20:58:49,129 INFO server_started domain=a.test address=('127.0.0.1', 42045)
+2026-12-05 20:58:49,130 INFO connected address=('127.0.0.1', 35218)
+2026-12-05 20:58:49,253 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:49,382 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:49,383 INFO connected address=('127.0.0.1', 35228)
+2026-12-05 20:58:49,510 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:49,634 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:49,635 ERROR database_failure command=SEND reason=OperationalError
+2026-12-05 20:58:49,635 INFO command=SEND code=451 msg_id=f237d975-2d2f-418e-92ac-bf1d2719b876 reason=Temporary storage failure
+2026-12-05 20:58:49,636 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:49,639 INFO command=SEND code=200 msg_id=f237d975-2d2f-418e-92ac-bf1d2719b876 reason=success
+2026-12-05 20:58:49,639 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:49,639 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:49,640 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:49,640 INFO disconnected address=('127.0.0.1', 35218)
+2026-12-05 20:58:49,640 INFO disconnected address=('127.0.0.1', 35228)
+2026-12-05 20:58:49,690 INFO server_stopped domain=a.test
+2026-12-05 20:58:49,701 INFO server_started domain=a.test address=('127.0.0.1', 45675)
+2026-12-05 20:58:49,806 INFO server_stopped domain=a.test
+2026-12-05 20:58:49,817 INFO server_started domain=a.test address=('127.0.0.1', 37585)
+2026-12-05 20:58:49,824 INFO connected address=('127.0.0.1', 37582)
+2026-12-05 20:58:49,952 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:50,078 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:50,445 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:50,445 INFO disconnected address=('127.0.0.1', 37582)
+2026-12-05 20:58:50,539 INFO server_stopped domain=a.test
+2026-12-05 20:58:50,548 INFO server_started domain=a.test address=('127.0.0.1', 46151)
+2026-12-05 20:58:50,549 INFO connected address=('127.0.0.1', 37566)
+2026-12-05 20:58:50,673 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:50,794 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:50,795 INFO connected address=('127.0.0.1', 37570)
+2026-12-05 20:58:50,922 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:58:51,047 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:51,050 INFO command=SEND code=200 msg_id=d69b45bf-6619-4145-b2d5-834f9fca3572 reason=success
+2026-12-05 20:58:51,052 INFO command=SEND code=200 msg_id=f8970ec2-0a1f-4a73-8fa0-15f4db723e14 reason=success
+2026-12-05 20:58:51,054 INFO command=SEND code=200 msg_id=2b9fc947-40bf-4604-99fd-a89e6b89f81c reason=success
+2026-12-05 20:58:51,056 INFO command=FETCH code=200 msg_id=d69b45bf-6619-4145-b2d5-834f9fca3572 reason=success
+2026-12-05 20:58:51,058 INFO command=DELETE code=200 msg_id=f8970ec2-0a1f-4a73-8fa0-15f4db723e14 reason=success
+2026-12-05 20:58:51,058 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:51,058 INFO disconnected address=('127.0.0.1', 37566)
+2026-12-05 20:58:51,058 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:51,058 INFO disconnected address=('127.0.0.1', 37570)
+2026-12-05 20:58:51,108 INFO server_stopped domain=a.test
+2026-12-05 20:58:51,109 INFO server_started domain=a.test address=('127.0.0.1', 33509)
+2026-12-05 20:58:51,109 INFO connected address=('127.0.0.1', 41490)
+2026-12-05 20:58:51,110 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:58:51,110 INFO connected address=('127.0.0.1', 41494)
+2026-12-05 20:58:51,238 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:51,359 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:58:51,360 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:51,360 INFO command=FETCH code=404 msg_id=f8970ec2-0a1f-4a73-8fa0-15f4db723e14 reason=Message not found
+2026-12-05 20:58:51,361 INFO command=SEND code=200 msg_id=f8970ec2-0a1f-4a73-8fa0-15f4db723e14 reason=success
+2026-12-05 20:58:51,362 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:58:51,362 INFO command=SEND code=409 msg_id=f8970ec2-0a1f-4a73-8fa0-15f4db723e14 reason=Message ID has different content
+2026-12-05 20:58:51,362 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:51,362 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:58:51,363 INFO disconnected address=('127.0.0.1', 41490)
+2026-12-05 20:58:51,362 INFO disconnected address=('127.0.0.1', 41494)
+2026-12-05 20:58:51,419 INFO server_stopped domain=a.test

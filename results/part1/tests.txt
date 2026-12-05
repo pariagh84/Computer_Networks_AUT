@@ -27,20 +27,30 @@ test_display (test_client.ClientTests.test_display)
 Expected: CLI renders error reason/code and read/unread states. ... ok
 test_error_with_extra_fields_is_accepted (test_client.ClientTests.test_error_with_extra_fields_is_accepted)
 Expected: legitimate errors and extra reply fields stay compatible. ... ok
+test_invalid_client_timeout (test_client.ClientTests.test_invalid_client_timeout)
+Expected: invalid numeric settings fail before any socket opens. ... ok
 test_malformed_mail_fields_close (test_client.ClientTests.test_malformed_mail_fields_close)
 Expected: nonboolean read and missing full-mail fields are rejected. ... ok
 test_malformed_success_closes (test_client.ClientTests.test_malformed_success_closes)
 Expected: malformed success payloads close socket without CLI crashes. ... ok
 test_manual_retry_keeps_snapshot (test_client.ClientTests.test_manual_retry_keeps_snapshot)
 Expected: 451 retains exact original draft; retry reuses UUID/content. ... ok
+test_pending_snapshot_cannot_be_overwritten (test_client.ClientTests.test_pending_snapshot_cannot_be_overwritten)
+Expected: editing pending snapshots/reusing an in-flight ID is safe. ... ok
 test_reconnect_requires_login (test_client.ClientTests.test_reconnect_requires_login)
 Expected: connect clears authentication; LIST returns 403 until login. ... ok
+test_retry_rejects_different_server (test_client.ClientTests.test_retry_rejects_different_server)
+Expected: changed endpoint cannot send or erase an original draft. ... ok
+test_retry_requires_original_login (test_client.ClientTests.test_retry_requires_original_login)
+Expected: retry before login/as Bob keeps Alice draft, sends nothing. ... ok
 test_sequential_exchange_from_threads (test_client.ClientTests.test_sequential_exchange_from_threads)
 Expected: shared client lock preserves complete request/reply order. ... ok
 test_timeout_closes_and_preserves_draft (test_client.ClientTests.test_timeout_closes_and_preserves_draft)
 Expected: timeout drops old socket/auth; draft retained; no next send. ... ok
 test_uuid_generation (test_client.ClientTests.test_uuid_generation)
 Expected: new drafts get distinct valid UUID4 values. ... ok
+test_conflicting_delivery_race (test_concurrency.ConcurrencyTests.test_conflicting_delivery_race)
+Expected: racing different contents for one ID yield one 200/four 409. ... ok
 test_duplicate_delivery_race (test_concurrency.ConcurrencyTests.test_duplicate_delivery_race)
 Expected: five concurrent identical deliveries=200 and one inbox row. ... ok
 test_five_clients_isolated (test_concurrency.ConcurrencyTests.test_five_clients_isolated)
@@ -69,6 +79,8 @@ test_incomplete_mail_hidden (test_error_handling.ErrorTests.test_incomplete_mail
 Expected: complete=0 rows cannot be listed/fetched/deleted. ... ok
 test_internal_failure_isolated (test_error_handling.ErrorTests.test_internal_failure_isolated)
 Expected: unexpected failure=451 + close, other connections survive. ... ok
+test_internal_send_failure_keeps_message_id (test_error_handling.ErrorTests.test_internal_send_failure_keeps_message_id)
+Expected: internal SEND=451 echoes UUID, redacts details, closes TCP. ... ok
 test_invalid_fetch_delete_ids (test_error_handling.ErrorTests.test_invalid_fetch_delete_ids)
 Expected: FETCH/DELETE missing, non-string, invalid UUID=400. ... ok
 test_invalid_lengths_close (test_error_handling.ErrorTests.test_invalid_lengths_close)
@@ -83,6 +95,10 @@ test_server_timeout_closes (test_error_handling.ErrorTests.test_server_timeout_c
 Expected: incomplete header times out and connection closes. ... ok
 test_state_permissions (test_error_handling.ErrorTests.test_state_permissions)
 Expected: unauthenticated mail/RELAY=403; HELLO=451; user HELLO=403. ... ok
+test_fetch_transfer_failure_closes_without_json_in_file (test_integration_contract.ExtensionTests.test_fetch_transfer_failure_closes_without_json_in_file)
+Expected: after FETCH JSON/raw bytes, unexpected failure ends in EOF. ... ok
+test_fetch_without_attachment_transport_fails_before_success (test_integration_contract.ExtensionTests.test_fetch_without_attachment_transport_fails_before_success)
+Expected: restored attachment mail gets 451, stays unread and intact. ... ok
 test_missing_msg_id (test_integration_contract.ExtensionTests.test_missing_msg_id)
 Expected: SEND without UUID=400, with no inbox mutation. ... ok
 test_relay_hook_and_failure (test_integration_contract.ExtensionTests.test_relay_hook_and_failure)
@@ -129,6 +145,8 @@ test_missing_subject (test_mail.MailTests.test_missing_subject)
 Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
 test_missing_to (test_mail.MailTests.test_missing_to)
 Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_oversized_list_returns_error_and_preserves_connection (test_mail.MailTests.test_oversized_list_returns_error_and_preserves_connection)
+Expected: oversized LIST=451, then DELETE/LIST still work normally. ... ok
 test_ownership (test_mail.MailTests.test_ownership)
 Expected: knowing another user's UUID grants no FETCH/DELETE access. ... ok
 test_rollback_after_history_insert (test_mail.MailTests.test_rollback_after_history_insert)
@@ -191,6 +209,6 @@ test_subtest_failure_is_recorded (test_runner.RunnerTests.test_subtest_failure_i
 Expected: an intentionally failing nested subtest yields one FAIL row. ... ok
 
 ----------------------------------------------------------------------
-Ran 95 tests in 32.326s
+Ran 104 tests in 36.324s
 
 OK

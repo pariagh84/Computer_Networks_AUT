@@ -1,96 +1,105 @@
 test,expected_result,result,duration_seconds
-test_auth.AuthTests.test_at_user,"Expected: invalid account fields return 400, create no account.",PASS,0.112106
-test_auth.AuthTests.test_duplicate,"Expected: duplicate account=409, original password remains valid.",PASS,0.510266
-test_auth.AuthTests.test_empty_password,"Expected: invalid account fields return 400, create no account.",PASS,0.106159
-test_auth.AuthTests.test_empty_user,"Expected: invalid account fields return 400, create no account.",PASS,0.105755
-test_auth.AuthTests.test_login,Expected: unknown/wrong password=401; correct=200; repeat=403.,PASS,0.609310
-test_auth.AuthTests.test_quit_all_states,Expected: 200 then EOF in unauthenticated/user/peer states.,PASS,0.409143
-test_auth.AuthTests.test_register_no_login,"Expected: REGISTER=200, subsequent LIST=403 until LOGIN.",PASS,0.205793
-test_auth.AuthTests.test_salted_passwords,"Expected: distinct random salts/hashes, no plaintext password column.",PASS,0.408382
-test_auth.AuthTests.test_sql_injection_is_data,Expected: SQL-looking username is stored as data; users table survives.,PASS,0.542164
-test_auth.AuthTests.test_wrong_password_type,"Expected: invalid account fields return 400, create no account.",PASS,0.106357
-test_auth.AuthTests.test_wrong_user_type,"Expected: invalid account fields return 400, create no account.",PASS,0.106903
-test_client.ClientTests.test_bad_response_closes,Expected: wrong response command forces close to prevent desync.,PASS,0.111350
-test_client.ClientTests.test_display,Expected: CLI renders error reason/code and read/unread states.,PASS,0.009216
-test_client.ClientTests.test_error_with_extra_fields_is_accepted,Expected: legitimate errors and extra reply fields stay compatible.,PASS,0.112109
-test_client.ClientTests.test_malformed_mail_fields_close,Expected: nonboolean read and missing full-mail fields are rejected.,PASS,0.446773
-test_client.ClientTests.test_malformed_success_closes,Expected: malformed success payloads close socket without CLI crashes.,PASS,0.110258
-test_client.ClientTests.test_manual_retry_keeps_snapshot,Expected: 451 retains exact original draft; retry reuses UUID/content.,PASS,0.410981
-test_client.ClientTests.test_reconnect_requires_login,Expected: connect clears authentication; LIST returns 403 until login.,PASS,0.529688
-test_client.ClientTests.test_sequential_exchange_from_threads,Expected: shared client lock preserves complete request/reply order.,PASS,0.408492
-test_client.ClientTests.test_timeout_closes_and_preserves_draft,Expected: timeout drops old socket/auth; draft retained; no next send.,PASS,0.784291
-test_client.ClientTests.test_uuid_generation,Expected: new drafts get distinct valid UUID4 values.,PASS,0.004186
-test_concurrency.ConcurrencyTests.test_duplicate_delivery_race,Expected: five concurrent identical deliveries=200 and one inbox row.,PASS,0.963448
-test_concurrency.ConcurrencyTests.test_five_clients_isolated,Expected: five simultaneous sessions each see only their own mail.,PASS,0.510000
-test_concurrency.ConcurrencyTests.test_registration_race,Expected: simultaneous same username yields one 200 and four 409.,PASS,0.309094
-test_concurrency.ConcurrencyTests.test_shutdown_wakes_idle_clients,Expected: shutdown joins workers despite idle sockets.,PASS,0.105578
-test_concurrency.ConcurrencyTests.test_slow_and_disconnected_client,Expected: incomplete slow frame holds no lock; five other clients finish.,PASS,0.108695
-test_config.ConfigTests.test_codes,Expected: all ten response constants match the supplied PDF.,PASS,0.000103
-test_config.ConfigTests.test_default_port,"Expected: default port=2525, timeout=10; no hardcoded domain default.",PASS,0.001461
-test_config.ConfigTests.test_environment_and_overrides,Expected: domain/host/port/data/name-server/timeout load from env/CLI.,PASS,0.000844
-test_config.ConfigTests.test_invalid_numeric_settings,Expected: NaN/infinite/nonpositive timeouts and invalid ports fail early.,PASS,0.000233
-test_error_handling.ErrorTests.test_bad_types_and_unknown_commands,Expected: unknown/missing/lowercase/non-string type=ERROR 400.,PASS,0.108628
-test_error_handling.ErrorTests.test_disconnect_mid_frame,Expected: truncated header/payload affect only that connection.,PASS,0.110309
-test_error_handling.ErrorTests.test_extra_fields_ignored,Expected: valid requests ignore extra fields.,PASS,0.210816
-test_error_handling.ErrorTests.test_incomplete_mail_hidden,Expected: complete=0 rows cannot be listed/fetched/deleted.,PASS,0.409397
-test_error_handling.ErrorTests.test_internal_failure_isolated,"Expected: unexpected failure=451 + close, other connections survive.",PASS,0.107255
-test_error_handling.ErrorTests.test_invalid_fetch_delete_ids,"Expected: FETCH/DELETE missing, non-string, invalid UUID=400.",PASS,0.410281
-test_error_handling.ErrorTests.test_invalid_lengths_close,Expected: invalid length=400 followed by EOF; server still accepts.,PASS,0.106525
-test_error_handling.ErrorTests.test_invalid_payload_keeps_boundary,Expected: invalid complete payload=400; subsequent QUIT still works.,PASS,0.108099
-test_error_handling.ErrorTests.test_logs_redact_private_values,Expected: logs include code/cause/UUID but exclude credentials/content.,PASS,0.411489
-test_error_handling.ErrorTests.test_required_fields,Expected: missing account fields=400 and connection remains usable.,PASS,0.207152
-test_error_handling.ErrorTests.test_server_timeout_closes,Expected: incomplete header times out and connection closes.,PASS,0.207927
-test_error_handling.ErrorTests.test_state_permissions,Expected: unauthenticated mail/RELAY=403; HELLO=451; user HELLO=403.,PASS,0.428221
-test_integration_contract.ExtensionTests.test_missing_msg_id,"Expected: SEND without UUID=400, with no inbox mutation.",PASS,0.408609
-test_integration_contract.ExtensionTests.test_relay_hook_and_failure,Expected: external SEND invokes gateway once; failures propagate.,PASS,0.409154
-test_mail.MailTests.test_attachments_not_implemented,"Expected: valid metadata gets explicit 451, no 202 or stored mail.",PASS,0.732380
-test_mail.MailTests.test_duplicate_conflicts,"Expected: differences in subject/body/to/from=409, original unmodified.",PASS,0.738345
-test_mail.MailTests.test_duplicate_identical_and_deleted,"Expected: same UUID/content=200, one copy, no resurrection after DELETE.",PASS,0.736657
-test_mail.MailTests.test_empty_content,Expected: empty strings are valid subject/body.,PASS,0.736305
-test_mail.MailTests.test_external_not_implemented,"Expected: external destination=451 with explicit reason, never 550/200.",PASS,0.733289
-test_mail.MailTests.test_invalid_attachment_item,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.737387
-test_mail.MailTests.test_invalid_attachment_size,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.736231
-test_mail.MailTests.test_invalid_attachments,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.731400
-test_mail.MailTests.test_invalid_body,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.734928
-test_mail.MailTests.test_invalid_empty_to,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.734661
-test_mail.MailTests.test_invalid_subject,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.728256
-test_mail.MailTests.test_invalid_to,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.739530
-test_mail.MailTests.test_invalid_uuid,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.730516
-test_mail.MailTests.test_invalid_uuid_type,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.733921
-test_mail.MailTests.test_lifecycle_and_exact_fields,Expected: SEND/LIST/FETCH/DELETE exact fields and durable read semantics.,PASS,0.732651
-test_mail.MailTests.test_maximum_frame_rejected_if_fetch_would_overflow,Expected: legal SEND frame that cannot fit FETCH is rejected before store.,PASS,0.731708
-test_mail.MailTests.test_missing_attachments,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.731901
-test_mail.MailTests.test_missing_body,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.728766
-test_mail.MailTests.test_missing_recipient,"Expected: local missing recipient=550, nothing inserted.",PASS,0.738323
-test_mail.MailTests.test_missing_subject,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.729207
-test_mail.MailTests.test_missing_to,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.736791
-test_mail.MailTests.test_ownership,Expected: knowing another user's UUID grants no FETCH/DELETE access.,PASS,0.736282
-test_mail.MailTests.test_rollback_after_history_insert,Expected: failed inbox insert rolls history back too; later retry works.,PASS,0.736197
-test_mail.MailTests.test_sender_spoofing,Expected: extra from field ignored; stored sender is session user.,PASS,0.733390
-test_mail.MailTests.test_temporary_storage_failure,Expected: sqlite failure=451; retry same draft succeeds once.,PASS,0.735876
-test_persistence.PersistenceTests.test_domain_database_guard,Expected: accidentally reusing another domain's database is rejected.,PASS,0.105939
-test_persistence.PersistenceTests.test_independent_databases,Expected: two domains have independent accounts and inboxes.,PASS,0.816426
-test_persistence.PersistenceTests.test_restart_accounts_mail_read_delete_history,Expected: accounts/mail/read/deletion/history all survive server restart.,PASS,1.146024
-test_protocol.ProtocolTests.test_array,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000564
-test_protocol.ProtocolTests.test_consecutive,Expected: two concatenated frames remain two independent objects.,PASS,0.000379
-test_protocol.ProtocolTests.test_eof_header,"Expected: EOF in header raises ConnectionError, never hangs.",PASS,0.000276
-test_protocol.ProtocolTests.test_eof_payload,Expected: EOF in body raises ConnectionError.,PASS,0.000189
-test_protocol.ProtocolTests.test_infinity,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000217
-test_protocol.ProtocolTests.test_invalid_json,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000256
-test_protocol.ProtocolTests.test_invalid_lengths,Expected: zero and >1 MiB lengths raise FrameLengthError.,PASS,0.000274
-test_protocol.ProtocolTests.test_invalid_utf8,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000194
-test_protocol.ProtocolTests.test_maximum,Expected: exactly 1048576 payload bytes are accepted.,PASS,0.011975
-test_protocol.ProtocolTests.test_nan,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000360
-test_protocol.ProtocolTests.test_negative_infinity,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000292
-test_protocol.ProtocolTests.test_null,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000252
-test_protocol.ProtocolTests.test_overflow,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000252
-test_protocol.ProtocolTests.test_roundtrip,Expected: valid JSON round-trips exactly.,PASS,0.000210
-test_protocol.ProtocolTests.test_scalar,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000210
-test_protocol.ProtocolTests.test_send_nonfinite,Expected: outbound NaN/Infinity are rejected.,PASS,0.000219
-test_protocol.ProtocolTests.test_send_oversized,Expected: local oversized encoding fails before sending bytes.,PASS,0.003403
-test_protocol.ProtocolTests.test_split_header,Expected: reader tolerates each header byte arriving separately.,PASS,0.031761
-test_protocol.ProtocolTests.test_split_payload,Expected: incremental payload is reconstructed without loss.,PASS,0.001021
-test_protocol.ProtocolTests.test_surrogate,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000233
-test_protocol.ProtocolTests.test_timeout,Expected: idle recv raises TimeoutError.,PASS,0.051284
-test_protocol.ProtocolTests.test_unicode_byte_length,"Expected: prefix measures UTF-8 bytes, Persian text preserved.",PASS,0.000467
-test_runner.RunnerTests.test_subtest_failure_is_recorded,Expected: an intentionally failing nested subtest yields one FAIL row.,PASS,0.001700
+test_auth.AuthTests.test_at_user,"Expected: invalid account fields return 400, create no account.",PASS,0.109359
+test_auth.AuthTests.test_duplicate,"Expected: duplicate account=409, original password remains valid.",PASS,0.510385
+test_auth.AuthTests.test_empty_password,"Expected: invalid account fields return 400, create no account.",PASS,0.105480
+test_auth.AuthTests.test_empty_user,"Expected: invalid account fields return 400, create no account.",PASS,0.105845
+test_auth.AuthTests.test_login,Expected: unknown/wrong password=401; correct=200; repeat=403.,PASS,0.509838
+test_auth.AuthTests.test_quit_all_states,Expected: 200 then EOF in unauthenticated/user/peer states.,PASS,0.409224
+test_auth.AuthTests.test_register_no_login,"Expected: REGISTER=200, subsequent LIST=403 until LOGIN.",PASS,0.207141
+test_auth.AuthTests.test_salted_passwords,"Expected: distinct random salts/hashes, no plaintext password column.",PASS,0.406939
+test_auth.AuthTests.test_sql_injection_is_data,Expected: SQL-looking username is stored as data; users table survives.,PASS,0.538109
+test_auth.AuthTests.test_wrong_password_type,"Expected: invalid account fields return 400, create no account.",PASS,0.105875
+test_auth.AuthTests.test_wrong_user_type,"Expected: invalid account fields return 400, create no account.",PASS,0.106252
+test_client.ClientTests.test_bad_response_closes,Expected: wrong response command forces close to prevent desync.,PASS,0.107751
+test_client.ClientTests.test_display,Expected: CLI renders error reason/code and read/unread states.,PASS,0.006420
+test_client.ClientTests.test_error_with_extra_fields_is_accepted,Expected: legitimate errors and extra reply fields stay compatible.,PASS,0.107501
+test_client.ClientTests.test_invalid_client_timeout,Expected: invalid numeric settings fail before any socket opens.,PASS,0.006817
+test_client.ClientTests.test_malformed_mail_fields_close,Expected: nonboolean read and missing full-mail fields are rejected.,PASS,0.426240
+test_client.ClientTests.test_malformed_success_closes,Expected: malformed success payloads close socket without CLI crashes.,PASS,0.110358
+test_client.ClientTests.test_manual_retry_keeps_snapshot,Expected: 451 retains exact original draft; retry reuses UUID/content.,PASS,0.409817
+test_client.ClientTests.test_pending_snapshot_cannot_be_overwritten,Expected: editing pending snapshots/reusing an in-flight ID is safe.,PASS,0.408327
+test_client.ClientTests.test_reconnect_requires_login,Expected: connect clears authentication; LIST returns 403 until login.,PASS,0.520251
+test_client.ClientTests.test_retry_rejects_different_server,Expected: changed endpoint cannot send or erase an original draft.,PASS,0.408200
+test_client.ClientTests.test_retry_requires_original_login,"Expected: retry before login/as Bob keeps Alice draft, sends nothing.",PASS,1.008704
+test_client.ClientTests.test_sequential_exchange_from_threads,Expected: shared client lock preserves complete request/reply order.,PASS,0.408642
+test_client.ClientTests.test_timeout_closes_and_preserves_draft,Expected: timeout drops old socket/auth; draft retained; no next send.,PASS,0.777407
+test_client.ClientTests.test_uuid_generation,Expected: new drafts get distinct valid UUID4 values.,PASS,0.105534
+test_concurrency.ConcurrencyTests.test_conflicting_delivery_race,Expected: racing different contents for one ID yield one 200/four 409.,PASS,0.623553
+test_concurrency.ConcurrencyTests.test_duplicate_delivery_race,Expected: five concurrent identical deliveries=200 and one inbox row.,PASS,0.936209
+test_concurrency.ConcurrencyTests.test_five_clients_isolated,Expected: five simultaneous sessions each see only their own mail.,PASS,0.511139
+test_concurrency.ConcurrencyTests.test_registration_race,Expected: simultaneous same username yields one 200 and four 409.,PASS,0.307879
+test_concurrency.ConcurrencyTests.test_shutdown_wakes_idle_clients,Expected: shutdown joins workers despite idle sockets.,PASS,0.105140
+test_concurrency.ConcurrencyTests.test_slow_and_disconnected_client,Expected: incomplete slow frame holds no lock; five other clients finish.,PASS,0.108780
+test_config.ConfigTests.test_codes,Expected: all ten response constants match the supplied PDF.,PASS,0.000097
+test_config.ConfigTests.test_default_port,"Expected: default port=2525, timeout=10; no hardcoded domain default.",PASS,0.001005
+test_config.ConfigTests.test_environment_and_overrides,Expected: domain/host/port/data/name-server/timeout load from env/CLI.,PASS,0.000567
+test_config.ConfigTests.test_invalid_numeric_settings,Expected: NaN/infinite/nonpositive timeouts and invalid ports fail early.,PASS,0.000142
+test_error_handling.ErrorTests.test_bad_types_and_unknown_commands,Expected: unknown/missing/lowercase/non-string type=ERROR 400.,PASS,0.106710
+test_error_handling.ErrorTests.test_disconnect_mid_frame,Expected: truncated header/payload affect only that connection.,PASS,0.108966
+test_error_handling.ErrorTests.test_extra_fields_ignored,Expected: valid requests ignore extra fields.,PASS,0.208746
+test_error_handling.ErrorTests.test_incomplete_mail_hidden,Expected: complete=0 rows cannot be listed/fetched/deleted.,PASS,0.407361
+test_error_handling.ErrorTests.test_internal_failure_isolated,"Expected: unexpected failure=451 + close, other connections survive.",PASS,0.106748
+test_error_handling.ErrorTests.test_internal_send_failure_keeps_message_id,"Expected: internal SEND=451 echoes UUID, redacts details, closes TCP.",PASS,0.410217
+test_error_handling.ErrorTests.test_invalid_fetch_delete_ids,"Expected: FETCH/DELETE missing, non-string, invalid UUID=400.",PASS,0.409013
+test_error_handling.ErrorTests.test_invalid_lengths_close,Expected: invalid length=400 followed by EOF; server still accepts.,PASS,0.107929
+test_error_handling.ErrorTests.test_invalid_payload_keeps_boundary,Expected: invalid complete payload=400; subsequent QUIT still works.,PASS,0.108482
+test_error_handling.ErrorTests.test_logs_redact_private_values,Expected: logs include code/cause/UUID but exclude credentials/content.,PASS,0.412545
+test_error_handling.ErrorTests.test_required_fields,Expected: missing account fields=400 and connection remains usable.,PASS,0.207019
+test_error_handling.ErrorTests.test_server_timeout_closes,Expected: incomplete header times out and connection closes.,PASS,0.208397
+test_error_handling.ErrorTests.test_state_permissions,Expected: unauthenticated mail/RELAY=403; HELLO=451; user HELLO=403.,PASS,0.412505
+test_integration_contract.ExtensionTests.test_fetch_transfer_failure_closes_without_json_in_file,"Expected: after FETCH JSON/raw bytes, unexpected failure ends in EOF.",PASS,0.421910
+test_integration_contract.ExtensionTests.test_fetch_without_attachment_transport_fails_before_success,"Expected: restored attachment mail gets 451, stays unread and intact.",PASS,0.407861
+test_integration_contract.ExtensionTests.test_missing_msg_id,"Expected: SEND without UUID=400, with no inbox mutation.",PASS,0.409284
+test_integration_contract.ExtensionTests.test_relay_hook_and_failure,Expected: external SEND invokes gateway once; failures propagate.,PASS,0.409796
+test_mail.MailTests.test_attachments_not_implemented,"Expected: valid metadata gets explicit 451, no 202 or stored mail.",PASS,0.720777
+test_mail.MailTests.test_duplicate_conflicts,"Expected: differences in subject/body/to/from=409, original unmodified.",PASS,0.722125
+test_mail.MailTests.test_duplicate_identical_and_deleted,"Expected: same UUID/content=200, one copy, no resurrection after DELETE.",PASS,0.728289
+test_mail.MailTests.test_empty_content,Expected: empty strings are valid subject/body.,PASS,0.723236
+test_mail.MailTests.test_external_not_implemented,"Expected: external destination=451 with explicit reason, never 550/200.",PASS,0.719818
+test_mail.MailTests.test_invalid_attachment_item,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.722414
+test_mail.MailTests.test_invalid_attachment_size,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.720323
+test_mail.MailTests.test_invalid_attachments,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.718612
+test_mail.MailTests.test_invalid_body,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.729167
+test_mail.MailTests.test_invalid_empty_to,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.723156
+test_mail.MailTests.test_invalid_subject,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.721782
+test_mail.MailTests.test_invalid_to,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.721065
+test_mail.MailTests.test_invalid_uuid,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.722202
+test_mail.MailTests.test_invalid_uuid_type,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.723760
+test_mail.MailTests.test_lifecycle_and_exact_fields,Expected: SEND/LIST/FETCH/DELETE exact fields and durable read semantics.,PASS,0.723629
+test_mail.MailTests.test_maximum_frame_rejected_if_fetch_would_overflow,Expected: legal SEND frame that cannot fit FETCH is rejected before store.,PASS,0.719041
+test_mail.MailTests.test_missing_attachments,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.719312
+test_mail.MailTests.test_missing_body,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.719844
+test_mail.MailTests.test_missing_recipient,"Expected: local missing recipient=550, nothing inserted.",PASS,0.724556
+test_mail.MailTests.test_missing_subject,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.726298
+test_mail.MailTests.test_missing_to,Expected: invalid SEND field=400; recipient inbox unchanged.,PASS,0.720778
+test_mail.MailTests.test_oversized_list_returns_error_and_preserves_connection,"Expected: oversized LIST=451, then DELETE/LIST still work normally.",PASS,0.719824
+test_mail.MailTests.test_ownership,Expected: knowing another user's UUID grants no FETCH/DELETE access.,PASS,0.718163
+test_mail.MailTests.test_rollback_after_history_insert,Expected: failed inbox insert rolls history back too; later retry works.,PASS,0.719162
+test_mail.MailTests.test_sender_spoofing,Expected: extra from field ignored; stored sender is session user.,PASS,0.724504
+test_mail.MailTests.test_temporary_storage_failure,Expected: sqlite failure=451; retry same draft succeeds once.,PASS,0.720125
+test_persistence.PersistenceTests.test_domain_database_guard,Expected: accidentally reusing another domain's database is rejected.,PASS,0.106463
+test_persistence.PersistenceTests.test_independent_databases,Expected: two domains have independent accounts and inboxes.,PASS,0.817179
+test_persistence.PersistenceTests.test_restart_accounts_mail_read_delete_history,Expected: accounts/mail/read/deletion/history all survive server restart.,PASS,1.127086
+test_protocol.ProtocolTests.test_array,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000604
+test_protocol.ProtocolTests.test_consecutive,Expected: two concatenated frames remain two independent objects.,PASS,0.000358
+test_protocol.ProtocolTests.test_eof_header,"Expected: EOF in header raises ConnectionError, never hangs.",PASS,0.000270
+test_protocol.ProtocolTests.test_eof_payload,Expected: EOF in body raises ConnectionError.,PASS,0.000247
+test_protocol.ProtocolTests.test_infinity,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000251
+test_protocol.ProtocolTests.test_invalid_json,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000263
+test_protocol.ProtocolTests.test_invalid_lengths,Expected: zero and >1 MiB lengths raise FrameLengthError.,PASS,0.000291
+test_protocol.ProtocolTests.test_invalid_utf8,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000233
+test_protocol.ProtocolTests.test_maximum,Expected: exactly 1048576 payload bytes are accepted.,PASS,0.018222
+test_protocol.ProtocolTests.test_nan,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000475
+test_protocol.ProtocolTests.test_negative_infinity,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000320
+test_protocol.ProtocolTests.test_null,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000269
+test_protocol.ProtocolTests.test_overflow,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000790
+test_protocol.ProtocolTests.test_roundtrip,Expected: valid JSON round-trips exactly.,PASS,0.000387
+test_protocol.ProtocolTests.test_scalar,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000354
+test_protocol.ProtocolTests.test_send_nonfinite,Expected: outbound NaN/Infinity are rejected.,PASS,0.003259
+test_protocol.ProtocolTests.test_send_oversized,Expected: local oversized encoding fails before sending bytes.,PASS,0.003260
+test_protocol.ProtocolTests.test_split_header,Expected: reader tolerates each header byte arriving separately.,PASS,0.029282
+test_protocol.ProtocolTests.test_split_payload,Expected: incremental payload is reconstructed without loss.,PASS,0.001081
+test_protocol.ProtocolTests.test_surrogate,Expected: malformed/non-object/non-finite JSON is rejected.,PASS,0.000309
+test_protocol.ProtocolTests.test_timeout,Expected: idle recv raises TimeoutError.,PASS,0.051272
+test_protocol.ProtocolTests.test_unicode_byte_length,"Expected: prefix measures UTF-8 bytes, Persian text preserved.",PASS,0.000404
+test_runner.RunnerTests.test_subtest_failure_is_recorded,Expected: an intentionally failing nested subtest yields one FAIL row.,PASS,0.000746
