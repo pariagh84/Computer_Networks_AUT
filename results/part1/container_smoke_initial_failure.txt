@@ -1,0 +1,75 @@
+a.test REGISTER Alice {"type": "REGISTER", "code": 200}
+a.test REGISTER Bob {"type": "REGISTER", "code": 200}
+a.test duplicate {"type": "REGISTER", "code": 409, "message": "User already exists"}
+a.test bad login {"type": "LOGIN", "code": 401, "message": "Invalid credentials"}
+a.test Alice login {"type": "LOGIN", "code": 200}
+a.test Bob login {"type": "LOGIN", "code": 200}
+a.test SEND {"type": "SEND", "msg_id": "49370347-90af-4176-ab89-933e2a6e8f45", "code": 200}
+a.test duplicate SEND {"type": "SEND", "msg_id": "49370347-90af-4176-ab89-933e2a6e8f45", "code": 200}
+a.test LIST {"type": "LIST", "code": 200, "messages": [{"msg_id": "49370347-90af-4176-ab89-933e2a6e8f45", "from": "alice_ed26b0c8290a@a.test", "to": "bob_ed26b0c8290a@a.test", "subject": "سلام", "read": false}]}
+a.test unauthorized FETCH {"type": "FETCH", "code": 404, "message": "Message not found"}
+a.test FETCH {"type": "FETCH", "code": 200, "mail": {"msg_id": "49370347-90af-4176-ab89-933e2a6e8f45", "from": "alice_ed26b0c8290a@a.test", "to": "bob_ed26b0c8290a@a.test", "subject": "سلام", "read": true, "body": "Persian متن", "attachments": []}}
+a.test DELETE {"type": "DELETE", "code": 200}
+a.test absent FETCH {"type": "FETCH", "code": 404, "message": "Message not found"}
+a.test duplicate after DELETE {"type": "SEND", "msg_id": "49370347-90af-4176-ab89-933e2a6e8f45", "code": 200}
+a.test empty LIST {"type": "LIST", "code": 200, "messages": []}
+a.test persistent SEND {"type": "SEND", "msg_id": "73821edd-0b7f-4e58-b528-6a074dc39a01", "code": 200}
+a.test mark read {"type": "FETCH", "code": 200, "mail": {"msg_id": "73821edd-0b7f-4e58-b528-6a074dc39a01", "from": "alice_ed26b0c8290a@a.test", "to": "bob_ed26b0c8290a@a.test", "subject": "Persistent", "read": true, "body": "Saved body", "attachments": []}}
+B isolated from A account {"type": "LOGIN", "code": 401, "message": "Invalid credentials"}
+b.test REGISTER Alice {"type": "REGISTER", "code": 200}
+b.test REGISTER Bob {"type": "REGISTER", "code": 200}
+b.test duplicate {"type": "REGISTER", "code": 409, "message": "User already exists"}
+b.test bad login {"type": "LOGIN", "code": 401, "message": "Invalid credentials"}
+b.test Alice login {"type": "LOGIN", "code": 200}
+b.test Bob login {"type": "LOGIN", "code": 200}
+b.test SEND {"type": "SEND", "msg_id": "da5f861f-f680-4bc7-b3d5-1a062e32bb6a", "code": 200}
+b.test duplicate SEND {"type": "SEND", "msg_id": "da5f861f-f680-4bc7-b3d5-1a062e32bb6a", "code": 200}
+b.test LIST {"type": "LIST", "code": 200, "messages": [{"msg_id": "da5f861f-f680-4bc7-b3d5-1a062e32bb6a", "from": "alice_ed26b0c8290a@b.test", "to": "bob_ed26b0c8290a@b.test", "subject": "سلام", "read": false}]}
+b.test unauthorized FETCH {"type": "FETCH", "code": 404, "message": "Message not found"}
+b.test FETCH {"type": "FETCH", "code": 200, "mail": {"msg_id": "da5f861f-f680-4bc7-b3d5-1a062e32bb6a", "from": "alice_ed26b0c8290a@b.test", "to": "bob_ed26b0c8290a@b.test", "subject": "سلام", "read": true, "body": "Persian متن", "attachments": []}}
+b.test DELETE {"type": "DELETE", "code": 200}
+b.test absent FETCH {"type": "FETCH", "code": 404, "message": "Message not found"}
+b.test duplicate after DELETE {"type": "SEND", "msg_id": "da5f861f-f680-4bc7-b3d5-1a062e32bb6a", "code": 200}
+b.test empty LIST {"type": "LIST", "code": 200, "messages": []}
+b.test persistent SEND {"type": "SEND", "msg_id": "23f87858-27a0-450f-b0fb-3878c795421a", "code": 200}
+b.test mark read {"type": "FETCH", "code": 200, "mail": {"msg_id": "23f87858-27a0-450f-b0fb-3878c795421a", "from": "alice_ed26b0c8290a@b.test", "to": "bob_ed26b0c8290a@b.test", "subject": "Persistent", "read": true, "body": "Saved body", "attachments": []}}
+c.test REGISTER Alice {"type": "REGISTER", "code": 200}
+c.test REGISTER Bob {"type": "REGISTER", "code": 200}
+c.test duplicate {"type": "REGISTER", "code": 409, "message": "User already exists"}
+c.test bad login {"type": "LOGIN", "code": 401, "message": "Invalid credentials"}
+c.test Alice login {"type": "LOGIN", "code": 200}
+c.test Bob login {"type": "LOGIN", "code": 200}
+c.test SEND {"type": "SEND", "code": 200, "msg_id": "279b401e-0324-4d9f-a503-0696f08d2be3"}
+c.test duplicate SEND {"type": "SEND", "code": 200, "msg_id": "279b401e-0324-4d9f-a503-0696f08d2be3"}
+c.test LIST {"type": "LIST", "code": 200, "messages": [{"msg_id": "279b401e-0324-4d9f-a503-0696f08d2be3", "from": "alice_ed26b0c8290a@c.test", "to": "bob_ed26b0c8290a@c.test", "subject": "سلام", "read": false}]}
+c.test unauthorized FETCH {"type": "FETCH", "code": 404, "message": "No such email"}
+c.test FETCH {"type": "FETCH", "code": 200, "mail": {"msg_id": "279b401e-0324-4d9f-a503-0696f08d2be3", "from": "alice_ed26b0c8290a@c.test", "to": "bob_ed26b0c8290a@c.test", "subject": "سلام", "body": "Persian متن", "attachments": [], "read": true}}
+c.test DELETE {"type": "DELETE", "code": 200}
+c.test absent FETCH {"type": "FETCH", "code": 404, "message": "No such email"}
+c.test duplicate after DELETE {"type": "SEND", "code": 200, "msg_id": "279b401e-0324-4d9f-a503-0696f08d2be3"}
+c.test empty LIST {"type": "LIST", "code": 200, "messages": []}
+c.test persistent SEND {"type": "SEND", "code": 200, "msg_id": "0d426f79-2222-4aab-9725-fb0bebe7654f"}
+c.test mark read {"type": "FETCH", "code": 200, "mail": {"msg_id": "0d426f79-2222-4aab-9725-fb0bebe7654f", "from": "alice_ed26b0c8290a@c.test", "to": "bob_ed26b0c8290a@c.test", "subject": "Persistent", "body": "Saved body", "attachments": [], "read": true}}
+minimail-paria-a
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/Computer_Networks_AUT/docs/container_smoke.py", line 90, in <module>
+    main()
+    ~~~~^^
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/Computer_Networks_AUT/docs/container_smoke.py", line 73, in main
+    check("Restart needs login", bob.list_messages(), 403)
+                                 ~~~~~~~~~~~~~~~~~^^
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/Computer_Networks_AUT/client/client.py", line 96, in list_messages
+    return self.request({'type': 'LIST'})
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/Computer_Networks_AUT/client/client.py", line 50, in request
+    response = self._exchange(message)
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/Computer_Networks_AUT/client/client.py", line 64, in _exchange
+    response = recv_message(self.sock)
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/Computer_Networks_AUT/common/protocol.py", line 52, in recv_message
+    length = struct.unpack('!I', recv_exact(sock, 4))[0]
+                                 ~~~~~~~~~~^^^^^^^^^
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/Computer_Networks_AUT/common/protocol.py", line 20, in recv_exact
+    raise ConnectionError('Connection closed during receive')
+ConnectionError: Connection closed during receive

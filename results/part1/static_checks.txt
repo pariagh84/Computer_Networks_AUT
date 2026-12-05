@@ -1,0 +1,9 @@
+PASS: application has no prohibited library imports
+PASS ignored: data/minimail.db
+PASS ignored: received/a.txt
+PASS ignored: .env
+PASS ignored: common/__pycache__/x.pyc
+PASS evidence retained: results/part1/server.log
+PASS evidence retained: results/part1/results.csv
+PASS evidence retained: results/part1/example.pcap
+PASS: final expression wrapping checked with identical before/after Python ASTs
