@@ -11,6 +11,7 @@ from pathlib import Path
 class RecordedResult(unittest.TextTestResult):
     def startTest(self, test):
         self.started = time.perf_counter()
+        self.outcome = "PASS"
         super().startTest(test)
 
     def _record(self, test, outcome):
@@ -18,20 +19,30 @@ class RecordedResult(unittest.TextTestResult):
                           f'{time.perf_counter() - self.started:.6f}'))
 
     def addSuccess(self, test):
-        self._record(test, 'PASS')
+        self.outcome = 'PASS'
         super().addSuccess(test)
 
     def addFailure(self, test, err):
-        self._record(test, 'FAIL')
+        self.outcome = 'FAIL'
         super().addFailure(test, err)
 
     def addError(self, test, err):
-        self._record(test, 'ERROR')
+        self.outcome = 'ERROR'
         super().addError(test, err)
 
     def addSkip(self, test, reason):
-        self._record(test, 'SKIP: ' + reason)
+        self.outcome = 'SKIP: ' + reason
         super().addSkip(test, reason)
+
+    def addSubTest(self, test, subtest, err):
+        if err is not None:
+            self.outcome = ('FAIL' if issubclass(err[0], test.failureException)
+                            else 'ERROR')
+        super().addSubTest(test, subtest, err)
+
+    def stopTest(self, test):
+        self._record(test, self.outcome)
+        super().stopTest(test)
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
