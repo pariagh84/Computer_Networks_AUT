@@ -10,6 +10,19 @@ from tests.support import ServerCase
 
 
 class ErrorTests(ServerCase):
+    def test_internal_send_failure_keeps_message_id(self):
+        """Expected: internal SEND=451 echoes UUID, redacts details, closes TCP."""
+        c = self.account('alice')
+        draft = c.new_mail('alice@a.test')
+        with patch.object(self.server.storage, 'deliver',
+                          side_effect=RuntimeError('private-content')):
+            reply = c.send(draft)
+        self.assertEqual(reply, {'type': 'SEND', 'code': 451,
+                                 'msg_id': draft['msg_id'],
+                                 'message': 'Internal server failure'})
+        self.assertEqual(c.sock.recv(1), b'')
+        self.assertIn(draft['msg_id'], c.pending)
+
     def test_bad_types_and_unknown_commands(self):
         """Expected: unknown/missing/lowercase/non-string type=ERROR 400."""
         c = self.client()

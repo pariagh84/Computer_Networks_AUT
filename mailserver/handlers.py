@@ -188,6 +188,8 @@ class Dispatcher:
         msg_id = message_id(request)
         if command == 'FETCH':
             return {'code': 200,
-                    'mail': self.storage.fetch(session.user, msg_id)}
+                    'mail': self.storage.fetch(
+                        session.user, msg_id,
+                        allow_attachments=self.attachments is not None)}
         self.storage.delete(session.user, msg_id)
         return {'code': 200}
