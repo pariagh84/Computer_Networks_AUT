@@ -1,0 +1,196 @@
+Python 3.11.18 | Linux-6.12.54-linuxkit-aarch64-with-glibc2.41
+test_at_user (test_auth.AuthTests.test_at_user)
+Expected: invalid account fields return 400, create no account. ... ok
+test_duplicate (test_auth.AuthTests.test_duplicate)
+Expected: duplicate account=409, original password remains valid. ... ok
+test_empty_password (test_auth.AuthTests.test_empty_password)
+Expected: invalid account fields return 400, create no account. ... ok
+test_empty_user (test_auth.AuthTests.test_empty_user)
+Expected: invalid account fields return 400, create no account. ... ok
+test_login (test_auth.AuthTests.test_login)
+Expected: unknown/wrong password=401; correct=200; repeat=403. ... ok
+test_quit_all_states (test_auth.AuthTests.test_quit_all_states)
+Expected: 200 then EOF in unauthenticated/user/peer states. ... ok
+test_register_no_login (test_auth.AuthTests.test_register_no_login)
+Expected: REGISTER=200, subsequent LIST=403 until LOGIN. ... ok
+test_salted_passwords (test_auth.AuthTests.test_salted_passwords)
+Expected: distinct random salts/hashes, no plaintext password column. ... ok
+test_sql_injection_is_data (test_auth.AuthTests.test_sql_injection_is_data)
+Expected: SQL-looking username is stored as data; users table survives. ... ok
+test_wrong_password_type (test_auth.AuthTests.test_wrong_password_type)
+Expected: invalid account fields return 400, create no account. ... ok
+test_wrong_user_type (test_auth.AuthTests.test_wrong_user_type)
+Expected: invalid account fields return 400, create no account. ... ok
+test_bad_response_closes (test_client.ClientTests.test_bad_response_closes)
+Expected: wrong response command forces close to prevent desync. ... ok
+test_display (test_client.ClientTests.test_display)
+Expected: CLI renders error reason/code and read/unread states. ... ok
+test_error_with_extra_fields_is_accepted (test_client.ClientTests.test_error_with_extra_fields_is_accepted)
+Expected: legitimate errors and extra reply fields stay compatible. ... ok
+test_malformed_mail_fields_close (test_client.ClientTests.test_malformed_mail_fields_close)
+Expected: nonboolean read and missing full-mail fields are rejected. ... ok
+test_malformed_success_closes (test_client.ClientTests.test_malformed_success_closes)
+Expected: malformed success payloads close socket without CLI crashes. ... ok
+test_manual_retry_keeps_snapshot (test_client.ClientTests.test_manual_retry_keeps_snapshot)
+Expected: 451 retains exact original draft; retry reuses UUID/content. ... ok
+test_reconnect_requires_login (test_client.ClientTests.test_reconnect_requires_login)
+Expected: connect clears authentication; LIST returns 403 until login. ... ok
+test_sequential_exchange_from_threads (test_client.ClientTests.test_sequential_exchange_from_threads)
+Expected: shared client lock preserves complete request/reply order. ... ok
+test_timeout_closes_and_preserves_draft (test_client.ClientTests.test_timeout_closes_and_preserves_draft)
+Expected: timeout drops old socket/auth; draft retained; no next send. ... ok
+test_uuid_generation (test_client.ClientTests.test_uuid_generation)
+Expected: new drafts get distinct valid UUID4 values. ... ok
+test_duplicate_delivery_race (test_concurrency.ConcurrencyTests.test_duplicate_delivery_race)
+Expected: five concurrent identical deliveries=200 and one inbox row. ... ok
+test_five_clients_isolated (test_concurrency.ConcurrencyTests.test_five_clients_isolated)
+Expected: five simultaneous sessions each see only their own mail. ... ok
+test_registration_race (test_concurrency.ConcurrencyTests.test_registration_race)
+Expected: simultaneous same username yields one 200 and four 409. ... ok
+test_shutdown_wakes_idle_clients (test_concurrency.ConcurrencyTests.test_shutdown_wakes_idle_clients)
+Expected: shutdown joins workers despite idle sockets. ... ok
+test_slow_and_disconnected_client (test_concurrency.ConcurrencyTests.test_slow_and_disconnected_client)
+Expected: incomplete slow frame holds no lock; five other clients finish. ... ok
+test_codes (test_config.ConfigTests.test_codes)
+Expected: all ten response constants match the supplied PDF. ... ok
+test_default_port (test_config.ConfigTests.test_default_port)
+Expected: default port=2525, timeout=10; no hardcoded domain default. ... ok
+test_environment_and_overrides (test_config.ConfigTests.test_environment_and_overrides)
+Expected: domain/host/port/data/name-server/timeout load from env/CLI. ... ok
+test_invalid_numeric_settings (test_config.ConfigTests.test_invalid_numeric_settings)
+Expected: NaN/infinite/nonpositive timeouts and invalid ports fail early. ... ok
+test_bad_types_and_unknown_commands (test_error_handling.ErrorTests.test_bad_types_and_unknown_commands)
+Expected: unknown/missing/lowercase/non-string type=ERROR 400. ... ok
+test_disconnect_mid_frame (test_error_handling.ErrorTests.test_disconnect_mid_frame)
+Expected: truncated header/payload affect only that connection. ... ok
+test_extra_fields_ignored (test_error_handling.ErrorTests.test_extra_fields_ignored)
+Expected: valid requests ignore extra fields. ... ok
+test_incomplete_mail_hidden (test_error_handling.ErrorTests.test_incomplete_mail_hidden)
+Expected: complete=0 rows cannot be listed/fetched/deleted. ... ok
+test_internal_failure_isolated (test_error_handling.ErrorTests.test_internal_failure_isolated)
+Expected: unexpected failure=451 + close, other connections survive. ... ok
+test_invalid_fetch_delete_ids (test_error_handling.ErrorTests.test_invalid_fetch_delete_ids)
+Expected: FETCH/DELETE missing, non-string, invalid UUID=400. ... ok
+test_invalid_lengths_close (test_error_handling.ErrorTests.test_invalid_lengths_close)
+Expected: invalid length=400 followed by EOF; server still accepts. ... ok
+test_invalid_payload_keeps_boundary (test_error_handling.ErrorTests.test_invalid_payload_keeps_boundary)
+Expected: invalid complete payload=400; subsequent QUIT still works. ... ok
+test_logs_redact_private_values (test_error_handling.ErrorTests.test_logs_redact_private_values)
+Expected: logs include code/cause/UUID but exclude credentials/content. ... ok
+test_required_fields (test_error_handling.ErrorTests.test_required_fields)
+Expected: missing account fields=400 and connection remains usable. ... ok
+test_server_timeout_closes (test_error_handling.ErrorTests.test_server_timeout_closes)
+Expected: incomplete header times out and connection closes. ... ok
+test_state_permissions (test_error_handling.ErrorTests.test_state_permissions)
+Expected: unauthenticated mail/RELAY=403; HELLO=451; user HELLO=403. ... ok
+test_missing_msg_id (test_integration_contract.ExtensionTests.test_missing_msg_id)
+Expected: SEND without UUID=400, with no inbox mutation. ... ok
+test_relay_hook_and_failure (test_integration_contract.ExtensionTests.test_relay_hook_and_failure)
+Expected: external SEND invokes gateway once; failures propagate. ... ok
+test_attachments_not_implemented (test_mail.MailTests.test_attachments_not_implemented)
+Expected: valid metadata gets explicit 451, no 202 or stored mail. ... ok
+test_duplicate_conflicts (test_mail.MailTests.test_duplicate_conflicts)
+Expected: differences in subject/body/to/from=409, original unmodified. ... ok
+test_duplicate_identical_and_deleted (test_mail.MailTests.test_duplicate_identical_and_deleted)
+Expected: same UUID/content=200, one copy, no resurrection after DELETE. ... ok
+test_empty_content (test_mail.MailTests.test_empty_content)
+Expected: empty strings are valid subject/body. ... ok
+test_external_not_implemented (test_mail.MailTests.test_external_not_implemented)
+Expected: external destination=451 with explicit reason, never 550/200. ... ok
+test_invalid_attachment_item (test_mail.MailTests.test_invalid_attachment_item)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_invalid_attachment_size (test_mail.MailTests.test_invalid_attachment_size)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_invalid_attachments (test_mail.MailTests.test_invalid_attachments)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_invalid_body (test_mail.MailTests.test_invalid_body)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_invalid_empty_to (test_mail.MailTests.test_invalid_empty_to)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_invalid_subject (test_mail.MailTests.test_invalid_subject)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_invalid_to (test_mail.MailTests.test_invalid_to)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_invalid_uuid (test_mail.MailTests.test_invalid_uuid)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_invalid_uuid_type (test_mail.MailTests.test_invalid_uuid_type)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_lifecycle_and_exact_fields (test_mail.MailTests.test_lifecycle_and_exact_fields)
+Expected: SEND/LIST/FETCH/DELETE exact fields and durable read semantics. ... ok
+test_maximum_frame_rejected_if_fetch_would_overflow (test_mail.MailTests.test_maximum_frame_rejected_if_fetch_would_overflow)
+Expected: legal SEND frame that cannot fit FETCH is rejected before store. ... ok
+test_missing_attachments (test_mail.MailTests.test_missing_attachments)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_missing_body (test_mail.MailTests.test_missing_body)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_missing_recipient (test_mail.MailTests.test_missing_recipient)
+Expected: local missing recipient=550, nothing inserted. ... ok
+test_missing_subject (test_mail.MailTests.test_missing_subject)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_missing_to (test_mail.MailTests.test_missing_to)
+Expected: invalid SEND field=400; recipient inbox unchanged. ... ok
+test_ownership (test_mail.MailTests.test_ownership)
+Expected: knowing another user's UUID grants no FETCH/DELETE access. ... ok
+test_rollback_after_history_insert (test_mail.MailTests.test_rollback_after_history_insert)
+Expected: failed inbox insert rolls history back too; later retry works. ... ok
+test_sender_spoofing (test_mail.MailTests.test_sender_spoofing)
+Expected: extra from field ignored; stored sender is session user. ... ok
+test_temporary_storage_failure (test_mail.MailTests.test_temporary_storage_failure)
+Expected: sqlite failure=451; retry same draft succeeds once. ... ok
+test_domain_database_guard (test_persistence.PersistenceTests.test_domain_database_guard)
+Expected: accidentally reusing another domain's database is rejected. ... ok
+test_independent_databases (test_persistence.PersistenceTests.test_independent_databases)
+Expected: two domains have independent accounts and inboxes. ... ok
+test_restart_accounts_mail_read_delete_history (test_persistence.PersistenceTests.test_restart_accounts_mail_read_delete_history)
+Expected: accounts/mail/read/deletion/history all survive server restart. ... ok
+test_array (test_protocol.ProtocolTests.test_array)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_consecutive (test_protocol.ProtocolTests.test_consecutive)
+Expected: two concatenated frames remain two independent objects. ... ok
+test_eof_header (test_protocol.ProtocolTests.test_eof_header)
+Expected: EOF in header raises ConnectionError, never hangs. ... ok
+test_eof_payload (test_protocol.ProtocolTests.test_eof_payload)
+Expected: EOF in body raises ConnectionError. ... ok
+test_infinity (test_protocol.ProtocolTests.test_infinity)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_invalid_json (test_protocol.ProtocolTests.test_invalid_json)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_invalid_lengths (test_protocol.ProtocolTests.test_invalid_lengths)
+Expected: zero and >1 MiB lengths raise FrameLengthError. ... ok
+test_invalid_utf8 (test_protocol.ProtocolTests.test_invalid_utf8)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_maximum (test_protocol.ProtocolTests.test_maximum)
+Expected: exactly 1048576 payload bytes are accepted. ... ok
+test_nan (test_protocol.ProtocolTests.test_nan)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_negative_infinity (test_protocol.ProtocolTests.test_negative_infinity)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_null (test_protocol.ProtocolTests.test_null)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_overflow (test_protocol.ProtocolTests.test_overflow)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_roundtrip (test_protocol.ProtocolTests.test_roundtrip)
+Expected: valid JSON round-trips exactly. ... ok
+test_scalar (test_protocol.ProtocolTests.test_scalar)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_send_nonfinite (test_protocol.ProtocolTests.test_send_nonfinite)
+Expected: outbound NaN/Infinity are rejected. ... ok
+test_send_oversized (test_protocol.ProtocolTests.test_send_oversized)
+Expected: local oversized encoding fails before sending bytes. ... ok
+test_split_header (test_protocol.ProtocolTests.test_split_header)
+Expected: reader tolerates each header byte arriving separately. ... ok
+test_split_payload (test_protocol.ProtocolTests.test_split_payload)
+Expected: incremental payload is reconstructed without loss. ... ok
+test_surrogate (test_protocol.ProtocolTests.test_surrogate)
+Expected: malformed/non-object/non-finite JSON is rejected. ... ok
+test_timeout (test_protocol.ProtocolTests.test_timeout)
+Expected: idle recv raises TimeoutError. ... ok
+test_unicode_byte_length (test_protocol.ProtocolTests.test_unicode_byte_length)
+Expected: prefix measures UTF-8 bytes, Persian text preserved. ... ok
+test_subtest_failure_is_recorded (test_runner.RunnerTests.test_subtest_failure_is_recorded)
+Expected: an intentionally failing nested subtest yields one FAIL row. ... ok
+
+----------------------------------------------------------------------
+Ran 95 tests in 26.561s
+
+OK

@@ -1,0 +1,181 @@
+1. Server started
+{
+  "domain": "a.test",
+  "port": 51305
+}
+2a. Register Alice
+{
+  "type": "REGISTER",
+  "code": 200
+}
+2b. Register Bob
+{
+  "type": "REGISTER",
+  "code": 200
+}
+3. Duplicate Alice
+{
+  "type": "REGISTER",
+  "code": 409,
+  "message": "User already exists"
+}
+4. Incorrect login
+{
+  "type": "LOGIN",
+  "code": 401,
+  "message": "Invalid credentials"
+}
+5. Alice login
+{
+  "type": "LOGIN",
+  "code": 200
+}
+6. Send
+{
+  "type": "SEND",
+  "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+  "code": 200
+}
+7. Bob login
+{
+  "type": "LOGIN",
+  "code": 200
+}
+8. Inbox unread
+{
+  "type": "LIST",
+  "code": 200,
+  "messages": [
+    {
+      "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+      "from": "alice@a.test",
+      "to": "bob@a.test",
+      "subject": "سلام",
+      "read": false
+    }
+  ]
+}
+9. Read
+{
+  "type": "FETCH",
+  "code": 200,
+  "mail": {
+    "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+    "from": "alice@a.test",
+    "to": "bob@a.test",
+    "subject": "سلام",
+    "read": true,
+    "body": "Hello Bob — demo",
+    "attachments": []
+  }
+}
+10. Inbox read
+{
+  "type": "LIST",
+  "code": 200,
+  "messages": [
+    {
+      "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+      "from": "alice@a.test",
+      "to": "bob@a.test",
+      "subject": "سلام",
+      "read": true
+    }
+  ]
+}
+11. Unauthorized Alice fetch
+{
+  "type": "FETCH",
+  "code": 404,
+  "message": "Message not found"
+}
+12. Delete
+{
+  "type": "DELETE",
+  "code": 200
+}
+13. Stopped for restart
+{
+  "exit_code": 0
+}
+14a. New session
+{
+  "type": "LIST",
+  "code": 403,
+  "message": "Command forbidden in this state"
+}
+14b. Account/mail/read persistence
+{
+  "type": "LIST",
+  "code": 200,
+  "messages": [
+    {
+      "msg_id": "db8a4db3-d40b-4e7c-9db6-74eb712a9ff7",
+      "from": "alice@a.test",
+      "to": "bob@a.test",
+      "subject": "Persistence",
+      "read": true
+    }
+  ]
+}
+14c. Deleted still absent
+{
+  "type": "FETCH",
+  "code": 404,
+  "message": "Message not found"
+}
+14d. Duplicate after deletion
+{
+  "type": "SEND",
+  "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+  "code": 200
+}
+15. Five concurrent clients
+[
+  {
+    "client": 0,
+    "code": 200,
+    "inbox_count": 1
+  },
+  {
+    "client": 1,
+    "code": 200,
+    "inbox_count": 1
+  },
+  {
+    "client": 2,
+    "code": 200,
+    "inbox_count": 1
+  },
+  {
+    "client": 3,
+    "code": 200,
+    "inbox_count": 1
+  },
+  {
+    "client": 4,
+    "code": 200,
+    "inbox_count": 1
+  }
+]
+16a. Fragmented frame
+{
+  "type": "LIST",
+  "code": 403,
+  "message": "Command forbidden in this state"
+}
+16b. Consecutive first
+{
+  "type": "LIST",
+  "code": 403,
+  "message": "Command forbidden in this state"
+}
+16c. Consecutive second
+{
+  "type": "QUIT",
+  "code": 200
+}
+17. Real CLI process smoke test
+{
+  "exit_code": 0
+}

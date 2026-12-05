@@ -38,8 +38,9 @@ def encode_message(message: dict[str, Any]) -> bytes:
     if not isinstance(message, dict):
         raise ProtocolError('Expected a JSON object')
     try:
-        payload = json.dumps(message, ensure_ascii=False, separators=(',', ':'),
-                             allow_nan=False).encode('utf-8')
+        payload = json.dumps(
+            message, ensure_ascii=False, separators=(',', ':'),
+            allow_nan=False).encode('utf-8')
     except (ValueError, TypeError, UnicodeError, RecursionError) as exc:
         raise ProtocolError('Invalid JSON object') from exc
     if not 0 < len(payload) <= MAX_PAYLOAD:

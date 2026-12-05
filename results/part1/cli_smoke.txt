@@ -1,0 +1,8 @@
+Commands: connect register login send retry list fetch delete quit
+Use connect to open a connection. Each new connection needs login.
+minimail> Connected. Register or log in.
+minimail> LIST 403: Command forbidden in this state
+minimail> {
+  "type": "QUIT",
+  "code": 200
+}

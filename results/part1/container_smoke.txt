@@ -1,0 +1,61 @@
+a.test REGISTER Alice {"type": "REGISTER", "code": 200}
+a.test REGISTER Bob {"type": "REGISTER", "code": 200}
+a.test duplicate {"type": "REGISTER", "code": 409, "message": "User already exists"}
+a.test bad login {"type": "LOGIN", "code": 401, "message": "Invalid credentials"}
+a.test Alice login {"type": "LOGIN", "code": 200}
+a.test Bob login {"type": "LOGIN", "code": 200}
+a.test SEND {"type": "SEND", "msg_id": "67af0d3d-85ba-4313-b987-57b841561485", "code": 200}
+a.test duplicate SEND {"type": "SEND", "msg_id": "67af0d3d-85ba-4313-b987-57b841561485", "code": 200}
+a.test LIST {"type": "LIST", "code": 200, "messages": [{"msg_id": "67af0d3d-85ba-4313-b987-57b841561485", "from": "alice_6e84b813242d@a.test", "to": "bob_6e84b813242d@a.test", "subject": "سلام", "read": false}]}
+a.test unauthorized FETCH {"type": "FETCH", "code": 404, "message": "Message not found"}
+a.test FETCH {"type": "FETCH", "code": 200, "mail": {"msg_id": "67af0d3d-85ba-4313-b987-57b841561485", "from": "alice_6e84b813242d@a.test", "to": "bob_6e84b813242d@a.test", "subject": "سلام", "read": true, "body": "Persian متن", "attachments": []}}
+a.test DELETE {"type": "DELETE", "code": 200}
+a.test absent FETCH {"type": "FETCH", "code": 404, "message": "Message not found"}
+a.test duplicate after DELETE {"type": "SEND", "msg_id": "67af0d3d-85ba-4313-b987-57b841561485", "code": 200}
+a.test empty LIST {"type": "LIST", "code": 200, "messages": []}
+a.test persistent SEND {"type": "SEND", "msg_id": "1a8daf43-b67d-47dd-818e-77ff19018025", "code": 200}
+a.test mark read {"type": "FETCH", "code": 200, "mail": {"msg_id": "1a8daf43-b67d-47dd-818e-77ff19018025", "from": "alice_6e84b813242d@a.test", "to": "bob_6e84b813242d@a.test", "subject": "Persistent", "read": true, "body": "Saved body", "attachments": []}}
+B isolated from A account {"type": "LOGIN", "code": 401, "message": "Invalid credentials"}
+b.test REGISTER Alice {"type": "REGISTER", "code": 200}
+b.test REGISTER Bob {"type": "REGISTER", "code": 200}
+b.test duplicate {"type": "REGISTER", "code": 409, "message": "User already exists"}
+b.test bad login {"type": "LOGIN", "code": 401, "message": "Invalid credentials"}
+b.test Alice login {"type": "LOGIN", "code": 200}
+b.test Bob login {"type": "LOGIN", "code": 200}
+b.test SEND {"type": "SEND", "msg_id": "fbcbe4b6-848e-4ae6-8d8d-b09a11149e32", "code": 200}
+b.test duplicate SEND {"type": "SEND", "msg_id": "fbcbe4b6-848e-4ae6-8d8d-b09a11149e32", "code": 200}
+b.test LIST {"type": "LIST", "code": 200, "messages": [{"msg_id": "fbcbe4b6-848e-4ae6-8d8d-b09a11149e32", "from": "alice_6e84b813242d@b.test", "to": "bob_6e84b813242d@b.test", "subject": "سلام", "read": false}]}
+b.test unauthorized FETCH {"type": "FETCH", "code": 404, "message": "Message not found"}
+b.test FETCH {"type": "FETCH", "code": 200, "mail": {"msg_id": "fbcbe4b6-848e-4ae6-8d8d-b09a11149e32", "from": "alice_6e84b813242d@b.test", "to": "bob_6e84b813242d@b.test", "subject": "سلام", "read": true, "body": "Persian متن", "attachments": []}}
+b.test DELETE {"type": "DELETE", "code": 200}
+b.test absent FETCH {"type": "FETCH", "code": 404, "message": "Message not found"}
+b.test duplicate after DELETE {"type": "SEND", "msg_id": "fbcbe4b6-848e-4ae6-8d8d-b09a11149e32", "code": 200}
+b.test empty LIST {"type": "LIST", "code": 200, "messages": []}
+b.test persistent SEND {"type": "SEND", "msg_id": "b420edea-e1fe-498b-9443-ab5b3d468c25", "code": 200}
+b.test mark read {"type": "FETCH", "code": 200, "mail": {"msg_id": "b420edea-e1fe-498b-9443-ab5b3d468c25", "from": "alice_6e84b813242d@b.test", "to": "bob_6e84b813242d@b.test", "subject": "Persistent", "read": true, "body": "Saved body", "attachments": []}}
+c.test REGISTER Alice {"type": "REGISTER", "code": 200}
+c.test REGISTER Bob {"type": "REGISTER", "code": 200}
+c.test duplicate {"type": "REGISTER", "code": 409, "message": "User already exists"}
+c.test bad login {"type": "LOGIN", "code": 401, "message": "Invalid credentials"}
+c.test Alice login {"type": "LOGIN", "code": 200}
+c.test Bob login {"type": "LOGIN", "code": 200}
+c.test SEND {"type": "SEND", "code": 200, "msg_id": "21672d14-454a-4cc4-8f4e-11330c8e7d9a"}
+c.test duplicate SEND {"type": "SEND", "code": 200, "msg_id": "21672d14-454a-4cc4-8f4e-11330c8e7d9a"}
+c.test LIST {"type": "LIST", "code": 200, "messages": [{"msg_id": "21672d14-454a-4cc4-8f4e-11330c8e7d9a", "from": "alice_6e84b813242d@c.test", "to": "bob_6e84b813242d@c.test", "subject": "سلام", "read": false}]}
+c.test unauthorized FETCH {"type": "FETCH", "code": 404, "message": "No such email"}
+c.test FETCH {"type": "FETCH", "code": 200, "mail": {"msg_id": "21672d14-454a-4cc4-8f4e-11330c8e7d9a", "from": "alice_6e84b813242d@c.test", "to": "bob_6e84b813242d@c.test", "subject": "سلام", "body": "Persian متن", "attachments": [], "read": true}}
+c.test DELETE {"type": "DELETE", "code": 200}
+c.test absent FETCH {"type": "FETCH", "code": 404, "message": "No such email"}
+c.test duplicate after DELETE {"type": "SEND", "code": 200, "msg_id": "21672d14-454a-4cc4-8f4e-11330c8e7d9a"}
+c.test empty LIST {"type": "LIST", "code": 200, "messages": []}
+c.test persistent SEND {"type": "SEND", "code": 200, "msg_id": "89de4629-c2e0-4005-ae29-01c2da890781"}
+c.test mark read {"type": "FETCH", "code": 200, "mail": {"msg_id": "89de4629-c2e0-4005-ae29-01c2da890781", "from": "alice_6e84b813242d@c.test", "to": "bob_6e84b813242d@c.test", "subject": "Persistent", "body": "Saved body", "attachments": [], "read": true}}
+minimail-paria-a
+Restart needs login {"type": "LIST", "code": 403, "message": "Command forbidden in this state"}
+Restart retained account {"type": "LOGIN", "code": 200}
+Restart retained mail and read {"type": "LIST", "code": 200, "messages": [{"msg_id": "1a8daf43-b67d-47dd-818e-77ff19018025", "from": "alice_6e84b813242d@a.test", "to": "bob_6e84b813242d@a.test", "subject": "Persistent", "read": true}]}
+Restart retained deletion {"type": "FETCH", "code": 404, "message": "Message not found"}
+Restart Alice login {"type": "LOGIN", "code": 200}
+Restart retained duplicate history {"type": "SEND", "msg_id": "67af0d3d-85ba-4313-b987-57b841561485", "code": 200}
+PASS: A/B local mail, isolation, restart persistence; direct reference client compatibility
+NOT TESTED: inter-domain relay, DNS, attachments, packet loss

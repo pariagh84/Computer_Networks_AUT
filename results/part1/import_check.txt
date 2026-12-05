@@ -1,0 +1,32 @@
+3.13.5 (v3.13.5:6cb20a219a8, Jun 11 2025, 12:23:45) [Clang 16.0.0 (clang-1600.0.26.6)]
+PASS common/__init__.py
+PASS common/constants.py
+PASS common/exceptions.py
+PASS common/protocol.py
+PASS mailserver/__init__.py
+PASS mailserver/auth.py
+PASS mailserver/config.py
+PASS mailserver/handlers.py
+PASS mailserver/interfaces.py
+PASS mailserver/server.py
+PASS mailserver/storage.py
+PASS client/__init__.py
+PASS client/cli.py
+PASS client/client.py
+PASS client/responses.py
+PASS tests/__init__.py
+PASS tests/run_tests.py
+PASS tests/support.py
+PASS tests/test_auth.py
+PASS tests/test_client.py
+PASS tests/test_concurrency.py
+PASS tests/test_config.py
+PASS tests/test_error_handling.py
+PASS tests/test_integration_contract.py
+PASS tests/test_mail.py
+PASS tests/test_persistence.py
+PASS tests/test_protocol.py
+PASS tests/test_runner.py
+PASS docs/container_smoke.py
+PASS docs/demo.py
+All Python modules parsed and imported without starting servers on import.

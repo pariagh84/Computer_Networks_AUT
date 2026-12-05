@@ -1,0 +1,67 @@
+2026-12-05 20:22:21,634 INFO server_started domain=a.test address=('0.0.0.0', 2525)
+2026-12-05 20:23:16,147 INFO connected address=('172.17.0.1', 55930)
+2026-12-05 20:23:16,148 INFO connected address=('172.17.0.1', 55928)
+2026-12-05 20:23:16,288 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:23:16,415 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:23:16,557 INFO command=REGISTER code=409 msg_id=- reason=User already exists
+2026-12-05 20:23:16,695 INFO command=LOGIN code=401 msg_id=- reason=Invalid credentials
+2026-12-05 20:23:16,819 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:23:16,945 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:23:16,950 INFO command=SEND code=200 msg_id=49370347-90af-4176-ab89-933e2a6e8f45 reason=success
+2026-12-05 20:23:16,951 INFO command=SEND code=200 msg_id=49370347-90af-4176-ab89-933e2a6e8f45 reason=success
+2026-12-05 20:23:16,952 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:23:16,953 INFO command=FETCH code=404 msg_id=49370347-90af-4176-ab89-933e2a6e8f45 reason=Message not found
+2026-12-05 20:23:16,955 INFO command=FETCH code=200 msg_id=49370347-90af-4176-ab89-933e2a6e8f45 reason=success
+2026-12-05 20:23:16,958 INFO command=DELETE code=200 msg_id=49370347-90af-4176-ab89-933e2a6e8f45 reason=success
+2026-12-05 20:23:16,958 INFO command=FETCH code=404 msg_id=49370347-90af-4176-ab89-933e2a6e8f45 reason=Message not found
+2026-12-05 20:23:16,959 INFO command=SEND code=200 msg_id=49370347-90af-4176-ab89-933e2a6e8f45 reason=success
+2026-12-05 20:23:16,960 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:23:16,962 INFO command=SEND code=200 msg_id=73821edd-0b7f-4e58-b528-6a074dc39a01 reason=success
+2026-12-05 20:23:16,964 INFO command=FETCH code=200 msg_id=73821edd-0b7f-4e58-b528-6a074dc39a01 reason=success
+2026-12-05 20:23:18,154 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:23:18,154 INFO disconnected address=('172.17.0.1', 55928)
+2026-12-05 20:23:18,154 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:23:18,154 INFO disconnected address=('172.17.0.1', 55930)
+2026-12-05 20:23:18,295 INFO server_stopped domain=a.test
+2026-12-05 20:23:18,865 INFO server_started domain=a.test address=('0.0.0.0', 2525)
+2026-12-05 20:29:42,257 INFO connected address=('172.17.0.1', 57204)
+2026-12-05 20:29:42,258 INFO connected address=('172.17.0.1', 57212)
+2026-12-05 20:29:42,399 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:29:42,527 INFO command=REGISTER code=200 msg_id=- reason=success
+2026-12-05 20:29:42,670 INFO command=REGISTER code=409 msg_id=- reason=User already exists
+2026-12-05 20:29:42,811 INFO command=LOGIN code=401 msg_id=- reason=Invalid credentials
+2026-12-05 20:29:42,932 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:29:43,056 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:29:43,060 INFO command=SEND code=200 msg_id=67af0d3d-85ba-4313-b987-57b841561485 reason=success
+2026-12-05 20:29:43,062 INFO command=SEND code=200 msg_id=67af0d3d-85ba-4313-b987-57b841561485 reason=success
+2026-12-05 20:29:43,063 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:29:43,064 INFO command=FETCH code=404 msg_id=67af0d3d-85ba-4313-b987-57b841561485 reason=Message not found
+2026-12-05 20:29:43,067 INFO command=FETCH code=200 msg_id=67af0d3d-85ba-4313-b987-57b841561485 reason=success
+2026-12-05 20:29:43,071 INFO command=DELETE code=200 msg_id=67af0d3d-85ba-4313-b987-57b841561485 reason=success
+2026-12-05 20:29:43,072 INFO command=FETCH code=404 msg_id=67af0d3d-85ba-4313-b987-57b841561485 reason=Message not found
+2026-12-05 20:29:43,072 INFO command=SEND code=200 msg_id=67af0d3d-85ba-4313-b987-57b841561485 reason=success
+2026-12-05 20:29:43,073 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:29:43,076 INFO command=SEND code=200 msg_id=1a8daf43-b67d-47dd-818e-77ff19018025 reason=success
+2026-12-05 20:29:43,079 INFO command=FETCH code=200 msg_id=1a8daf43-b67d-47dd-818e-77ff19018025 reason=success
+2026-12-05 20:29:44,255 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:29:44,255 INFO disconnected address=('172.17.0.1', 57212)
+2026-12-05 20:29:44,255 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:29:44,255 INFO disconnected address=('172.17.0.1', 57204)
+2026-12-05 20:29:44,322 INFO server_stopped domain=a.test
+2026-12-05 20:29:44,824 INFO server_started domain=a.test address=('0.0.0.0', 2525)
+2026-12-05 20:29:47,148 INFO connected address=('172.17.0.1', 60362)
+2026-12-05 20:29:47,148 INFO command=QUIT code=200 msg_id=- reason=success
+2026-12-05 20:29:47,148 INFO disconnected address=('172.17.0.1', 60362)
+2026-12-05 20:29:47,150 INFO connected address=('172.17.0.1', 60368)
+2026-12-05 20:29:47,153 INFO command=LIST code=403 msg_id=- reason=Command forbidden in this state
+2026-12-05 20:29:47,301 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:29:47,303 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:29:47,304 INFO command=FETCH code=404 msg_id=67af0d3d-85ba-4313-b987-57b841561485 reason=Message not found
+2026-12-05 20:29:47,305 INFO connected address=('172.17.0.1', 60376)
+2026-12-05 20:29:47,441 INFO command=LOGIN code=200 msg_id=- reason=success
+2026-12-05 20:29:47,443 INFO command=SEND code=200 msg_id=67af0d3d-85ba-4313-b987-57b841561485 reason=success
+2026-12-05 20:29:47,445 INFO command=LIST code=200 msg_id=- reason=success
+2026-12-05 20:29:47,446 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:29:47,446 INFO disconnected address=('172.17.0.1', 60368)
+2026-12-05 20:29:47,446 INFO connection_closed reason=peer_disconnect_or_io_failure
+2026-12-05 20:29:47,446 INFO disconnected address=('172.17.0.1', 60376)
