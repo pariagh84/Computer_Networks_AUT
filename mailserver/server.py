@@ -6,6 +6,7 @@ import socketserver
 import threading
 from typing import Any
 
+from common.constants import COMMANDS
 from common.exceptions import FrameLengthError, ProtocolError
 from common.protocol import recv_message, send_message
 from mailserver.config import Config, parse_config
@@ -25,9 +26,11 @@ class RequestHandler(socketserver.BaseRequestHandler):
             if server.stopping:
                 return
             server.active.add(sock)
+        request = None
         LOG.info('connected address=%s', self.client_address)
         try:
             while not server.stopping:
+                request = None
                 try:
                     request = recv_message(sock)
                 except FrameLengthError:
@@ -59,7 +62,9 @@ class RequestHandler(socketserver.BaseRequestHandler):
             LOG.error('connection_closed reason=internal_error class=%s',
                       type(exc).__name__)
             try:
-                send_message(sock, {'type': 'ERROR', 'code': 451,
+                command = request.get('type') if request else None
+                command = command if isinstance(command, str) and command in COMMANDS else 'ERROR'
+                send_message(sock, {'type': command, 'code': 451,
                                     'message': 'Internal server failure'})
             except OSError:
                 pass

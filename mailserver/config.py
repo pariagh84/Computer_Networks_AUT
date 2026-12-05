@@ -1,5 +1,6 @@
 """Run the same server with independent domain and storage settings."""
 import argparse
+import math
 import os
 from dataclasses import dataclass
 from pathlib import Path
@@ -18,7 +19,8 @@ class Config:
         domain = self.domain.rstrip('.').lower()
         if not domain or '@' in domain or any(c.isspace() for c in domain):
             raise ValueError('Invalid domain')
-        if not 0 <= self.port <= 65535 or self.timeout <= 0:
+        if (type(self.port) is not int or not 0 <= self.port <= 65535
+                or not math.isfinite(self.timeout) or self.timeout <= 0):
             raise ValueError('Invalid port or timeout')
         object.__setattr__(self, 'domain', domain)
         object.__setattr__(self, 'data_dir', Path(self.data_dir))
