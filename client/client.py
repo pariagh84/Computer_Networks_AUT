@@ -5,6 +5,7 @@ import threading
 import uuid
 from typing import Any
 
+from client.responses import validate_response
 from common.exceptions import ProtocolError
 from common.protocol import encode_message, recv_message, send_message
 
@@ -47,9 +48,9 @@ class Client:
                 raise ConnectionError('Connect first, then log in again')
             try:
                 response = self._exchange(message)
-                if message['type'] == 'LOGIN' and response['code'] == 200:
+                if message.get('type') == 'LOGIN' and response['code'] == 200:
                     self.user = message['user']
-                if message['type'] == 'QUIT':
+                if message.get('type') == 'QUIT':
                     self.close()
                 return response
             except (OSError, ConnectionError, ProtocolError):
@@ -61,14 +62,7 @@ class Client:
         assert self.sock is not None
         send_message(self.sock, message)
         response = recv_message(self.sock)
-        if (response.get('type') not in {message.get('type'), 'ERROR'}
-                or type(response.get('code')) is not int):
-            raise ProtocolError('Unexpected response type or code')
-        if response['code'] == 202:
-            raise ProtocolError('Attachment transfer not supported by this client')
-        if (message.get('type') == 'FETCH' and response['code'] == 200
-                and response.get('mail', {}).get('attachments')):
-            raise ProtocolError('Attachment download requires Part 3 client')
+        validate_response(message, response)
         return response
 
     def register(self, user: str, password: str) -> dict[str, Any]:
