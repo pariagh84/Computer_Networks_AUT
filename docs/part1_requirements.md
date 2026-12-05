@@ -168,3 +168,20 @@ The 90 original named test rows above remain covered. Five additional test
 methods are included in the current CSV (R02 strengthens an existing test).
 Direct client-to-reference checks do not test HELLO, RELAY, DNS or attachment
 interoperability. Peer-state tests are injected state tests until Part 2 exists.
+
+
+## Second review (2026-12-06)
+
+| ID | Requirement / expected result | Source | Owner | Exact tests | Status |
+|---|---|---|---|---|---|
+| R08 | Retry preserves original sender, endpoint and immutable content | User §8,11; PDF 11 (12) | Client.send/retry/pending | ClientTests.test_retry_requires_original_login, test_retry_rejects_different_server, test_pending_snapshot_cannot_be_overwritten | Implemented / Tested |
+| R09 | Client rejects nonfinite/invalid socket settings | User §11 | Client.__init__ | ClientTests.test_invalid_client_timeout | Implemented / Tested |
+| R10 | No successful attachment FETCH without transport, no JSON inside file bytes | User §14; PDF 15–16 (16–17) | Storage.fetch; RequestHandler.handle | ExtensionTests.test_fetch_without_attachment_transport_fails_before_success, test_fetch_transfer_failure_closes_without_json_in_file | Implemented / Tested with injected extension |
+| R11 | Unexpected SEND failure retains command/UUID and closes TCP | PDF 8,11 (9,12) | RequestHandler.handle | ErrorTests.test_internal_send_failure_keeps_message_id | Implemented / Tested |
+| R12 | Oversized LIST returns 451, connection and mailbox remain usable | User §5,9; framing bound PDF 7 (8) | Dispatcher.handle | MailTests.test_oversized_list_returns_error_and_preserves_connection | Tested |
+| R13 | Concurrent conflicting UUID contents commit exactly once | PDF 11 (12); user §12 | Storage.deliver | ConcurrencyTests.test_conflicting_delivery_race | Tested |
+
+Nine additional tests bring the current suite to 104 methods. The attachment
+checks simulate an installed extension or a restored Part 3 database; they do not
+claim file-transfer functionality. Failure evidence against the previous commit
+is retained separately under results/part1/review_before_fixes.txt.

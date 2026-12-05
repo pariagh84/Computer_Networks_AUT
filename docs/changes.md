@@ -47,3 +47,15 @@ Direct client-to-reference tests are not server-to-server interoperability.
 Draft retries remain memory-only; LIST has no pagination in the course protocol;
 plain TCP does not encrypt credentials. Full wire-size preflight and explicit
 451 responses prevent unsupported work from being reported as success.
+
+
+## Follow-up review (2026-12-06)
+
+Started from origin/main at 3edf0b6 after the user's PR merges and README title
+edit. The title change is preserved. `paria/part1-review` holds actual fixes for
+cross-account/endpoint retry, mutation of pending drafts, invalid client timeouts,
+attachment FETCH without transport, extra JSON after file-transfer failure, and
+missing UUID on internal SEND failure. Added oversized-LIST and conflicting-UUID
+race coverage. Nine new tests complement the earlier 95. Six regression methods
+were run against the pre-fix code and failed as expected; subtests account for
+multiple failures. No main history or teammate implementation is rewritten.

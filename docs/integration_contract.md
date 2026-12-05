@@ -136,7 +136,12 @@ FETCH: server sends the final FETCH JSON first, then calls `send_after_fetch`
 when attachments are present. Send exact bytes in metadata order. Never send a
 JSON error inside partially emitted raw bytes: propagate failure and close.
 Do not delete the stored server copy on failed download. If attachment transport
-is not installed, Part 1 cannot create such a mailbox entry.
+is not installed, a restored database containing attachments returns 451 before
+marking mail read or sending success. `Storage.fetch(user: str, msg_id: str, *,
+allow_attachments: bool = False) -> dict[str, Any]` enforces that check; the
+dispatcher enables it only when an attachment transport is installed. Once FETCH
+JSON has been sent, unexpected transfer exceptions only close the connection;
+they never append framed JSON inside the raw file stream.
 
 Incoming RELAY with attachments needs the same receiving helper, with type RELAY
 and final 250, wired through PeerCommands. Outgoing relay with attachments needs
@@ -181,3 +186,11 @@ exception. Part 3 must extend this validation together with `_exchange` so that
 202 is consumed as an intermediate response and attachment bytes are fully
 received before returning the final mail. Do not merely remove the rejection
 and expose success before completing the transfer.
+
+
+Retry identity: `Client.pending` is a deep-copy inspection property. The client
+retains private snapshots with their original host, port and authenticated user.
+`retry(msg_id)` requires that same identity after reconnection; attempts under
+another account or changes to pending content raise ValueError without sending
+bytes or deleting the draft. New content needs a new UUID. This remains an
+in-memory manual retry facility, not a delivery queue or automatic retry.

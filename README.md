@@ -45,12 +45,12 @@ is not bundled into this source package.
 
 ## Installation
 
-Clone the repository and select the complete Part 1 branch, then create a venv:
+Clone the repository and use the integrated main branch, then create a venv:
 
 ```bash
 git clone https://github.com/pariagh84/Computer_Networks_AUT.git
 cd Computer_Networks_AUT
-git switch paria/part1
+git switch main
 ```
 
 ```bash
@@ -89,7 +89,10 @@ Start with `connect`. Commands: `register`, `login`, `send`, `retry`, `list`,
 `fetch`, `delete`, `quit`. The CLI prompts for fields; password entry uses getpass.
 For same-process reconnection use `connect`, then login again. Retry is manual;
 the client keeps an independent snapshot with the same UUID after 451/uncertain
-transport failure. Pending drafts live in memory until this client process exits.
+transport failure. Retry requires login to the original account on the original
+host/port; switching accounts cannot send another user's pending draft. Saved
+content cannot be changed under an in-flight UUID. `client.pending` returns a
+copy for inspection. Pending drafts live in memory until this process exits.
 The CLI body prompt is one line; the API supports arbitrary strings/newlines.
 
 ## Docker Build and Run
@@ -268,5 +271,7 @@ is not treated as source code and is not modified. The supplied ZIP is the impor
 baseline; commits do not pretend that existing code was newly authored during
 this review. Topic branches build on each other: `paria/core-server` →
 `paria/cli-client` → `paria/tests` → `paria/docker-docs` → `paria/part1`.
-The last branch contains the complete reviewed delivery. `main` is unchanged.
+The original delivery was merged into main through PR #3. Follow-up fixes are
+reviewed on `paria/part1-review`; use main after that review is merged. Historical
+branch tips remain available, but are not the current installation target.
 The change inventory is in [changes.md](docs/changes.md).

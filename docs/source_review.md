@@ -28,4 +28,6 @@ No external libraries are required by the delivered application or tests.
 
 The repository was Public when inspected. The user explicitly requested that it
 remain Public, despite the PDF's private-submission requirement. Visibility was
-not changed. Main was preserved; complete delivery is on `paria/part1`.
+not changed. The first review preserved main and delivered `paria/part1`. The user subsequently
+merged it through PR #3. The second review starts from that updated main and
+preserves the user's README title edit.
