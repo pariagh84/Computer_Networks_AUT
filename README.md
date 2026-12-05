@@ -1,4 +1,4 @@
-# MiniMail — Part 1 (Paria)
+# MiniMail
 
 ## Project Overview
 
