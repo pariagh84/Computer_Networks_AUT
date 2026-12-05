@@ -8,6 +8,18 @@ from tests.support import ServerCase
 
 
 class MailTests(ServerCase):
+    def test_oversized_list_returns_error_and_preserves_connection(self):
+        """Expected: oversized LIST=451, then DELETE/LIST still work normally."""
+        drafts = [self.alice.new_mail('bob@a.test', 'x' * 600_000)
+                  for _ in range(2)]
+        for draft in drafts:
+            self.assertEqual(self.alice.send(draft)['code'], 200)
+        self.assertEqual(self.bob.list_messages()['code'], 451)
+        self.assertEqual(self.bob.delete(drafts[0]['msg_id'])['code'], 200)
+        inbox = self.bob.list_messages()['messages']
+        self.assertEqual(len(inbox), 1)
+        self.assertFalse(inbox[0]['read'])
+
     def setUp(self):
         super().setUp()
         self.alice = self.account('alice')

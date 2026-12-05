@@ -1,0 +1,2 @@
+# CSV writer uses standard CRLF; keep evidence bytes and allow CR at EOL.
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

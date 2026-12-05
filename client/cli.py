@@ -62,7 +62,7 @@ def main() -> None:
                     print('Unknown command')
                     continue
                 print(display(response))
-                if response['code'] == 451:
+                if response['code'] == 451 and response['type'] == 'SEND':
                     print('Not confirmed. Use retry for the same saved mail.')
             except (OSError, ConnectionError) as exc:
                 print(f'Connection failed ({type(exc).__name__}). '

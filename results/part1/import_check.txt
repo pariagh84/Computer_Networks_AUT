@@ -29,4 +29,4 @@ PASS tests/test_protocol.py
 PASS tests/test_runner.py
 PASS docs/container_smoke.py
 PASS docs/demo.py
-All Python modules parsed and imported without starting servers on import.
+All modules imported successfully

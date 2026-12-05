@@ -7,10 +7,10 @@ import threading
 from typing import Any
 
 from common.constants import COMMANDS
-from common.exceptions import FrameLengthError, ProtocolError
+from common.exceptions import FrameLengthError, MailError, ProtocolError
 from common.protocol import recv_message, send_message
 from mailserver.config import Config, parse_config
-from mailserver.handlers import Dispatcher, Session
+from mailserver.handlers import Dispatcher, Session, message_id
 from mailserver.storage import Storage
 
 LOG = logging.getLogger('minimail')
@@ -27,10 +27,12 @@ class RequestHandler(socketserver.BaseRequestHandler):
                 return
             server.active.add(sock)
         request = None
+        response_started = False
         LOG.info('connected address=%s', self.client_address)
         try:
             while not server.stopping:
                 request = None
+                response_started = False
                 try:
                     request = recv_message(sock)
                 except FrameLengthError:
@@ -45,6 +47,7 @@ class RequestHandler(socketserver.BaseRequestHandler):
                     continue
                 response = server.dispatcher.handle(request, session, sock)
                 send_message(sock, response)
+                response_started = True
                 if (response['type'] == 'FETCH' and response['code'] == 200
                         and response['mail']['attachments']):
                     if server.dispatcher.attachments is None:
@@ -60,14 +63,23 @@ class RequestHandler(socketserver.BaseRequestHandler):
             LOG.info('connection_closed reason=peer_disconnect_or_io_failure')
         except Exception as exc:
             # Never log request objects, traceback locals, or private content.
-            LOG.error('connection_closed reason=internal_error class=%s',
-                      type(exc).__name__)
+            command = request.get('type') if request else None
+            command = (command if isinstance(command, str)
+                       and command in COMMANDS else 'ERROR')
+            failure = {'type': command, 'code': 451,
+                       'message': 'Internal server failure'}
+            if command in {'SEND', 'RELAY'}:
+                try:
+                    failure['msg_id'] = message_id(request)
+                except MailError:
+                    pass
+            LOG.error('connection_closed command=%s code=%s msg_id=%s '
+                      'reason=internal_error class=%s', command,
+                      'none' if response_started else 451,
+                      failure.get('msg_id', '-'), type(exc).__name__)
             try:
-                command = request.get('type') if request else None
-                command = (command if isinstance(command, str)
-                           and command in COMMANDS else 'ERROR')
-                send_message(sock, {'type': command, 'code': 451,
-                                    'message': 'Internal server failure'})
+                if not response_started:
+                    send_message(sock, failure)
             except OSError:
                 pass
         finally:

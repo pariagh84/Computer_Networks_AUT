@@ -1,7 +1,7 @@
 1. Server started
 {
   "domain": "a.test",
-  "port": 51305
+  "port": 52355
 }
 2a. Register Alice
 {
@@ -33,7 +33,7 @@
 6. Send
 {
   "type": "SEND",
-  "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+  "msg_id": "27e8981c-6e9f-4285-82a9-6d3c8b9d1a0f",
   "code": 200
 }
 7. Bob login
@@ -47,7 +47,7 @@
   "code": 200,
   "messages": [
     {
-      "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+      "msg_id": "27e8981c-6e9f-4285-82a9-6d3c8b9d1a0f",
       "from": "alice@a.test",
       "to": "bob@a.test",
       "subject": "سلام",
@@ -60,7 +60,7 @@
   "type": "FETCH",
   "code": 200,
   "mail": {
-    "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+    "msg_id": "27e8981c-6e9f-4285-82a9-6d3c8b9d1a0f",
     "from": "alice@a.test",
     "to": "bob@a.test",
     "subject": "سلام",
@@ -75,7 +75,7 @@
   "code": 200,
   "messages": [
     {
-      "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+      "msg_id": "27e8981c-6e9f-4285-82a9-6d3c8b9d1a0f",
       "from": "alice@a.test",
       "to": "bob@a.test",
       "subject": "سلام",
@@ -110,7 +110,7 @@
   "code": 200,
   "messages": [
     {
-      "msg_id": "db8a4db3-d40b-4e7c-9db6-74eb712a9ff7",
+      "msg_id": "d46d15ee-ade0-4a0b-87df-aade408af1b7",
       "from": "alice@a.test",
       "to": "bob@a.test",
       "subject": "Persistence",
@@ -127,7 +127,7 @@
 14d. Duplicate after deletion
 {
   "type": "SEND",
-  "msg_id": "d52237c7-2f1a-4e7d-b65c-0736131ac1bb",
+  "msg_id": "27e8981c-6e9f-4285-82a9-6d3c8b9d1a0f",
   "code": 200
 }
 15. Five concurrent clients

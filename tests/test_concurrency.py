@@ -5,6 +5,27 @@ from tests.support import ServerCase
 
 
 class ConcurrencyTests(ServerCase):
+    def test_conflicting_delivery_race(self):
+        """Expected: racing different contents for one ID yield one 200/four 409."""
+        owner = self.account('alice')
+        draft = owner.new_mail('alice@a.test')
+        barrier = threading.Barrier(5)
+
+        def run(index):
+            c = self.client()
+            c.login('alice', 'test-secret')
+            barrier.wait(timeout=10)
+            return index, c.send(dict(draft, body=str(index)))['code']
+
+        with concurrent.futures.ThreadPoolExecutor(5) as pool:
+            results = list(pool.map(run, range(5)))
+        self.assertEqual(sorted(code for _, code in results),
+                         [200, 409, 409, 409, 409])
+        winner = next(index for index, code in results if code == 200)
+        self.assertEqual(len(owner.list_messages()['messages']), 1)
+        self.assertEqual(owner.fetch(draft['msg_id'])['mail']['body'],
+                         str(winner))
+
     def test_five_clients_isolated(self):
         """Expected: five simultaneous sessions each see only their own mail."""
         barrier = threading.Barrier(5)

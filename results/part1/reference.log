@@ -1,51 +1,26 @@
-2026-12-05 20:20:28,117 [c.test] INFO reference server for c.test listening on 0.0.0.0:2525 (TCP), name server -:53
-2026-12-05 20:23:17,758 [c.test] INFO 172.17.0.1:58076 connected
-2026-12-05 20:23:17,760 [c.test] INFO 172.17.0.1:58088 connected
-2026-12-05 20:23:17,828 [c.test] INFO 172.17.0.1:58076 [anonymous] REGISTER -> 200
-2026-12-05 20:23:17,890 [c.test] INFO 172.17.0.1:58088 [anonymous] REGISTER -> 200
-2026-12-05 20:23:17,951 [c.test] INFO 172.17.0.1:58076 [anonymous] REGISTER -> 409 (User already exists)
-2026-12-05 20:23:18,012 [c.test] INFO 172.17.0.1:58076 [anonymous] LOGIN -> 401 (Invalid credentials)
-2026-12-05 20:23:18,073 [c.test] INFO 172.17.0.1:58076 [alice_ed26b0c8290a@c.test] LOGIN -> 200
-2026-12-05 20:23:18,134 [c.test] INFO 172.17.0.1:58088 [bob_ed26b0c8290a@c.test] LOGIN -> 200
-2026-12-05 20:23:18,141 [c.test] INFO 172.17.0.1:58076 [alice_ed26b0c8290a@c.test] SEND -> 200
-2026-12-05 20:23:18,142 [c.test] INFO 172.17.0.1:58076 279b401e-0324-4d9f-a503-0696f08d2be3 already delivered; no second copy
-2026-12-05 20:23:18,142 [c.test] INFO 172.17.0.1:58076 [alice_ed26b0c8290a@c.test] SEND -> 200
-2026-12-05 20:23:18,143 [c.test] INFO 172.17.0.1:58088 [bob_ed26b0c8290a@c.test] LIST -> 200
-2026-12-05 20:23:18,144 [c.test] INFO 172.17.0.1:58076 [alice_ed26b0c8290a@c.test] FETCH -> 404 (No such email)
-2026-12-05 20:23:18,146 [c.test] INFO 172.17.0.1:58088 [bob_ed26b0c8290a@c.test] FETCH -> 200
-2026-12-05 20:23:18,147 [c.test] INFO 172.17.0.1:58088 [bob_ed26b0c8290a@c.test] DELETE -> 200
-2026-12-05 20:23:18,148 [c.test] INFO 172.17.0.1:58088 [bob_ed26b0c8290a@c.test] FETCH -> 404 (No such email)
-2026-12-05 20:23:18,149 [c.test] INFO 172.17.0.1:58076 279b401e-0324-4d9f-a503-0696f08d2be3 already delivered; no second copy
-2026-12-05 20:23:18,149 [c.test] INFO 172.17.0.1:58076 [alice_ed26b0c8290a@c.test] SEND -> 200
-2026-12-05 20:23:18,150 [c.test] INFO 172.17.0.1:58088 [bob_ed26b0c8290a@c.test] LIST -> 200
-2026-12-05 20:23:18,152 [c.test] INFO 172.17.0.1:58076 [alice_ed26b0c8290a@c.test] SEND -> 200
-2026-12-05 20:23:18,153 [c.test] INFO 172.17.0.1:58088 [bob_ed26b0c8290a@c.test] FETCH -> 200
-2026-12-05 20:23:18,154 [c.test] INFO 172.17.0.1:58076 closing: client closed the connection
-2026-12-05 20:23:18,154 [c.test] INFO 172.17.0.1:58088 closing: client closed the connection
-2026-12-05 20:23:18,155 [c.test] INFO 172.17.0.1:58088 disconnected
-2026-12-05 20:23:18,155 [c.test] INFO 172.17.0.1:58076 disconnected
-2026-12-05 20:29:43,855 [c.test] INFO 172.17.0.1:61736 connected
-2026-12-05 20:29:43,855 [c.test] INFO 172.17.0.1:61744 connected
-2026-12-05 20:29:43,917 [c.test] INFO 172.17.0.1:61736 [anonymous] REGISTER -> 200
-2026-12-05 20:29:43,978 [c.test] INFO 172.17.0.1:61744 [anonymous] REGISTER -> 200
-2026-12-05 20:29:44,046 [c.test] INFO 172.17.0.1:61736 [anonymous] REGISTER -> 409 (User already exists)
-2026-12-05 20:29:44,115 [c.test] INFO 172.17.0.1:61736 [anonymous] LOGIN -> 401 (Invalid credentials)
-2026-12-05 20:29:44,178 [c.test] INFO 172.17.0.1:61736 [alice_6e84b813242d@c.test] LOGIN -> 200
-2026-12-05 20:29:44,239 [c.test] INFO 172.17.0.1:61744 [bob_6e84b813242d@c.test] LOGIN -> 200
-2026-12-05 20:29:44,242 [c.test] INFO 172.17.0.1:61736 [alice_6e84b813242d@c.test] SEND -> 200
-2026-12-05 20:29:44,243 [c.test] INFO 172.17.0.1:61736 21672d14-454a-4cc4-8f4e-11330c8e7d9a already delivered; no second copy
-2026-12-05 20:29:44,243 [c.test] INFO 172.17.0.1:61736 [alice_6e84b813242d@c.test] SEND -> 200
-2026-12-05 20:29:44,243 [c.test] INFO 172.17.0.1:61744 [bob_6e84b813242d@c.test] LIST -> 200
-2026-12-05 20:29:44,244 [c.test] INFO 172.17.0.1:61736 [alice_6e84b813242d@c.test] FETCH -> 404 (No such email)
-2026-12-05 20:29:44,246 [c.test] INFO 172.17.0.1:61744 [bob_6e84b813242d@c.test] FETCH -> 200
-2026-12-05 20:29:44,248 [c.test] INFO 172.17.0.1:61744 [bob_6e84b813242d@c.test] DELETE -> 200
-2026-12-05 20:29:44,249 [c.test] INFO 172.17.0.1:61744 [bob_6e84b813242d@c.test] FETCH -> 404 (No such email)
-2026-12-05 20:29:44,249 [c.test] INFO 172.17.0.1:61736 21672d14-454a-4cc4-8f4e-11330c8e7d9a already delivered; no second copy
-2026-12-05 20:29:44,249 [c.test] INFO 172.17.0.1:61736 [alice_6e84b813242d@c.test] SEND -> 200
-2026-12-05 20:29:44,250 [c.test] INFO 172.17.0.1:61744 [bob_6e84b813242d@c.test] LIST -> 200
-2026-12-05 20:29:44,252 [c.test] INFO 172.17.0.1:61736 [alice_6e84b813242d@c.test] SEND -> 200
-2026-12-05 20:29:44,253 [c.test] INFO 172.17.0.1:61744 [bob_6e84b813242d@c.test] FETCH -> 200
-2026-12-05 20:29:44,255 [c.test] INFO 172.17.0.1:61744 closing: client closed the connection
-2026-12-05 20:29:44,255 [c.test] INFO 172.17.0.1:61744 disconnected
-2026-12-05 20:29:44,255 [c.test] INFO 172.17.0.1:61736 closing: client closed the connection
-2026-12-05 20:29:44,255 [c.test] INFO 172.17.0.1:61736 disconnected
+2026-12-05 20:59:42,018 [c.test] INFO reference server for c.test listening on 0.0.0.0:2525 (TCP), name server -:53
+2026-12-05 20:59:43,209 [c.test] INFO 172.17.0.1:65104 connected
+2026-12-05 20:59:43,210 [c.test] INFO 172.17.0.1:65110 connected
+2026-12-05 20:59:43,278 [c.test] INFO 172.17.0.1:65104 [anonymous] REGISTER -> 200
+2026-12-05 20:59:43,342 [c.test] INFO 172.17.0.1:65110 [anonymous] REGISTER -> 200
+2026-12-05 20:59:43,403 [c.test] INFO 172.17.0.1:65104 [anonymous] REGISTER -> 409 (User already exists)
+2026-12-05 20:59:43,464 [c.test] INFO 172.17.0.1:65104 [anonymous] LOGIN -> 401 (Invalid credentials)
+2026-12-05 20:59:43,525 [c.test] INFO 172.17.0.1:65104 [alice_b9d99f059836@c.test] LOGIN -> 200
+2026-12-05 20:59:43,586 [c.test] INFO 172.17.0.1:65110 [bob_b9d99f059836@c.test] LOGIN -> 200
+2026-12-05 20:59:43,593 [c.test] INFO 172.17.0.1:65104 [alice_b9d99f059836@c.test] SEND -> 200
+2026-12-05 20:59:43,595 [c.test] INFO 172.17.0.1:65104 e7740f38-f178-4c35-8d3e-9de00a78b9d1 already delivered; no second copy
+2026-12-05 20:59:43,595 [c.test] INFO 172.17.0.1:65104 [alice_b9d99f059836@c.test] SEND -> 200
+2026-12-05 20:59:43,596 [c.test] INFO 172.17.0.1:65110 [bob_b9d99f059836@c.test] LIST -> 200
+2026-12-05 20:59:43,597 [c.test] INFO 172.17.0.1:65104 [alice_b9d99f059836@c.test] FETCH -> 404 (No such email)
+2026-12-05 20:59:43,598 [c.test] INFO 172.17.0.1:65110 [bob_b9d99f059836@c.test] FETCH -> 200
+2026-12-05 20:59:43,600 [c.test] INFO 172.17.0.1:65110 [bob_b9d99f059836@c.test] DELETE -> 200
+2026-12-05 20:59:43,601 [c.test] INFO 172.17.0.1:65110 [bob_b9d99f059836@c.test] FETCH -> 404 (No such email)
+2026-12-05 20:59:43,602 [c.test] INFO 172.17.0.1:65104 e7740f38-f178-4c35-8d3e-9de00a78b9d1 already delivered; no second copy
+2026-12-05 20:59:43,602 [c.test] INFO 172.17.0.1:65104 [alice_b9d99f059836@c.test] SEND -> 200
+2026-12-05 20:59:43,603 [c.test] INFO 172.17.0.1:65110 [bob_b9d99f059836@c.test] LIST -> 200
+2026-12-05 20:59:43,604 [c.test] INFO 172.17.0.1:65104 [alice_b9d99f059836@c.test] SEND -> 200
+2026-12-05 20:59:43,606 [c.test] INFO 172.17.0.1:65110 [bob_b9d99f059836@c.test] FETCH -> 200
+2026-12-05 20:59:43,607 [c.test] INFO 172.17.0.1:65104 closing: client closed the connection
+2026-12-05 20:59:43,607 [c.test] INFO 172.17.0.1:65104 disconnected
+2026-12-05 20:59:43,608 [c.test] INFO 172.17.0.1:65110 closing: client closed the connection
+2026-12-05 20:59:43,608 [c.test] INFO 172.17.0.1:65110 disconnected

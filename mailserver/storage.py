@@ -112,7 +112,9 @@ class Storage:
                 'ORDER BY rowid', (user,)).fetchall()
         return [self._summary(row) for row in rows]
 
-    def fetch(self, user: str, msg_id: str) -> dict[str, Any]:
+    def fetch(self, user: str, msg_id: str, *,
+              allow_attachments: bool = False) -> dict[str, Any]:
+        """Read owned complete mail; require a transport for attachment mail."""
         with self.connection() as db:
             db.execute('BEGIN IMMEDIATE')
             row = db.execute(
@@ -123,6 +125,9 @@ class Storage:
             mail = self._summary(row)
             mail.update(body=row['body'],
                         attachments=json.loads(row['attachments']), read=True)
+            if mail['attachments'] and not allow_attachments:
+                raise MailError(Code.TEMPORARY_FAILURE,
+                                'Attachment transport is not installed')
             encode_message({'type': 'FETCH', 'code': 200, 'mail': mail})
             db.execute('UPDATE messages SET is_read=1 WHERE msg_id=?',
                        (msg_id,))

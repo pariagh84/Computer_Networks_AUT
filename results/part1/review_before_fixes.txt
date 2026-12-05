@@ -1,0 +1,193 @@
+test_retry_requires_original_login (tests.test_client.ClientTests.test_retry_requires_original_login)
+Expected: retry before login/as Bob keeps Alice draft, sends nothing. ... database_failure command=SEND reason=OperationalError
+FAIL
+test_pending_snapshot_cannot_be_overwritten (tests.test_client.ClientTests.test_pending_snapshot_cannot_be_overwritten)
+Expected: editing pending snapshots/reusing an in-flight ID is safe. ... database_failure command=SEND reason=OperationalError
+FAIL
+test_retry_rejects_different_server (tests.test_client.ClientTests.test_retry_rejects_different_server)
+Expected: changed endpoint cannot send or erase an original draft. ... database_failure command=SEND reason=OperationalError
+FAIL
+test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout)
+Expected: invalid numeric settings fail before any socket opens. ... 
+  test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (timeout=nan)
+Expected: invalid numeric settings fail before any socket opens. ... FAIL
+  test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (timeout=inf)
+Expected: invalid numeric settings fail before any socket opens. ... FAIL
+  test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (timeout=0)
+Expected: invalid numeric settings fail before any socket opens. ... FAIL
+  test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (timeout=-1)
+Expected: invalid numeric settings fail before any socket opens. ... FAIL
+  test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=0)
+Expected: invalid numeric settings fail before any socket opens. ... FAIL
+  test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=-1)
+Expected: invalid numeric settings fail before any socket opens. ... FAIL
+  test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=65536)
+Expected: invalid numeric settings fail before any socket opens. ... FAIL
+  test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=True)
+Expected: invalid numeric settings fail before any socket opens. ... FAIL
+  test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=2.5)
+Expected: invalid numeric settings fail before any socket opens. ... FAIL
+test_fetch_without_attachment_transport_fails_before_success (tests.test_integration_contract.ExtensionTests.test_fetch_without_attachment_transport_fails_before_success)
+Expected: restored attachment mail gets 451, stays unread and intact. ... connection_closed reason=internal_error class=RuntimeError
+ERROR
+test_fetch_transfer_failure_closes_without_json_in_file (tests.test_integration_contract.ExtensionTests.test_fetch_transfer_failure_closes_without_json_in_file)
+Expected: after FETCH JSON/raw bytes, unexpected failure ends in EOF. ... connection_closed reason=internal_error class=RuntimeError
+FAIL
+
+======================================================================
+ERROR: test_fetch_without_attachment_transport_fails_before_success (tests.test_integration_contract.ExtensionTests.test_fetch_without_attachment_transport_fails_before_success)
+Expected: restored attachment mail gets 451, stays unread and intact.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_integration_contract.py", line 26, in test_fetch_without_attachment_transport_fails_before_success
+    self.assertEqual(c.fetch(draft['msg_id'])['code'], 451)
+                     ~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/client/client.py", line 101, in fetch
+    return self.request({'type': 'FETCH', 'msg_id': msg_id})
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/client/client.py", line 51, in request
+    response = self._exchange(message)
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/client/client.py", line 66, in _exchange
+    validate_response(message, response)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/client/responses.py", line 72, in validate_response
+    _mail(reply.get("mail"), full=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/client/responses.py", line 37, in _mail
+    raise ProtocolError("Attachment download requires Part 3 client")
+common.exceptions.ProtocolError: Attachment download requires Part 3 client
+
+======================================================================
+FAIL: test_retry_requires_original_login (tests.test_client.ClientTests.test_retry_requires_original_login)
+Expected: retry before login/as Bob keeps Alice draft, sends nothing.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 25, in test_retry_requires_original_login
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_pending_snapshot_cannot_be_overwritten (tests.test_client.ClientTests.test_pending_snapshot_cannot_be_overwritten)
+Expected: editing pending snapshots/reusing an in-flight ID is safe.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 44, in test_pending_snapshot_cannot_be_overwritten
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_retry_rejects_different_server (tests.test_client.ClientTests.test_retry_rejects_different_server)
+Expected: changed endpoint cannot send or erase an original draft.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 59, in test_retry_rejects_different_server
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (timeout=nan)
+Expected: invalid numeric settings fail before any socket opens.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 68, in test_invalid_client_timeout
+    with self.subTest(timeout=timeout), self.assertRaises(ValueError):
+                                        ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (timeout=inf)
+Expected: invalid numeric settings fail before any socket opens.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 68, in test_invalid_client_timeout
+    with self.subTest(timeout=timeout), self.assertRaises(ValueError):
+                                        ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (timeout=0)
+Expected: invalid numeric settings fail before any socket opens.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 68, in test_invalid_client_timeout
+    with self.subTest(timeout=timeout), self.assertRaises(ValueError):
+                                        ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (timeout=-1)
+Expected: invalid numeric settings fail before any socket opens.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 68, in test_invalid_client_timeout
+    with self.subTest(timeout=timeout), self.assertRaises(ValueError):
+                                        ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=0)
+Expected: invalid numeric settings fail before any socket opens.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 71, in test_invalid_client_timeout
+    with self.subTest(port=port), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=-1)
+Expected: invalid numeric settings fail before any socket opens.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 71, in test_invalid_client_timeout
+    with self.subTest(port=port), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=65536)
+Expected: invalid numeric settings fail before any socket opens.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 71, in test_invalid_client_timeout
+    with self.subTest(port=port), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=True)
+Expected: invalid numeric settings fail before any socket opens.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 71, in test_invalid_client_timeout
+    with self.subTest(port=port), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_invalid_client_timeout (tests.test_client.ClientTests.test_invalid_client_timeout) (port=2.5)
+Expected: invalid numeric settings fail before any socket opens.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_client.py", line 71, in test_invalid_client_timeout
+    with self.subTest(port=port), self.assertRaises(ValueError):
+                                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_fetch_transfer_failure_closes_without_json_in_file (tests.test_integration_contract.ExtensionTests.test_fetch_transfer_failure_closes_without_json_in_file)
+Expected: after FETCH JSON/raw bytes, unexpected failure ends in EOF.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pariagharakhani/Documents/Codex/2026-12-05/docker-tcp-dns-udp-sha-256-3/work/review-baseline/tests/test_integration_contract.py", line 45, in test_fetch_transfer_failure_closes_without_json_in_file
+    self.assertEqual(bytes(data), b'a')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: b'a\x00\x00\x00?{"type":"FETCH","code":451,"message":"Internal server failure"}' != b'a'
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.495s
+
+FAILED (failures=13, errors=1)
